@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+#s1 .line{position:absolute;left:90px;font-weight:900;font-size:116px;line-height:1;letter-spacing:-3px;white-space:nowrap}
+.worry{position:absolute;background:#fff;color:#0b1530;font-weight:800;font-size:42px;padding:22px 34px;border-radius:26px;box-shadow:0 20px 50px rgba(0,0,0,.45);white-space:nowrap}
+.worry b{color:#e11d2e}
+.worry:after{content:'';position:absolute;left:46px;bottom:-18px;border:12px solid transparent;border-top:12px solid #fff;border-left:12px solid #fff}
+#s2 .slam{position:absolute;left:0;right:0;text-align:center;font-weight:900;letter-spacing:-8px;line-height:.9}
+.cal{position:absolute;left:50%;top:820px;width:420px;height:440px;margin-left:-210px;border-radius:44px;background:#fff;color:#0b1530;box-shadow:0 40px 100px rgba(0,0,0,.5);overflow:hidden}
+.cal .top{height:110px;background:#e11d2e;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:46px;letter-spacing:6px}
+.cal .rings{position:absolute;top:-22px;left:0;right:0;display:flex;justify-content:space-around;padding:0 90px}
+.cal .rings i{width:26px;height:60px;border-radius:13px;background:#0b1530;display:block}
+.cal .num{position:absolute;top:110px;left:0;right:0;bottom:70px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:230px;letter-spacing:-8px}
+.cal .lbl{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-weight:800;font-size:36px;opacity:.6;letter-spacing:4px}
+#odeme{position:absolute;left:0;right:0;top:1320px;text-align:center}
+#odeme .a{font-weight:900;font-size:100px;letter-spacing:-3px;line-height:1}
+#odeme .b{display:inline-block;margin-top:24px;background:#2ee57a;color:#0b1530;font-weight:900;font-size:120px;padding:4px 50px 10px;border-radius:24px;letter-spacing:-3px}
+.win{position:absolute;left:70px;right:70px;top:560px;border-radius:26px;background:#1b2547;box-shadow:0 40px 120px rgba(0,0,0,.6);overflow:hidden;border:3px solid rgba(255,255,255,.12)}
+.win .bar{height:58px;display:flex;align-items:center;gap:14px;padding:0 24px;background:#151d3a}
+.win .bar i{width:18px;height:18px;border-radius:50%;display:block}
+.win .url{margin-left:20px;flex:1;height:36px;border-radius:18px;background:#0b1530;color:#9fb3ff;font-weight:700;font-size:24px;display:flex;align-items:center;padding:0 20px;gap:10px}
+.win .vp{position:relative;height:485px;overflow:hidden;background:#f1f1f3}
+.win .vp img{width:100%;display:block;position:absolute;top:0;left:0}
+.win .scan{position:absolute;left:0;right:0;height:6px;background:#2ee57a;box-shadow:0 0 30px 8px rgba(46,229,122,.7)}
+.win .shade{position:absolute;left:0;right:0;bottom:0;background:#0d1633}
+.prog{position:absolute;left:70px;right:70px;top:1200px}
+.prog .t{display:flex;justify-content:space-between;font-weight:800;font-size:40px}
+.prog .tr{margin-top:18px;height:22px;border-radius:11px;background:rgba(255,255,255,.12);overflow:hidden}
+.prog .fl{height:100%;background:linear-gradient(90deg,#2ee57a,#22c55e);border-radius:11px}
+.step{position:absolute;left:70px;right:70px;height:120px;display:flex;align-items:center;gap:30px;font-weight:800;font-size:44px}
+.step .n{width:92px;height:92px;border-radius:50%;background:#e11d2e;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:48px;flex:none}
+#s3h{position:absolute;left:70px;top:250px;font-weight:900;font-size:92px;line-height:1.02;letter-spacing:-2px}
+.ex{position:absolute;left:70px;right:70px;top:1118px;text-align:right;font-weight:600;font-size:26px;opacity:.55}
+#s4 .h1{position:absolute;left:0;right:0;top:330px;text-align:center;font-weight:900;font-size:94px;line-height:1.02;letter-spacing:-3px}
+.shield{position:absolute;left:50%;top:640px;width:200px;height:200px;margin-left:-100px;border-radius:50%;background:#2ee57a;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 24px rgba(46,229,122,.15),0 0 0 48px rgba(46,229,122,.07)}
+#risk{position:absolute;left:0;right:0;top:900px;text-align:center;font-weight:900;font-size:64px;letter-spacing:4px}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div class="layer" id="s1">
+  <div class="line" id="l1" style="top:420px">Haber sitenizi</div>
+  <div class="line" id="l2" style="top:555px">değiştirmek</div>
+  <div class="line red" id="l3" style="top:690px">gözünüzde mi</div>
+  <div class="line red" id="l4" style="top:825px">büyüyor?</div>
+  <div class="worry" id="w0" style="left:110px;top:1060px">Haberlerim <b>kaybolur</b> mu?</div>
+  <div class="worry" id="w1" style="left:330px;top:1230px">Google sıralamam <b>düşer</b> mi?</div>
+  <div class="worry" id="w2" style="left:150px;top:1400px">Ya <b>beğenmezsem?</b></div>
+</div>
+<div class="layer" id="s2">
+  <div class="slam" id="simdi" style="top:300px;font-size:250px">ŞİMDİ</div>
+  <div class="slam red" id="gec" style="top:530px;font-size:290px">GEÇ.</div>
+  <div class="cal" id="cal"><div class="top">GÜN</div><div class="num" id="calnum">1</div><div class="lbl">ÜCRETSİZ</div></div>
+  <div id="odeme"><div class="a" id="oa">1 ay sonra</div><div class="b" id="ob">ÖDE.</div></div>
+</div>
+<div class="layer" id="s3">
+  <div id="s3h">Taşıma, kurulum,<br><span class="red">ayarlar: bizden.</span></div>
+  <div class="win" id="win"><div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><div class="url"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2ee57a" stroke-width="3"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>gercektaraf.com.tr</div></div>
+    <div class="vp"><img src="img/desk.jpg"><div class="shade" id="shade"></div><div class="scan" id="scan"></div></div></div>
+  <div class="ex" id="ex">Gerçek Taraf · Teleks altyapısıyla yayında</div>
+  <div class="prog" id="prog"><div class="t"><span id="ptxt">Haberler taşınıyor…</span><span id="pct">%0</span></div><div class="tr"><div class="fl" id="pfl"></div></div></div>
+  <div class="step" id="st0" style="top:1370px"><div class="n">1</div>Haberler ve linkler taşınır</div>
+  <div class="step" id="st1" style="top:1505px"><div class="n">2</div>Google, BİK, reklam ayarları</div>
+  <div class="step" id="st2" style="top:1640px"><div class="n" style="background:#2ee57a;color:#0b1530">3</div>1 ay rahatça kullanırsınız</div>
+</div>
+<div class="layer" id="s4">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div class="h1" id="h1">Memnun değilseniz<br><span class="green">ödemiyorsunuz.</span></div>
+  <div class="shield" id="shield"><svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="#0b1530" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></div>
+  <div id="risk">RİSK SIFIR</div>
+  <div class="ctr" id="wal" style="top:1080px;font-weight:700;font-size:38px">Sitenizi taşıyalım, 1 ay deneyin</div>
+  <div class="wa" id="wa" style="top:1140px"></div>
+  <div class="ctr" id="url" style="top:1350px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+const T1=3.0,T2=7.0,T3=11.8,END=16.0;
+window.render=function(t){
+  bg(t);
+  vis('s1',t<T1+.05);vis('s2',t>=T1&&t<T2+.05);vis('s3',t>=T2&&t<T3+.05);vis('s4',t>=T3);
+  // global slow camera push
+  const cam=1+((t%4)/4)*0.0;
+  if(t<T1+.05){
+    ['l1','l2','l3','l4'].forEach((id,i)=>{const p=eo5(seg(t,.1+i*.18,.6+i*.18));set(id,p,(1-p)*-160,0,1,0,(1-p)*14)});
+    [0,1,2].forEach(i=>{const a=1.15+i*.42;const p=eob(seg(t,a,a+.35));set('w'+i,seg(t,a,a+.12),0,(1-p)*60+Math.sin(t*2+i)*6,.6+p*.4,(i%2?2:-2)*(1-p)+Math.sin(t*1.5+i)*1)});
+    const ex=eio(seg(t,T1-.3,T1)); $('s1').style.transform=`scale(${1+ex*.35})`;$('s1').style.opacity=1-ex;$('s1').style.filter=ex>.05?`blur(${ex*20}px)`:'none';
+  }
+  flash(t,T1,.3,.9);
+  if(t>=T1&&t<T2+.05){
+    const l=t-T1;
+    const sp=seg(l,0,.22), gp=seg(l,.3,.52);
+    const up=eio(seg(l,1.25,1.7));
+    const sh=(l>.22&&l<.45)?Math.sin(l*120)*14*(1-(l-.22)/.23):0;
+    const sh2=(l>.52&&l<.75)?Math.sin(l*120)*16*(1-(l-.52)/.23):0;
+    set('simdi',sp>0?1:0,sh+sh2*.5,sh2-up*130,(2.4-1.4*eo(sp))*(1-up*.45));
+    set('gec',gp>0?1:0,sh2,-up*250,(2.6-1.6*eo(gp))*(1-up*.5));
+    const cp=eob(seg(l,1.45,1.9)); set('cal',seg(l,1.45,1.6),0,(1-cp)*300,.7+cp*.3,(1-cp)*-8);
+    const d=Math.max(1,Math.min(30,Math.floor(1+eio(seg(l,1.8,3.0))*29)));$('calnum').textContent=d;$('calnum').style.color=d>=30?'#e11d2e':'#0b1530';
+    const op=eo(seg(l,2.9,3.2)); set('oa',op,0,(1-op)*40);
+    const bp=eob(seg(l,3.05,3.4)); set('ob',seg(l,3.05,3.15),0,0,1.8-.8*bp,(1-bp)*-6);
+    const ex=eio(seg(t,T2-.3,T2)); $('s2').style.transform=`translateY(${-ex*1920}px)`;
+  }
+  if(t>=T2&&t<T3+.05){
+    const l=t-T2;
+    const en=eo(seg(l,0,.4)); $('s3').style.transform=`translateY(${(1-en)*1920}px)`;
+    const hp=eo(seg(l,.2,.55)); set('s3h',hp,0,(1-hp)*40);
+    const wp=eob(seg(l,.35,.85)); set('win',seg(l,.35,.5),0,(1-wp)*120,.85+wp*.15);
+    const pr=eio(seg(l,.9,3.0)); $('shade').style.top=(pr*485)+'px'; $('scan').style.top=(pr*485-3)+'px'; $('scan').style.opacity=pr>0&&pr<1?1:0;
+    $('pct').textContent='%'+Math.round(pr*100); $('pfl').style.width=(pr*100)+'%';
+    $('ptxt').textContent=pr<1?'Siteniz taşınıyor…':'✓ Siteniz yayında'; $('ptxt').style.color=pr<1?'#fff':'#2ee57a';$('pct').style.color=pr<1?'#fff':'#2ee57a';
+    const pp=eo(seg(l,.8,1.1)); set('prog',pp,0,(1-pp)*30);
+    set('ex',eo(seg(l,3.0,3.4))*.55/.55);$('ex').style.opacity=eo(seg(l,3.0,3.4))*.55;
+    [0,1,2].forEach(i=>{const a=1.2+i*.9;const p=eob(seg(l,a,a+.4));set('st'+i,seg(l,a,a+.15),(1-p)*-500,0)});
+    const ex=eio(seg(t,T3-.3,T3)); $('s3').style.opacity=1-ex;$('s3').style.transform+=` scale(${1-ex*.1})`;
+  }
+  if(t>=T3){
+    const l=t-T3;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const hp=eo5(seg(l,.1,.6)); set('h1',hp,0,(1-hp)*60,1,0,(1-hp)*12);
+    const sp=eob(seg(l,.5,.9)); set('shield',seg(l,.5,.6),0,0,sp*(1+Math.max(0,Math.sin((l-1)*4))*.03*(l>1)));
+    const rp=eo(seg(l,.8,1.1)); set('risk',rp,0,(1-rp)*20,1);$('risk').style.letterSpacing=(4+ (1-rp)*30)+'px';
+    const wl=eo(seg(l,1.2,1.5)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.3,1.75)); const pulse=l>2?1+Math.max(0,Math.sin((l-2)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.3,1.45),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.6,1.9)); set('url',up,0,(1-up)*20);
+    const fo=seg(t,END-.35,END); $('stage').style.opacity=1-fo*.0;
+  }
+};
+installHolds([[2.4, 1.5], [3.9, 0.6], [6.5, 1.5], [10.6, 2.0]]);
+window.render(0);
+</script></body></html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+#s1 .line{position:absolute;left:90px;font-weight:900;font-size:112px;line-height:1;letter-spacing:-3px;white-space:nowrap}
+.toast{position:absolute;left:90px;right:90px;height:150px;border-radius:28px;background:#fff;color:#0b1530;display:flex;align-items:center;gap:28px;padding:0 32px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.toast .ic{width:86px;height:86px;border-radius:50%;background:#fde2e4;display:flex;align-items:center;justify-content:center;flex:none}
+.toast .a{font-weight:900;font-size:38px}.toast .b{font-weight:600;font-size:28px;opacity:.6;margin-top:4px}
+#redtint{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(225,29,46,.0),rgba(225,29,46,.35));opacity:0}
+#greentint{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(46,229,122,0),rgba(46,229,122,.22));opacity:0}
+.cap{position:absolute;left:0;right:0;text-align:center;font-weight:900;font-size:84px;line-height:1.04;letter-spacing:-2px}
+.dash{position:absolute;left:60px;right:60px;top:430px;border-radius:30px;background:#fff;color:#1f2937;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.6)}
+.dash .hd{height:96px;display:flex;align-items:center;gap:18px;padding:0 34px;border-bottom:2px solid #e5e7eb;font-weight:800;font-size:34px}
+.dash .crumb{font-weight:600;font-size:26px;color:#6b7280;margin-left:auto}
+.dash .ch{height:300px;position:relative;border-bottom:2px solid #e5e7eb}
+.dash .ch .lbl{position:absolute;left:34px;top:22px;font-weight:700;font-size:26px;color:#6b7280}
+.rw{height:142px;display:flex;align-items:center;padding:0 34px;gap:24px;border-bottom:2px solid #f0f1f4;position:relative}
+.rw .dot{width:56px;height:56px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center}
+.rw .t{font-weight:800;font-size:34px;line-height:1.15}
+.rw .s{font-weight:600;font-size:24px;color:#6b7280;margin-top:4px}
+.rw .n{margin-left:auto;font-weight:900;font-size:58px;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.stamp{position:absolute;left:50%;top:1450px;transform:translateX(-50%);white-space:nowrap;font-weight:900;font-size:44px;padding:16px 34px;border-radius:18px}
+#s4 .big{position:absolute;left:0;right:0;text-align:center;font-weight:900;letter-spacing:-4px;line-height:1}
+#s5 .h1{position:absolute;left:0;right:0;top:350px;text-align:center;font-weight:900;font-size:110px;line-height:1.03;letter-spacing:-3px}
+.badge{position:absolute;left:50%;top:700px;background:#ffd400;color:#0b1530;font-weight:900;font-size:54px;padding:22px 44px;border-radius:20px;white-space:nowrap}
+.feat{position:absolute;left:60px;right:60px;top:860px;text-align:center;font-weight:700;font-size:36px;opacity:.85;line-height:1.5}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div id="redtint"></div><div id="greentint"></div>
+<div class="layer" id="s1">
+  <div class="line" id="l1" style="top:300px"><span class="fit">Haber sitenizin</span></div>
+  <div class="line" id="l2" style="top:430px"><span class="fit">Search Console'u</span></div>
+  <div class="line red" id="l3" style="top:560px"><span class="fit">kâbusa mı döndü?</span></div>
+  <div class="toast" id="t0" style="top:860px"><div class="ic">!</div><div><div class="a">Haber sayfalarında 404 hatası</div><div class="b">Bulunamadı · şimdi</div></div></div>
+  <div class="toast" id="t1" style="top:1040px"><div class="ic">!</div><div><div class="a">Yeni haberler dizine girmiyor</div><div class="b">Keşfedildi – eklenmedi · 2 dk önce</div></div></div>
+  <div class="toast" id="t2" style="top:1220px"><div class="ic">!</div><div><div class="a">Haberleriniz Discover'da yok</div><div class="b">Gösterim: 0 · 5 dk önce</div></div></div>
+</div>
+<div class="layer" id="s2">
+  <div class="cap" id="capA" style="top:150px">Haberciler,<br><span class="red">tanıdık geldi mi?</span></div>
+  <div class="cap" id="capB" style="top:150px;font-size:74px">Teleks haber yazılımıyla<br><span class="green">hepsi temizlenir.</span></div>
+  <div class="dash" id="dash">
+    <div class="hd"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>Search Console<span class="crumb">haberiniz.com › Sayfalar</span></div>
+    <div class="ch"><div class="lbl" id="chl">Haberlerinizin Discover gösterimleri</div><svg width="960" height="300" viewBox="0 0 960 300" style="position:absolute;left:0;top:0"><path id="area" fill="rgba(225,29,46,.12)"/><path id="ln" fill="none" stroke="#e11d2e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+    <div class="rw" id="r0"><div class="dot" id="d0"></div><div><div class="t">Bulunamadı (404)</div><div class="s">Silinen, linki değişen haberler</div></div><div class="n" id="n0">0</div></div>
+    <div class="rw" id="r1"><div class="dot" id="d1"></div><div><div class="t">Keşfedildi – dizine eklenmedi</div><div class="s">Yeni haberleri Google taramıyor</div></div><div class="n" id="n1">0</div></div>
+    <div class="rw" id="r2"><div class="dot" id="d2"></div><div><div class="t">Tarandı – dizine eklenmedi</div><div class="s">Haberi yazdınız, Google'da yok</div></div><div class="n" id="n2">0</div></div>
+    <div class="rw" id="r3" style="border-bottom:none"><div class="dot" id="d3"></div><div><div class="t">Discover gösterimi</div><div class="s">Haberleriniz akışta çıkmıyor</div></div><div class="n" id="n3">0</div></div>
+  </div>
+  <div class="stamp" id="stamp"></div>
+</div>
+<div class="layer" id="s4">
+  <div class="big" id="b1" style="top:540px;font-size:84px;letter-spacing:-2px"><span class="fit">Bu dertlerin hepsinden</span></div>
+  <div class="big green" id="b2" style="top:660px;font-size:150px"><span class="fit">KURTARIYORUZ.</span></div>
+  <div class="feat" id="feat" style="top:900px">Haber sitesi için yazıldı, eklentiyle yamanmadı.<br><br>Eski haber linkleri yönlendirilir<br>Google Haberler site haritası<br>NewsArticle yapılandırılmış veri · BİK uyumu</div>
+</div>
+<div class="layer" id="s5">
+  <div class="ctr brand" id="brand" style="top:150px">TELEKS<span class="red">.</span><div style="font-size:30px;letter-spacing:8px;color:#9fb3ff;margin-top:6px">HABER YAZILIMI</div></div>
+  <div class="h1" id="h1">Artık<br><span class="green">kafanız rahat.</span></div>
+  <div class="badge" id="badge">Şimdi geç, 1 ay sonra öde</div>
+  <div class="ctr" id="wal" style="top:1080px;font-weight:700;font-size:38px">Haber sitenize ücretsiz ön inceleme yapalım</div>
+  <div class="wa" id="wa" style="top:1140px"></div>
+  <div class="ctr" id="url" style="top:1350px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+document.querySelectorAll('.fit').forEach(e=>{e.style.display='inline-block';let fs=parseFloat(getComputedStyle(e.parentNode).fontSize);while(e.offsetWidth>920&&fs>40){fs-=2;e.parentNode.style.fontSize=fs+'px'}});
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+document.querySelectorAll('.toast .ic').forEach(e=>{e.innerHTML='<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#e11d2e" stroke-width="3" stroke-linecap="round"><path d="M12 3L2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg>'});
+const RED=[1284,3912,2157,0];
+const fmt=n=>n.toLocaleString('tr-TR');
+const XI='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const CKI='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M4 12l5 5L20 6"/></svg>';
+function mix(a,b,p){return a.map((x,i)=>Math.round(x+(b[i]-x)*p))}
+const T1=3.5,T2=13.0,T3=15.6;
+window.render=function(t){
+  bg(t);
+  vis('s1',t<T1+.05);vis('s2',t>=T1&&t<T2+.05);vis('s4',t>=T2&&t<T3+.05);vis('s5',t>=T3);
+  if(t<T1+.05){
+    ['l1','l2','l3'].forEach((id,i)=>{const p=eo5(seg(t,.1+i*.2,.6+i*.2));set(id,p,(1-p)*-160,0,1,0,(1-p)*14)});
+    [0,1,2].forEach(i=>{const a=1.1+i*.4;const p=eob(seg(t,a,a+.35));set('t'+i,seg(t,a,a+.1),0,(1-p)*-80,.85+p*.15,(i-1)*.6)});
+    const ex=eio(seg(t,T1-.3,T1));$('s1').style.opacity=1-ex;$('s1').style.transform=`scale(${1+ex*.2})`;
+  }
+  // red/green phases in s2 (local l)
+  const l=t-T1, G=4.6; // green phase starts at l=G
+  const gp=eio(seg(l,G,G+1.6));
+  $('redtint').style.opacity=(t>=T1&&t<T2)?seg(l,.8,1.6)*(1-gp)*(0.75+0.25*Math.sin(t*6)):0;
+  $('greentint').style.opacity=(t>=T1&&t<T2+.3)?gp*(1-seg(t,T2,T2+.3)):0;
+  if(t>=T1&&t<T2+.05){
+    const ca=eo(seg(l,0,.4)),cout=seg(l,G-.3,G),cb=eo(seg(l,G,G+.4));
+    set('capA',ca*(1-cout),0,(1-ca)*40-cout*30); set('capB',cb,0,(1-cb)*40);
+    const dp=eo5(seg(l,.1,.6)); set('dash',seg(l,.1,.25),0,(1-dp)*300,.9+dp*.1);
+    for(let i=0;i<4;i++){
+      const a=.7+i*.45, p=eob(seg(l,a,a+.35)); set('r'+i,seg(l,a,a+.1),(1-p)*200,0);
+      const cnt=eo(seg(l,a+.1,a+1.0));
+      const gi=eio(seg(l,G+.3+i*.35,G+1.0+i*.35));
+      const col=mix([225,29,46],[22,163,74],gi);
+      $('d'+i).style.background=`rgb(${col})`; $('d'+i).innerHTML=gi>.5?CKI:XI;
+      $('n'+i).style.color=`rgb(${col})`;
+      if(i<3){ $('n'+i).textContent=fmt(Math.round(RED[i]*cnt*(1-gi))); }
+      else { $('n'+i).textContent=gi>.5?'✓ Aktif':'0'; }
+      $('r'+i).style.background=gi>0&&gi<1?`rgba(46,229,122,${.15*Math.sin(gi*Math.PI)})`:'transparent';
+    }
+    // chart
+    const N=40, pts=[];
+    const drawR=seg(l,.4,1.6), drawG=eio(seg(l,G+.2,G+2.2));
+    for(let k=0;k<N;k++){const x=30+k*(900/(N-1)); const f=k/(N-1);
+      let yr=60+ f*160 + Math.sin(k*1.3)*18*(1-f); if(f>0.7) yr=238; // falls to zero
+      let yg=238-Math.pow(f,1.6)*170-Math.sin(k*1.1)*10*f;
+      let y=yr+(yg-yr)*drawG; pts.push([x,Math.min(240,y)]);}
+    const vis_n=Math.max(2,Math.floor(N*Math.min(1,drawR)));
+    const P=pts.slice(0,vis_n);
+    $('ln').setAttribute('d','M'+P.map(p=>p.join(',')).join(' L'));
+    $('area').setAttribute('d','M'+P.map(p=>p.join(',')).join(' L')+` L${P[P.length-1][0]},280 L30,280 Z`);
+    const lc=mix([225,29,46],[22,163,74],drawG); $('ln').setAttribute('stroke',`rgb(${lc})`);$('area').setAttribute('fill',`rgba(${lc},.12)`);
+    // stamp
+    const st=l<G?eob(seg(l,2.6,2.95)):eob(seg(l,G+1.9,G+2.25));
+    const sOn=l<G?seg(l,2.6,2.7)*(1-seg(l,G-.3,G)):seg(l,G+1.9,G+2.0);
+    $('stamp').textContent=l<G?'Haberleriniz kayboluyor.':'Haberleriniz Google\'da.';
+    $('stamp').style.background=l<G?'#e11d2e':'#16a34a';
+    $('stamp').style.opacity=sOn; $('stamp').style.transform=`translateX(-50%) scale(${.6+st*.4}) rotate(${(1-st)*-5-1}deg)`;
+    const ex=eio(seg(t,T2-.3,T2)); $('s2').style.opacity=1-ex; $('s2').style.transform=`scale(${1-ex*.1})`;
+  }
+  flash(t,T2,.3,.7);
+  if(t>=T2&&t<T3+.05){
+    const k=t-T2;
+    const p1=eo5(seg(k,0,.4)); set('b1',p1,0,(1-p1)*50,1,0,(1-p1)*10);
+    const p2=seg(k,.35,.55); const sh=(k>.55&&k<.8)?Math.sin(k*120)*14*(1-(k-.55)/.25):0;
+    set('b2',p2>0?1:0,sh,0,2.2-1.2*eo(p2));
+    const fp=eo(seg(k,.9,1.3)); set('feat',fp*.85/.85,0,(1-fp)*30);$('feat').style.opacity=fp*.85;
+    const ex=eio(seg(t,T3-.25,T3)); $('s4').style.opacity=1-ex;
+  }
+  if(t>=T3){
+    const k=t-T3;
+    const bp=eo(seg(k,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const hp=eo5(seg(k,.1,.6)); set('h1',hp,0,(1-hp)*60,1,0,(1-hp)*12);
+    const bd=eob(seg(k,.6,.95)); $('badge').style.opacity=seg(k,.6,.7); $('badge').style.transform=`translateX(-50%) scale(${.5+bd*.5}) rotate(${(1-bd)*-6-1.5}deg)`;
+    const wl=eo(seg(k,1.0,1.3)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(k,1.1,1.55)); const pulse=k>1.8?1+Math.max(0,Math.sin((k-1.8)*Math.PI*1.6))*.045:1;
+    set('wa',seg(k,1.1,1.25),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(k,1.4,1.7)); set('url',up,0,(1-up)*20);
+  }
+};
+installHolds([[2.7,1.3],[6.6,2.2],[11.1,2.0],[14.9,1.4]]);
+window.render(0);
+</script></body></html>
