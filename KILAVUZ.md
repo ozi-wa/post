@@ -45,7 +45,7 @@ Yeni Reels:
 1. `sablon/` içinde yeni `vNN.html` yaz (1080x1920, 30fps, `window.render(t)` saf fonksiyon). Yazılar okunabilir kalsın:
    her yazı tamamlandıktan sonra `installHolds([[t,1.2..2.0],...])` ile beklet. Uzun satırlar için `.fit` span tekniği (v3.html'deki gibi).
 2. Kareleri kontrol et: `python3 snap2.py vNN.html t1 t2 ...` → `sheet_vNN.html.jpg` dosyasını Read ile AÇ ve taşma/çakışma düzelt.
-   (snap2.py ve render2.py içindeki yol /home/claude/teleks; gerekirse `sablon/` klasörünü oraya kopyala veya yolu düzelt.)
+   (Repo /home/claude/post altına klonlanmalı; snap2.py ve render2.py bu yolu kullanır. Komutları sablon/ içinden çalıştır.)
 3. Müzik: `python3 music2.py '{"dur":..,"intro":..,"out":"mNN.wav","beeps":[],"risers":[],"booms":[],"whoosh":[],"ticks":[],"pops":[]}'`
    (zamanlar gerçek saniye; holdları hesaba kat — plan.json üretimi için v1/v2 örneğine bak).
 4. Render: `python3 render2.py vNN.html '[[0,a],[a,b],...]'` → `vNN_scK.mp4`; concat + ses:
