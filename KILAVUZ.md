@@ -55,6 +55,7 @@ Yeni Reels:
 Karusel/hikâye: aynı tasarım diliyle HTML yaz, Playwright ile 1080x1350 (karusel) / 1080x1920 (hikâye) JPEG (kalite 92) çek → `gorseller/` altına.
 
 ## Yayınlama
+- getScheduledPosts sonucunda draft=true olan kayıtları DOLU dilim sayma.
 - Dosyaları commit et ve `git -c push.negotiate=true push origin master` ile gönder.
 - Medya linki: `https://raw.githubusercontent.com/ozi-wa/post/master/<yol>` (önce curl -sI ile 200 döndüğünü doğrula).
 - Metricool brand/blogId: **8721046**, zaman dilimi Europe/Istanbul. Araç: createScheduledPost.
