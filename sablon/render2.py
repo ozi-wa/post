@@ -10,7 +10,7 @@ async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path='/usr/bin/google-chrome')
         pg=await b.new_page(viewport={'width':1080,'height':1920})
-        await pg.goto('file:///home/claude/teleks/'+HTML+''); await pg.wait_for_timeout(400)
+        await pg.goto('file:///home/claude/post/sablon/'+HTML+''); await pg.wait_for_timeout(400)
         for i in which:
             a,e=SCENES[i]; n=round((e-a)*FPS); tmp=f'{PFX}_sc{i}.tmp.mp4'
             ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-framerate',str(FPS),'-c:v','mjpeg','-i','-',

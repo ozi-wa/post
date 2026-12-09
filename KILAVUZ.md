@@ -1,0 +1,66 @@
+# Teleks Instagram — çalışma kılavuzu
+
+Bu repo, @telekshaberyazilimi Instagram hesabı için içerik üreten zamanlanmış görevlerin ortak hafızasıdır.
+Her görev bu dosyayı baştan sona okuyarak başlar.
+
+## Marka
+- Ürün: **Teleks haber yazılımı** (teleks.com.tr). Yerel ve ulusal haber siteleri için.
+- Hedef kitle: haber sitesi sahipleri, editörler, yerel gazeteciler. İçerik HER ZAMAN haber sitesi / habercilik bağlamında olmalı.
+- İletişim: WhatsApp / telefon 0850 307 55 13 · teleks.com.tr
+- Renkler: lacivert #0b1530, kırmızı #e11d2e/#ff2d3f, yeşil #2ee57a, WhatsApp yeşili #25d366. Font: Montserrat 700–900.
+- Gerçek bilgiler (teleks.com.tr'den): tek seferlik lisans 30.000 ₺ + KDV (tüm modüller), hosting 800 ₺'den başlayan aylık, mobil uygulama 10.000 ₺;
+  ücretsiz içerik taşıma ve eski linklerin yönlendirilmesi; Google Haberler site haritası, yapılandırılmış veri, BİK teknik kuralları;
+  87 hazır tasarım parçası; 12 reklam alanı, AdSense; Facebook/Instagram/Threads'e otomatik paylaşım; yapay zekâ ile başlık/spot önerisi,
+  ChatGPT/Claude bağlayıcısı (konuşarak/yazarak haber girme); Flutter mobil uygulama (ek modül).
+  Örnek müşteri: Gerçek Taraf (gercektaraf.com.tr) — sitede yıllık haber sayısında %300+, trafikte %100+ artış belirtiliyor.
+- Kampanya: **"Şimdi geç, 1 ay sonra öde"** — site taşınır, ayarlar yapılır, 1 ay kullanılır; memnun kalınmazsa ödenmez.
+- YAPMA: uydurma rakam/müşteri/yorum; rakip firmayı adıyla kötüleme; Google/Meta logosu taklidi; telif müzik; gerçek kişilerin fotoğrafı.
+  Sonuç vaadi ("kesin 1. sıra", "garanti trafik") verme; "kaynağı çözülür", "altyapısı hazır" gibi dürüst ifadeler kullan.
+
+## Tempo (haftalık hedef)
+- Günde 2 Reels: sabah 10:00–10:30 arası normal REEL, akşam 18:00–18:30 arası TRIAL_REEL.
+- Haftada 6 karusel (POST, 5–8 kare, 1080x1350): "Haberciye ipucu" serisi.
+- Günde 3–4 hikâye (STORY, 1080x1920 görsel).
+- Haftada 2 müşteri/örnek içeriği, haftada 1 "tek seferlik lisans vs yıllık ücret" kıyası (firma adı vermeden).
+
+## Konu havuzu (sırayla dön, plan/gecmis.md'de kullanılanları işaretle)
+Google Haberler'e nasıl girilir · Discover'a düşmenin kuralları · 404 hataları neden olur · "Keşfedildi – dizine eklenmedi" ·
+BİK 2027 teknik kuralları · haber sitesi hızı (Core Web Vitals) · AdSense geliri artırma · manşet düzeni · son dakika akışı ·
+sosyal medyaya otomatik paylaşım · editör onay akışı · revizyon geçmişi · yapay zekâ ile başlık/spot · telefondan haber girme ·
+WordPress eklenti yamaları vs haber yazılımı · site taşırken link kaybı · nöbetçi eczane/hava durumu/namaz vakti modülleri ·
+mobil uygulama · tek seferlik lisans · kampanya hatırlatma · Gerçek Taraf örneği · haber sitesi açmak isteyenlere rehber.
+
+## Üretim hattı
+Kurulum (her taze oturumda bir kez):
+```
+pip install --break-system-packages -q playwright numpy pillow 2>/dev/null; which ffmpeg
+```
+Chrome: /usr/bin/google-chrome. Fontlar sistemde (Montserrat).
+
+Şablonlar `sablon/` altında: `common.css`, `common.js` (yardımcılar: set, seg, eo, eob, eio, eo5, flash, bg, installHolds, WA_SVG, BG_HTML).
+Örnek sahneler: `sablon/v1.html` (kampanya), `v2.html` (telefonda sohbet + gerçek site görüntüsü), `v3.html` (Search Console paneli).
+Görseller: `sablon/img/home_m.jpg`, `art_m.jpg`, `hero.jpg`, `desk.jpg` (Gerçek Taraf gerçek ekran görüntüleri).
+
+Yeni Reels:
+1. `sablon/` içinde yeni `vNN.html` yaz (1080x1920, 30fps, `window.render(t)` saf fonksiyon). Yazılar okunabilir kalsın:
+   her yazı tamamlandıktan sonra `installHolds([[t,1.2..2.0],...])` ile beklet. Uzun satırlar için `.fit` span tekniği (v3.html'deki gibi).
+2. Kareleri kontrol et: `python3 snap2.py vNN.html t1 t2 ...` → `sheet_vNN.html.jpg` dosyasını Read ile AÇ ve taşma/çakışma düzelt.
+   (snap2.py ve render2.py içindeki yol /home/claude/teleks; gerekirse `sablon/` klasörünü oraya kopyala veya yolu düzelt.)
+3. Müzik: `python3 music2.py '{"dur":..,"intro":..,"out":"mNN.wav","beeps":[],"risers":[],"booms":[],"whoosh":[],"ticks":[],"pops":[]}'`
+   (zamanlar gerçek saniye; holdları hesaba kat — plan.json üretimi için v1/v2 örneğine bak).
+4. Render: `python3 render2.py vNN.html '[[0,a],[a,b],...]'` → `vNN_scK.mp4`; concat + ses:
+   `ffmpeg -f concat -i list.txt -c copy v.mp4 && ffmpeg -i v.mp4 -i mNN.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart videos/AD.mp4`
+5. Süre: 15–30 sn. Her Reels'in son sahnesi: TELEKS + HABER YAZILIMI, WhatsApp butonu, teleks.com.tr.
+
+Karusel/hikâye: aynı tasarım diliyle HTML yaz, Playwright ile 1080x1350 (karusel) / 1080x1920 (hikâye) JPEG (kalite 92) çek → `gorseller/` altına.
+
+## Yayınlama
+- Dosyaları commit et ve `git -c push.negotiate=true push origin master` ile gönder.
+- Medya linki: `https://raw.githubusercontent.com/ozi-wa/post/master/<yol>` (önce curl -sI ile 200 döndüğünü doğrula).
+- Metricool brand/blogId: **8721046**, zaman dilimi Europe/Istanbul. Araç: createScheduledPost.
+- Zamanlanmış (gözetimsiz) görevlerde `autoPublish: false` kullan: paylaşım saatinde Oğuzhan'ın Metricool uygulamasına bildirim gider, o yayınlar.
+- Açıklama: güçlü ilk satır, 3–6 madde, CTA (0850 307 55 13 · teleks.com.tr), 6–8 hashtag (#haberyazılımı #habersitesi #teleks + konuya özel).
+- Yapay zekâ ile üretilmiş gerçekçi görsel içeren paylaşımlarda instagramData.isAiGenerated = true.
+
+## Kayıt
+Her görev sonunda `plan/gecmis.md` dosyasına tarih, üretilen içerikler, konu, Metricool post id ve yayın saati ekler; commit + push.
