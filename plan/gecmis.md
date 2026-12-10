@@ -22,3 +22,15 @@ Not: Metricool'daki 10.12 18:12 TRIAL_REEL kaydı taslak olduğu için 18:15'e y
 | 2026-12-10 20:00 | STORY | Kampanya: Şimdi geç, 1 ay sonra öde | gorseller/2026-12-10/hikaye-kampanya.jpg | 461872507 |
 
 Etkileşim listesi (2026-12-10, tekrar etme): @bursaexpreshaber, @bursapress.com.tr, @kayserianadoluhabergazetesi, @kayserigundemgazetesi, @kayserihaberler, @kocaeligazete, @muglahabergazetesi, @muglagazetesi, @manisameydangazetesi, @manisaolaygazetesi, @manisahaberlericom, @gazetemizmirhaber, @izmir35habercom, @egelobisihaber, @giresunileri, @giresungazetesi, @samsun_haberi, @yerelhavadis, @yerelhabergazetesi, @dortyolhaberajans, @gaziantepgundem, @haber.01, @eskisehirhaberajansicom, @eskisehirhaber26com, @balikesiryenihaber, @balikesirdesondakika, @tekirdagozgurhaber, @canakkalehaberleri, @sakaryamedyatr, @gazetecialierturan
+
+## 2026-12-10 (akşam görevi → 11 Aralık içerikleri)
+Konu havuzundan kullanılanlar: **tek seferlik lisans** (haftalık lisans vs yıllık ücret kıyası, firma adı yok), **Discover'a düşmenin kuralları** (hikâye ipucu, kaynak: Google Search Central Discover rehberi). Kampanya Reels kapanışında hatırlatma.
+Haftalık müşteri örneği: Gerçek Taraf Reels 10.12'de yayınlandı, bu hafta tekrar edilmedi (1 hafta kuralı).
+Analitik (03–10.12): veri az — 09.12'de Reels izlenme 95, Reels etkileşim 4, toplam içerik 5; 10.12 kazanılan takipçi 0. Reels formatına ağırlık verildi.
+Not: 11.12 10:05 ve 18:10'daki Metricool kayıtları taslak (draft); 10:15 Reels bu yüzden kondu. Soru hikâyesine Oğuzhan yayınlarken anket/soru çıkartması ekleyebilir.
+
+| Tarih | Tür | İçerik / konu | Dosya | Metricool id |
+|---|---|---|---|---|
+| 2026-12-11 09:00 | STORY | Haberciye ipucu: Discover'da görünmek için görsel kuralları | gorseller/2026-12-11/hikaye-ipucu-discover.jpg | 462884389 |
+| 2026-12-11 10:15 | REEL (23.7 sn) | Tek seferlik lisans vs yıllık ücret (30.000 ₺ + KDV, hosting ayrı) | videos/teleks-lisans-vs-yillik-ucret.mp4 (sablon/v6.html) | 462884372 |
+| 2026-12-11 16:00 | STORY | Soru: "Haber sitenizin en büyük derdi ne?" (A–D) | gorseller/2026-12-11/hikaye-soru-dert.jpg | 462884405 |
