@@ -9,3 +9,16 @@ NOT: Aşağıdaki ilk 4 video 9–10 Aralık 2026 gecesi Oğuzhan tarafından EL
 | 2026-12-11 10:05 | REEL | Search Console dertleri | videos/teleks-search-console-dertleri.mp4 | elle paylaşıldı |
 | 2026-12-11 18:10 | TRIAL_REEL | Konuşarak haber girme | videos/teleks-konusarak-haber-gir.mp4 | elle paylaşıldı |
 | 2026-12-10 00:53 | REEL | Müşteri hikâyesi: Gerçek Taraf (%300+ haber, %100+ trafik) — Metricool ile otomatik yayınlandı | videos/teleks-gercek-taraf-hikayesi.mp4 | 461544536 |
+
+## 2026-12-10 (sabah görevi)
+Konu havuzundan kullanılanlar: **Google Haberler'e nasıl girilir** (karusel, Haberciye ipucu #1), **sosyal medyaya otomatik paylaşım** (Trial Reel). Kampanya hikâyesi hatırlatma olarak kullanıldı.
+Not: Metricool'daki 10.12 18:12 TRIAL_REEL kaydı taslak olduğu için 18:15'e yeni içerik kondu. Hikâye Instagram anket çıkartması API ile eklenemiyor; görselde A/B/C seçenekleri var, Oğuzhan yayınlarken çıkartma ekleyebilir.
+
+| Tarih | Tür | İçerik / konu | Dosya | Metricool id |
+|---|---|---|---|---|
+| 2026-12-10 12:00 | STORY | Soru: "Haber sitenizde en çok neye vakit gidiyor?" | gorseller/2026-12-10/hikaye-soru.jpg | 461872497 |
+| 2026-12-10 13:10 | POST (karusel 7 kare) | Haberciye ipucu: Google Haberler'e nasıl girilir? | gorseller/2026-12-10/karusel-google-haberler-1..7.jpg | 461872489 |
+| 2026-12-10 18:15 | TRIAL_REEL (22 sn) | Tek tuşla Facebook/Instagram/Threads'e otomatik paylaşım | videos/teleks-otomatik-sosyal-paylasim.mp4 (sablon/v5.html) | 461872472 |
+| 2026-12-10 20:00 | STORY | Kampanya: Şimdi geç, 1 ay sonra öde | gorseller/2026-12-10/hikaye-kampanya.jpg | 461872507 |
+
+Etkileşim listesi (2026-12-10, tekrar etme): @bursaexpreshaber, @bursapress.com.tr, @kayserianadoluhabergazetesi, @kayserigundemgazetesi, @kayserihaberler, @kocaeligazete, @muglahabergazetesi, @muglagazetesi, @manisameydangazetesi, @manisaolaygazetesi, @manisahaberlericom, @gazetemizmirhaber, @izmir35habercom, @egelobisihaber, @giresunileri, @giresungazetesi, @samsun_haberi, @yerelhavadis, @yerelhabergazetesi, @dortyolhaberajans, @gaziantepgundem, @haber.01, @eskisehirhaberajansicom, @eskisehirhaber26com, @balikesiryenihaber, @balikesirdesondakika, @tekirdagozgurhaber, @canakkalehaberleri, @sakaryamedyatr, @gazetecialierturan
