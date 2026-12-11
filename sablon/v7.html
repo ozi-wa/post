@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+#s1 .line{position:absolute;left:80px;font-weight:900;font-size:100px;line-height:1;letter-spacing:-3px;white-space:nowrap}
+#l3{font-size:200px!important;letter-spacing:-8px!important;transform-origin:0 50%}
+#s1 .q{position:absolute;left:80px;top:1200px;font-weight:700;font-size:46px;opacity:.85;line-height:1.35}
+#s2 .hd{position:absolute;left:80px;right:80px;top:300px;font-weight:900;font-size:66px;line-height:1.1;letter-spacing:-2px}
+.cd{position:absolute;left:80px;right:80px;height:300px;border-radius:34px;background:rgba(255,255,255,.07);border:4px solid rgba(255,45,63,.6);padding:40px 46px 0 180px}
+.cd .no{position:absolute;left:46px;top:46px;width:100px;height:100px;border-radius:50%;background:#e11d2e;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:56px}
+.cd .t{font-weight:900;font-size:62px;line-height:1.1}
+.cd .s{font-weight:700;font-size:44px;margin-top:22px;opacity:.85;line-height:1.25}
+#vs{position:absolute;left:80px;right:80px;top:1420px;font-weight:900;font-size:58px;line-height:1.18}
+#s3 .tag{position:absolute;left:80px;top:260px;background:#e11d2e;font-weight:900;font-size:34px;letter-spacing:3px;padding:14px 28px;border-radius:14px}
+#price{position:absolute;left:80px;top:400px;font-weight:900;font-size:190px;letter-spacing:-6px;line-height:1;white-space:nowrap}
+#pl{position:absolute;left:80px;top:640px;font-weight:900;font-size:76px;line-height:1.08;letter-spacing:-2px}
+.chip2{position:absolute;left:80px;right:60px;min-height:120px;display:flex;align-items:center;gap:28px;font-weight:800;font-size:46px;line-height:1.2}
+.chip2 .ck{width:72px;height:72px}
+#note{position:absolute;left:80px;right:80px;top:1560px;font-weight:600;font-size:34px;opacity:.7;line-height:1.35}
+#s4 .h1{position:absolute;left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:96px;line-height:1.04;letter-spacing:-3px}
+#sub{position:absolute;left:0;right:0;top:290px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div class="layer" id="s1">
+  <div class="line" id="l1" style="top:380px">Mobil uygulama</div>
+  <div class="line" id="l2" style="top:500px">için</div>
+  <div class="line red" id="l3" style="top:640px">50.000 ₺</div>
+  <div class="line" id="l4" style="top:880px">mı ödemeli?</div>
+  <div class="q" id="q">Haber sitenizin uygulaması<br><b class="green">bu kadar pahalı olmak zorunda değil.</b></div>
+</div>
+<div class="layer" id="s2">
+  <div class="hd" id="hd">Piyasada haber sitesi<br>mobil uygulaması genelde:</div>
+  <div class="cd" id="c0" style="top:560px"><div class="no">1</div><div class="t">Ayrı satılıyor</div><div class="s">Kampanyada bile<br><span class="red">50.000 ₺</span> fiyatlar var.</div></div>
+  <div class="cd" id="c1" style="top:920px"><div class="no">2</div><div class="t">En üst pakette</div><div class="s">Uygulama için<br><span class="red">40–60 bin ₺</span>’lik paket.</div></div>
+  <div id="vs">Uygulama istiyorsanız<br><span class="red">en pahalıyı</span> almanız gerekiyor.</div>
+</div>
+<div class="layer" id="s3">
+  <div class="tag" id="tg">TELEKS'TE</div>
+  <div id="price">10.000 ₺</div>
+  <div id="pl">Mobil uygulama,<br><span class="green">ek modül olarak.</span></div>
+  <div class="chip2" id="k0" style="top:900px"><div class="ck"></div>Flutter ile geliştirilmiş uygulama</div>
+  <div class="chip2" id="k1" style="top:1050px"><div class="ck"></div>Pakete bağlı değil, ek modül</div>
+  <div class="chip2" id="k2" style="top:1200px"><div class="ck"></div>Haber yazılımı: tek seferlik lisans, tüm modüller</div>
+  <div id="note">Lisans 30.000 ₺ + KDV · Mobil uygulama ek modül 10.000 ₺ · Hosting ayrı.</div>
+</div>
+<div class="layer" id="s4">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div class="h1" id="h1">Şimdi geç,<br><span class="green">1 ay sonra öde.</span></div>
+  <div class="ctr" id="wal" style="top:1010px;font-weight:700;font-size:38px">Memnun kalmazsanız ödemezsiniz</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="url" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+document.querySelectorAll('.ck').forEach(e=>e.innerHTML=CK_SVG.replace(/28/g,'40'));
+const T1=3.4,T2=8.0,T3=12.4;
+window.render=function(t){
+  bg(t);
+  vis('s1',t<T1+.05);vis('s2',t>=T1&&t<T2+.05);vis('s3',t>=T2&&t<T3+.05);vis('s4',t>=T3);
+  if(t<T1+.05){
+    // ilk kare boş olmasın: 50.000 ₺ hemen görünür
+    const p3=eob(seg(t,0,.35)); set('l3',Math.max(.6,seg(t,0,.15)),0,0,1.07-.07*p3);
+    [['l1',.15],['l2',.3],['l4',.5]].forEach(([id,a])=>{const p=eo5(seg(t,a,a+.45));set(id,p,(1-p)*-160,0,1,0,(1-p)*14)});
+    const qp=eo(seg(t,1.2,1.6)); set('q',qp,0,(1-qp)*40);
+    const ex=eio(seg(t,T1-.3,T1)); $('s1').style.transform=`scale(${1+ex*.35})`;$('s1').style.opacity=1-ex;$('s1').style.filter=ex>.05?`blur(${ex*20}px)`:'none';
+  }
+  flash(t,T1,.3,.8);
+  if(t>=T1&&t<T2+.05){
+    const l=t-T1;
+    const hp=eo(seg(l,0,.4)); set('hd',hp,0,(1-hp)*-60);
+    [0,1].forEach(i=>{const a=.6+i*.8;const p=eob(seg(l,a,a+.4));set('c'+i,seg(l,a,a+.12),(1-p)*-600,0)});
+    const vp=eo(seg(l,2.6,3.0)); set('vs',vp,0,(1-vp)*40);
+    const ex=eio(seg(t,T2-.3,T2)); $('s2').style.transform=`translateY(${-ex*1920}px)`;
+  }
+  if(t>=T2&&t<T3+.05){
+    const l=t-T2;
+    const en=eo(seg(l,0,.4)); $('s3').style.transform=`translateY(${(1-en)*1920}px)`;
+    const tp=eo(seg(l,.2,.5)); set('tg',tp,(1-tp)*-80,0);
+    const pp=eob(seg(l,.35,.8)); set('price',seg(l,.35,.45),0,0,1.5-.5*pp);
+    const lp=eo(seg(l,.8,1.2)); set('pl',lp,0,(1-lp)*40);
+    [0,1,2].forEach(i=>{const a=1.4+i*.35;const p=eob(seg(l,a,a+.35));set('k'+i,seg(l,a,a+.12),(1-p)*-500,0)});
+    const np=eo(seg(l,2.6,2.9)); set('note',np*.7,0,0);
+    const ex=eio(seg(t,T3-.3,T3)); $('s3').style.opacity=1-ex;
+  }
+  if(t>=T3){
+    const l=t-T3;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const hp=eo5(seg(l,.2,.7)); set('h1',hp,0,(1-hp)*60,1,0,(1-hp)*12);
+    const wl=eo(seg(l,1.0,1.3)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.1,1.55)); const pulse=l>2?1+Math.max(0,Math.sin((l-2)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.1,1.25),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.4,1.7)); set('url',up,0,(1-up)*20);
+  }
+};
+installHolds([[1.7,1.6],[6.5,2.0],[11.4,2.0],[14.2,2.6]]);
+window.render(0);
+</script></body></html>
