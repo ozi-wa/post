@@ -34,3 +34,16 @@ Not: 11.12 10:05 ve 18:10'daki Metricool kayıtları taslak (draft); 10:15 Reels
 | 2026-12-11 09:00 | STORY | Haberciye ipucu: Discover'da görünmek için görsel kuralları | gorseller/2026-12-11/hikaye-ipucu-discover.jpg | 462884389 |
 | 2026-12-11 10:15 | REEL (23.7 sn) | Tek seferlik lisans vs yıllık ücret (30.000 ₺ + KDV, hosting ayrı) | videos/teleks-lisans-vs-yillik-ucret.mp4 (sablon/v6.html) | 462884372 |
 | 2026-12-11 16:00 | STORY | Soru: "Haber sitenizin en büyük derdi ne?" (A–D) | gorseller/2026-12-11/hikaye-soru-dert.jpg | 462884405 |
+
+## 2026-12-11 (sabah görevi)
+Metricool kontrolü (11–13.12): 18:00–18:30 dilimi 18:15 REEL (id 463014505, taslak değil) ile dolu olduğu için bugünkü TRIAL_REEL üretilmedi. 12–13.12 için planlı paylaşım yok.
+Konu havuzundan kullanılan: **haber sitesi hızı (Core Web Vitals)** (karusel, Haberciye ipucu #2). Discover (dün hikâyede işlendi), 404 ve "Keşfedildi – dizine eklenmedi" (Search Console Reels'i, 1 hafta kuralı) bu sefer atlandı; sıradaki karusel adayları: Discover, BİK 2027 teknik kuralları.
+Eşikler Google'ın Core Web Vitals "iyi" eşikleri: LCP ≤ 2,5 sn, INP ≤ 200 ms, CLS ≤ 0,1. Üretim betiği: sablon/gorsel_2026_12_11_sabah.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Metricool id |
+|---|---|---|---|---|
+| 2026-12-11 12:00 | STORY | Soru: "Haberi çoğunlukla nereden giriyorsunuz?" (A–C) | gorseller/2026-12-11/hikaye-soru-cihaz.jpg | 463418996 |
+| 2026-12-11 13:10 | POST (karusel 7 kare) | Haberciye ipucu: Haber siteniz yavaş mı? Core Web Vitals | gorseller/2026-12-11/karusel-site-hizi-1..7.jpg | 463418991 |
+| 2026-12-11 20:00 | STORY | Kampanya hatırlatma: "Taşımayı erteliyor musunuz? Şimdi geç, 1 ay sonra öde" | gorseller/2026-12-11/hikaye-kampanya-hatirlatma.jpg | 463419006 |
+
+Etkileşim listesi (2026-12-11, tekrar etme): @trabzon360haber, @trabzonhabermerkez, @61saatcom, @kuzeyekspresgazetesi, @trabzongundemhaber, @haber61net_, @akcaabatajans, @konyahaber, @konyaguncelcomtr, @imzahaber, @haberkonya, @konyasondakika, @antalyahaberleri, @gazipasahaber, @kumlucahaberleri07, @antalyahakkindacom, @lidergazetem, @denizlihabercom, @denizlihizmetgazetesi, @nehaberdenizli, @haber20denizli, @denizliaktuel, @mersinhaber, @mersinonlinehaber, @torosgazetesi, @adanaulusgazetesi, @adana.haber.ajansi, @midyathabergazetesi, @ayintabgzt, @candanhaber
