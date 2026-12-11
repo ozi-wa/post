@@ -47,3 +47,16 @@ Eşikler Google'ın Core Web Vitals "iyi" eşikleri: LCP ≤ 2,5 sn, INP ≤ 200
 | 2026-12-11 20:00 | STORY | Kampanya hatırlatma: "Taşımayı erteliyor musunuz? Şimdi geç, 1 ay sonra öde" | gorseller/2026-12-11/hikaye-kampanya-hatirlatma.jpg | 463419006 |
 
 Etkileşim listesi (2026-12-11, tekrar etme): @trabzon360haber, @trabzonhabermerkez, @61saatcom, @kuzeyekspresgazetesi, @trabzongundemhaber, @haber61net_, @akcaabatajans, @konyahaber, @konyaguncelcomtr, @imzahaber, @haberkonya, @konyasondakika, @antalyahaberleri, @gazipasahaber, @kumlucahaberleri07, @antalyahakkindacom, @lidergazetem, @denizlihabercom, @denizlihizmetgazetesi, @nehaberdenizli, @haber20denizli, @denizliaktuel, @mersinhaber, @mersinonlinehaber, @torosgazetesi, @adanaulusgazetesi, @adana.haber.ajansi, @midyathabergazetesi, @ayintabgzt, @candanhaber
+
+## 2026-12-11 (akşam görevi → 12 Aralık içerikleri)
+Metricool kontrolü (12–13.12): planlı paylaşım yoktu, tüm dilimler boştu.
+Konu: öncelikli fikir #1 **mobil uygulama** (firma adı yok; piyasa rakamları plan/raporlar/2026-12-11-rakip-performans.md'deki herkese açık fiyatlardan: ayrı satışta kampanyada 50.000 ₺, üst pakette 40–60 bin ₺). Reels ilk karede doğrudan büyük rakamla açılıyor (3 sn kaydırma sorunu için). Hikâye ipucu: **haber URL yapısı** (kaynak: Google Search Central URL yapısı rehberi) + taşımada eski link yönlendirme.
+Haftalık zorunlular: müşteri örneği (Gerçek Taraf, 10.12) ve lisans vs yıllık ücret (11.12) bu hafta zaten yapıldı; 1 hafta tekrar kuralı nedeniyle bu sefer üretilmedi. Sonraki hafta (17.12 sonrası) Gerçek Taraf Reels'i yeniden yapılabilir.
+Analitik (04–11.12): takipçi 1, kazanılan takipçi 0, Reels izlenme 297 (09.12), Reels etkileşim 4, toplam içerik 6 (09.12: 5, 10.12: 1). 10–11.12 verisi Metricool'da henüz işlenmedi. Reels erişimin neredeyse tamamını getiriyor → Reels ağırlığı sürüyor.
+Not: Soru hikâyesine Oğuzhan yayınlarken anket/soru çıkartması ekleyebilir. Üretim: sablon/v7.html, plan7.json, gorsel_2026_12_12.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Metricool id |
+|---|---|---|---|---|
+| 2026-12-12 09:00 | STORY | Haberciye ipucu: Haber adresi (URL) nasıl olmalı? | gorseller/2026-12-12/hikaye-ipucu-url.jpg | 464366381 |
+| 2026-12-12 10:15 | REEL (23.2 sn) | Mobil uygulama için 50.000 ₺ mi? Teleks'te ek modül 10.000 ₺ | videos/teleks-mobil-uygulama-maliyeti.mp4 (sablon/v7.html) | 464366358 |
+| 2026-12-12 16:00 | STORY | Soru: "Haber sitenizin mobil uygulaması var mı?" (A–D) | gorseller/2026-12-12/hikaye-soru-uygulama.jpg | 464366413 |
