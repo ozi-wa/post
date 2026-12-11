@@ -24,6 +24,14 @@ Her görev bu dosyayı baştan sona okuyarak başlar.
 - Haftada 2 müşteri/örnek içeriği, haftada 1 "tek seferlik lisans vs yıllık ücret" kıyası (firma adı vermeden).
 
 ## Konu havuzu (sırayla dön, plan/gecmis.md'de kullanılanları işaretle)
+**Öncelikli (rakip raporu 2026-12-11, plan/raporlar/2026-12-11-rakip-performans.md):**
+1. Reels: "Mobil uygulama için 50–60 bin mi ödemeli?" — ilk saniyede soru+rakam; Teleks Flutter uygulaması ek modül 10.000 ₺ (firma adı yok).
+2. Karusel: "Haber yazılımı alırken sorulacak 7 soru" (lisans, sunucu, mobil, Google News/BİK hangi pakette, taşıma, yıllık yenileme, destek) → Teleks'te tüm modüller tek lisansta.
+3. Reels: "Yapay zekâ haberinizi yazmasın, hızlandırsın" — AI başlık/spot önerisi → editör onayı → yayın.
+4. Karusel: "BİK 2027 teknik kuralları: siteniz hazır mı?"
+5. Reels: "Site taşırken trafiğiniz sıfırlanmasın" — eski link yönlendirme + ücretsiz taşıma; kapanışta 1 ay sonra öde.
+Reels notu (Metricool): izleyicilerin %82–96'sı ilk 3 sn'de kaydırıyor → ilk karede logo değil, büyük soru/rakam ile başla. Açıklamayı yalnızca hashtag bırakma.
+
 Google Haberler'e nasıl girilir · Discover'a düşmenin kuralları · 404 hataları neden olur · "Keşfedildi – dizine eklenmedi" ·
 BİK 2027 teknik kuralları · haber sitesi hızı (Core Web Vitals) · AdSense geliri artırma · manşet düzeni · son dakika akışı ·
 sosyal medyaya otomatik paylaşım · editör onay akışı · revizyon geçmişi · yapay zekâ ile başlık/spot · telefondan haber girme ·
