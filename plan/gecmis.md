@@ -74,3 +74,14 @@ Not: Soru hikâyesine Oğuzhan yayınlarken anket/soru çıkartması ekleyebilir
 | 2026-12-12 20:00 | STORY | Kampanya: "2027'ye yeni haber sitesiyle girin. Şimdi geç, 1 ay sonra öde" | gorseller/2026-12-12/hikaye-kampanya-2027.jpg | 464840455 |
 
 Etkileşim listesi (2026-12-12, tekrar etme): @orduhayatgazete, @ordudetayhaber, @yeniorduhaber, @ordutribungazetesi, @orduyenidonem.com.tr, @diyarbakirhaber, @amednews, @tigrishabercom, @diyarbakir.soz, @cegamedya, @erzurumgazetesicomtr, @erzurumolaygazetesi, @erzurumyenigungazetesi, @erzurumportalihaber, @erzurumsonhaber, @kentt09, @aydinsesgzt, @gazete.aydin, @ayyildizaydinhaber, @guneyegehaber, @hataygazetesi1955, @asigazetesihatay, @hatayhaberajansi, @hataysesgazetesi, @hataynabizgazetesi, @malatyailkhaber, @malatyanethabergzt, @_www.malatyahaber.com_, @ajansmalatya, @malatyahaberoku
+
+## 2026-12-12 (öğleden sonra, Oğuzhan'ın isteğiyle → 13 Aralık içerikleri)
+Oğuzhan panel sürüm geçmişini paylaştı (özet: plan/ozellikler.md) ve "paylaşımlara devam et" dedi. 13–14.12 Metricool'da boştu.
+Konu: yeni özellik **canlı haberde maç kartı** (Pazar maç günü için Reels; takım/oyuncu adları hayali, ekranda ve açıklamada belirtildi) + **"Bu hafta Teleks'e ne geldi?"** hikâye serisinin ilki (maç kartı, manşet kilitleme, Google Drive yedeği).
+13.12'de dolu dilimler: 09:00 STORY, 10:15 REEL. Akşam görevi kalan dilimleri (hikâyeler, akşam Trial Reel) doldurabilir; Pazar karusel yok.
+Üretim: sablon/v9.html, plan9.json, gorsel_2026_12_13.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Metricool id |
+|---|---|---|---|---|
+| 2026-12-13 09:00 | STORY | Bu hafta Teleks'e ne geldi? 3 yenilik | gorseller/2026-12-13/hikaye-bu-hafta-yenilikler.jpg | 465091172 |
+| 2026-12-13 10:15 | REEL (24.4 sn) | Maçı canlı anlatırken skoru elle mi güncelliyorsunuz? Maç kartı | videos/teleks-canli-mac-karti.mp4 (sablon/v9.html) | 465091152 |

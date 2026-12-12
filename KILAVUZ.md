@@ -33,7 +33,7 @@ Her görev bu dosyayı baştan sona okuyarak başlar.
 3. ✅ (12.12 Trial Reel) Reels: "Yapay zekâ haberinizi yazmasın, hızlandırsın" — AI başlık/spot önerisi → editör onayı → yayın.
 4. Karusel: "BİK 2027 teknik kuralları: siteniz hazır mı?"
 5. Reels: "Site taşırken trafiğiniz sıfırlanmasın" — eski link yönlendirme + ücretsiz taşıma; kapanışta 1 ay sonra öde.
-6. Reels: "Maçı canlı anlatırken skoru elle mi güncelliyorsunuz?" — canlı haberde maç kartı (hafta sonu maç günlerinde öne al).
+6. ✅ (13.12 REEL) Reels: "Maçı canlı anlatırken skoru elle mi güncelliyorsunuz?" — canlı haberde maç kartı (hafta sonu maç günlerinde öne al).
 7. Reels/karusel: "Arşiviniz kimde?" — her gün kendi Google Drive'ınıza otomatik yedek.
 8. Karusel: "Haberiniz yapay zekâ kokuyor mu?" — yapay zekâ izi göstergesi + insan dokunuşu ipuçları.
 9. Reels: "Manşetiniz kendi kendine kayıyor mu?" — manşet kilitleme.
