@@ -2,7 +2,9 @@
 # Tamamen sentezlenir (telif yok). Kullanım:
 #   python3 music3.py '{"dur":24,"intro":5,"out":"m.wav","style":"lofi","key":0,"seed":3,
 #                       "beeps":[],"risers":[],"booms":[],"whoosh":[],"ticks":[],"pops":[]}'
-# style: haber | lofi | synthwave | marimba | trap | piyano | house | gerilim | turku
+# style: haber | lofi | synthwave | marimba | trap | piyano | house | gerilim | turku | gizem
+# gizem: karanlık dron + saat tik-takı + kalp atışı, sahne vurguları; "lift" saniyesinde sıcak/umutlu akora açılır.
+#   ek alanlar: "lift": sn, "clock": [bas,son] tik-tak aralığı, "pings": [sn], "booms": [sn], "risers": [sn bitiş]
 # turku: bağlama (Karplus-Strong, çift tel + tezene tremolosu), darbuka, aksak 9/8 (2+2+2+3), hicaz/uşşak dizisi, dem (drone).
 #   ek alanlar: "makam": "hicaz"|"ussak" (varsayılan seed'e göre), "tempo": sekizlik süresi sn (vars. 0.17)
 # key: yarım ses kaydırma (-6..+6), seed: melodi/ritim varyasyonu. Stil+key+seed üçlüsünü plan/gecmis.md'ye yaz.
@@ -74,6 +76,47 @@ STY={
  'gerilim':  dict(beat=.45,prog=[(40,MIN),(40,MIN),(41,MAJ),(39,MAJ)],drums='tick',bass='808',lead='saw'),
 }
 
+
+# --- GİZEM (sinematik gerilim → çözülme) ---
+if STYLE=='gizem':
+    LIFT=float(CFG.get('lift',DUR*0.6)); tt=np.arange(N)/SR; base=38+KEY  # D2 civarı
+    def f_(m): return 440*2**((m-69)/12)
+    # karanlık dron: kök + küçük ikili (gerilim) + oktav, yavaş filtre nefesi
+    dark=np.zeros(N)
+    for m,g in ((base,1),(base+12,.5),(base+13,.18),(base+19,.25)):
+        for dt in (-.4,.4): dark+=g*np.sin(2*np.pi*(f_(m)+dt)*tt+rng.random()*6)
+    dark*=(0.75+0.25*np.sin(2*np.pi*0.18*tt))
+    dk_env=np.clip(tt/1.2,0,1)*np.clip((LIFT+0.6-tt)/0.8,0,1)
+    out[:,0]+=dark*dk_env*.16; out[:,1]+=np.roll(dark,300)*dk_env*.16
+    # yüksek, cam gibi titreşen ton (esrarengiz)
+    glass=np.sin(2*np.pi*f_(base+43)*tt)*(0.5+0.5*np.sin(2*np.pi*3.1*tt))*np.clip((tt-0.5)/2,0,1)*np.clip((LIFT-0.3-tt)/1.0,0,1)
+    out[:,0]+=glass*.025; out[:,1]+=glass*.03
+    # kalp atışı (lift'e kadar)
+    hb=float(CFG.get('heart',0.86))
+    t0=0.2
+    while t0<LIFT-0.4:
+        k=kick(True); add(k*np.exp(-np.arange(len(k))/SR*4),t0,.55); add(k*np.exp(-np.arange(len(k))/SR*4),t0+0.22,.35); t0+=hb
+    # saat tik-takı
+    c0,c1=CFG.get('clock',[0,4])
+    x=c0; i=0
+    while x<c1: add(tick(2600 if i%2==0 else 2100),x,.12,(-1)**i*.35); x+=0.5; i+=1
+    for p_ in CFG.get('pings',[]): add(bell(f_(base+36),1.6),p_,.22,.2); add(bell(f_(base+43),1.2),p_+.12,.12,-.2)
+    for b_ in CFG.get('booms',[]): add(boom(),b_,.9); add(lp(riser(.6)[::-1],5),b_,.18)
+    for r_ in CFG.get('risers',[]): add(lp(riser(1.2),5),r_-1.2,.3)
+    # çözülme: sıcak majör akorlar + yumuşak piyano arpej
+    prog=[(base+12,MAJ),(base+12+7,MAJ),(base+12+9,MIN),(base+12+5,MAJ)]
+    BT=0.55; k=0; t1=LIFT
+    add(whoosh(.8),LIFT-.5,1.0); add(boom(),LIFT,.45)
+    while t1<DUR:
+        r,iv=prog[k%4]; ch=[f_(r+12+i) for i in iv]
+        add(pad(ch,4*BT,1.0),t1,.3)
+        for j in range(4): add(piano(ch[(j+k)%3]*2,BT*1.4),t1+j*BT,.14,(-1)**j*.25)
+        add(sub808(f_(r-12),4*BT),t1,.25)
+        t1+=4*BT; k+=1
+    out*=np.clip((DUR-tt)/1.2,0,1)[:,None]*np.clip(tt/0.05,0,1)[:,None]
+    out=out/np.max(np.abs(out)); out=np.tanh(out*1.5)/np.tanh(1.5)*0.85
+    w=wave.open(CFG['out'],'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+    w.writeframes((out*32767).astype('<i2').tobytes()); w.close(); print('ok',STYLE,KEY,SEED); sys.exit(0)
 # --- TÜRKÜ (bağlama + darbuka, aksak 9/8) ---
 def pluck(f,d,bright=0.5,decay=0.996):
     n=int(d*SR); P=max(2,int(SR/f)); y=np.zeros(n+P+1)
