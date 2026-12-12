@@ -19,6 +19,8 @@ Her görev bu dosyayı baştan sona okuyarak başlar.
 - Kampanya: **"Şimdi geç, 1 ay sonra öde"** — site taşınır, ayarlar yapılır, 1 ay kullanılır; memnun kalınmazsa ödenmez.
 - YAPMA: uydurma rakam/müşteri/yorum; rakip firmayı adıyla kötüleme; Google/Meta logosu taklidi; telif müzik; gerçek kişilerin fotoğrafı.
   Sonuç vaadi ("kesin 1. sıra", "garanti trafik") verme; "kaynağı çözülür", "altyapısı hazır" gibi dürüst ifadeler kullan.
+- **Taşıma dili (Oğuzhan, 13.12.2026):** "eski linkleri yönlendiriyoruz / linkler yönlendirilir" ASLA deme (yazıda, seslendirmede, açıklamada).
+  Bunun yerine "link kaybı yaşamazsınız" / "link kaybı asla yaşamıyorsunuz" de.
 
 ## Tempo (haftalık hedef)
 - Günde 2 Reels: sabah 10:00–10:30 arası normal REEL, akşam 18:00–18:30 arası TRIAL_REEL.
