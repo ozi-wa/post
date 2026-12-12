@@ -104,3 +104,11 @@ Not: Soru hikâyesine Oğuzhan yayınlarken anket/soru çıkartması ekleyebilir
 
 ## 2026-12-13 00:52 — otomatik yayına geçiş
 Oğuzhan bildirimle uğraşmak istemediğini söyledi. 13.12'deki 4 paylaşım autoPublish: true yapıldı (yeni idler yukarıdaki tablolarda). Bundan sonra tüm paylaşımlar autoPublish: true planlanır (KILAVUZ.md güncellendi).
+
+## 2026-12-13 01:15 — ilk seslendirmeli Reels (test, Oğuzhan'ın isteğiyle)
+Strateji değişikliği (KILAVUZ "STRATEJİ" bölümü): yazılımı övme, statükonun bedelini anlat. Seslendirme Oğuzhan'ın ElevenLabs'ta okuttuğu metin (ses/tasima-gece-yarisi.mp3, 26,4 sn).
+Fon: music3.py yeni "turku" stili (bağlama + darbuka, aksak 9/8). Miks: ffmpeg adelay=300, müzik 0.35 + sidechaincompress, loudnorm -14 LUFS.
+
+| Tarih | Tür | İçerik / konu | Dosya | Metricool id |
+|---|---|---|---|---|
+| 2026-12-13 13:00 | REEL (27,6 sn, seslendirmeli, otomatik yayın) | "Gece yarısı son dakika… ve aramada yoksunuz" — site taşıma korkusu, link kaybı yaşamazsınız, 1 ay sonra öde | videos/teleks-gece-yarisi-tasima-seslendirmeli.mp4 (sablon/v10.html) · müzik: turku/hicaz/0/4 | 465659246 |
