@@ -117,3 +117,10 @@ Fon: music3.py yeni "turku" stili (bağlama + darbuka, aksak 9/8). Miks: ffmpeg 
 Metricool otomatik yayın "You have reached your Metricool account limit" hatası verdi; Oğuzhan'ın telefonunda Metricool uygulaması YOK → bildirimli (autoPublish:false) paylaşımlar hiç ulaşmadı, 10–12.12 bildirimli kayıtlar büyük ihtimalle yayınlanmadı.
 Oğuzhan Windsor.ai for Social Media bağlantısını kurdu (Instagram hesabı 17841455290310938). Gece yarısı Reels'i oradan yayınlandı: media id 18361369336270450 (01:30), ilk yorum eklendi. Metricool'daki 465669085 kaydı kullanılmadı.
 Kalite: Oğuzhan paylaşımdan sonra görüntünün bozulduğunu söyledi; kaynak 3 Mbps idi. Kılavuza yüksek bit hızlı son kodlama eklendi, arka plan hareketi yavaşlatıldı.
+
+## 2026-12-13 ~02:00 — "Aynı haber, iki site" Reels (Oğuzhan'ın isteğiyle, Windsor.ai ile anında yayın)
+Kurgu: üst yarı klasik panel (elle başlık, görsel hatası, tek tek sosyal paylaşım), alt yarı Teleks yapay zekâ bağlayıcısı (sesle komut → anında yayın, 3 haber). Seslendirme ElevenLabs (ses/ayni-haber-iki-site.mp3, 1.12x hızlandırıldı). Fon: house/-1/12. Kodlama: yeni yüksek bit hızı ayarı.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-13 ~02:00 | REEL (37,8 sn, seslendirmeli) | Aynı haber, iki site: klasik panel vs Teleks yapay zekâ | videos/teleks-ayni-haber-iki-site.mp4 (sablon/v11.html) · müzik: house/-1/12 | 18084876305754562 (Windsor.ai) |
