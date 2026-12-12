@@ -112,3 +112,8 @@ Fon: music3.py yeni "turku" stili (bağlama + darbuka, aksak 9/8). Miks: ffmpeg 
 | Tarih | Tür | İçerik / konu | Dosya | Metricool id |
 |---|---|---|---|---|
 | 2026-12-13 13:00 | REEL (27,6 sn, seslendirmeli, otomatik yayın) | "Gece yarısı son dakika… ve aramada yoksunuz" — site taşıma korkusu, link kaybı yaşamazsınız, 1 ay sonra öde | videos/teleks-gece-yarisi-tasima-gizem.mp4 (sablon/v10.html) · müzik: gizem/0/5 (lift 17.3) — türkü fon beğenilmedi | 465663469 (eski 465659246) |
+
+## 2026-12-13 01:30 — Metricool sınırı ve Windsor.ai
+Metricool otomatik yayın "You have reached your Metricool account limit" hatası verdi; Oğuzhan'ın telefonunda Metricool uygulaması YOK → bildirimli (autoPublish:false) paylaşımlar hiç ulaşmadı, 10–12.12 bildirimli kayıtlar büyük ihtimalle yayınlanmadı.
+Oğuzhan Windsor.ai for Social Media bağlantısını kurdu (Instagram hesabı 17841455290310938). Gece yarısı Reels'i oradan yayınlandı: media id 18361369336270450 (01:30), ilk yorum eklendi. Metricool'daki 465669085 kaydı kullanılmadı.
+Kalite: Oğuzhan paylaşımdan sonra görüntünün bozulduğunu söyledi; kaynak 3 Mbps idi. Kılavuza yüksek bit hızlı son kodlama eklendi, arka plan hareketi yavaşlatıldı.

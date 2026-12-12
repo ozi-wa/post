@@ -7,7 +7,7 @@ const eob=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x
 const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
 function vis(id,on){$(id).style.display=on?'block':'none'}
 function set(id,o,tx=0,ty=0,s=1,r=0,blur=0){const e=$(id);e.style.opacity=o;e.style.transform=`translate(${tx}px,${ty}px) scale(${s}) rotate(${r}deg)`;e.style.filter=blur>0.3?`blur(${blur}px)`:'none'}
-function bg(t){t=(window.__REAL!==undefined)?window.__REAL:t;$('grid').style.transform=`translate(${-(t*30)%90}px,${-(t*45)%90}px)`;
+function bg(t){t=(window.__REAL!==undefined)?window.__REAL:t;$('grid').style.transform=`translate(${-(t*8)%90}px,${-(t*12)%90}px)`;
   $('glow').style.transform=`translate(${Math.sin(t*.8)*120}px,${Math.cos(t*.6)*140}px)`;
   if($('glow2'))$('glow2').style.transform=`translate(${Math.cos(t*.7)*140}px,${Math.sin(t*.5)*120}px)`;}
 function flash(t,at,len=.25,peak=.85){const p=t<at?0:Math.max(0,1-(t-at)/len);$('flash').style.opacity=p*peak}

@@ -107,7 +107,12 @@ Yeni Reels:
    Seçilen "müzik: stil/key/seed" bilgisini gecmis.md tablosunda içerik satırına yaz. Müzik tamamen sentez, telif yok.
    (zamanlar gerçek saniye; holdları hesaba kat — plan.json üretimi için v1/v2 örneğine bak).
 4. Render: `python3 render2.py vNN.html '[[0,a],[a,b],...]'` → `vNN_scK.mp4`; concat + ses:
-   `ffmpeg -f concat -i list.txt -c copy v.mp4 && ffmpeg -i v.mp4 -i mNN.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart videos/AD.mp4`
+   `ffmpeg -f concat -i list.txt -c copy v.mp4` → SON ÇIKIŞI MUTLAKA YÜKSEK BİT HIZIYLA YENİDEN KODLA (Instagram kendi sıkıştırması yaptığı için
+   kaynak 3 Mbps olursa paylaşımda bulanıklaşıyor — Oğuzhan 13.12 şikâyeti):
+   `ffmpeg -i v.mp4 -i ses_mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -profile:v high -level 4.2 -pix_fmt yuv420p -b:v 12M -maxrate 15M -bufsize 24M -g 60 -keyint_min 30 -sc_threshold 0 -r 30 -c:a aac -ar 48000 -b:a 256k -shortest -movflags +faststart videos/AD.mp4`
+   Tasarım: tüm ekranı kaplayan hareketli ince desenler ve büyük bulanık parlamalar Instagram sıkıştırmasında bloklanır; arka plan hareketi yavaş
+   (common.js bg yavaşlatıldı), yazılar kalın ve büyük, ince çizgiler en az 4 px.
+   Yayın: Instagram'a doğrudan Windsor.ai bağlantısıyla (create_video_post) atılırsa Metricool sınırına takılmaz (13.12'den itibaren Metricool ücretsiz plan otomatik yayın sınırı doldu).
 5. Süre: 15–30 sn. Her Reels'in son sahnesi: TELEKS + HABER YAZILIMI, WhatsApp butonu, teleks.com.tr.
 
 Karusel/hikâye: aynı tasarım diliyle HTML yaz, Playwright ile 1080x1350 (karusel) / 1080x1920 (hikâye) JPEG (kalite 92) çek → `gorseller/` altına.
