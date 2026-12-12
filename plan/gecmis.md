@@ -83,8 +83,8 @@ Konu: yeni özellik **canlı haberde maç kartı** (Pazar maç günü için Reel
 
 | Tarih | Tür | İçerik / konu | Dosya | Metricool id |
 |---|---|---|---|---|
-| 2026-12-13 09:00 | STORY | Bu hafta Teleks'e ne geldi? 3 yenilik | gorseller/2026-12-13/hikaye-bu-hafta-yenilikler.jpg | 465091172 |
-| 2026-12-13 10:15 | REEL (24.4 sn) | Maçı canlı anlatırken skoru elle mi güncelliyorsunuz? Maç kartı | videos/teleks-canli-mac-karti-trap.mp4 (sablon/v9.html) · müzik: trap/-2/7 | 465240131 (eski id 465091152) |
+| 2026-12-13 09:00 | STORY | Bu hafta Teleks'e ne geldi? 3 yenilik | gorseller/2026-12-13/hikaye-bu-hafta-yenilikler.jpg | 465638237 (eski 465091172) |
+| 2026-12-13 10:15 | REEL (24.4 sn) | Maçı canlı anlatırken skoru elle mi güncelliyorsunuz? Maç kartı | videos/teleks-canli-mac-karti-trap.mp4 (sablon/v9.html) · müzik: trap/-2/7 | 465638261 (eski 465240131, 465091152) |
 
 Müzik notu (12.12 öğleden sonra): Oğuzhan "tüm postlarda aynı müziği kullanma" dedi. 10.12–12.12 videolarının hepsi music2.py ile aynı parçayı kullanıyordu (stil "haber").
 Yeni üretici sablon/music3.py (8 stil). Henüz yayınlanmamış iki video yeni müzikle yeniden kodlandı ve Metricool kayıtları güncellendi.
@@ -99,5 +99,8 @@ Not: Soru hikâyesine Oğuzhan yayınlarken anket/soru çıkartması ekleyebilir
 
 | Tarih | Tür | İçerik / konu | Dosya | Metricool id |
 |---|---|---|---|---|
-| 2026-12-13 09:40 | STORY | Haberciye ipucu: Canlı haber anlatırken 4 kural | gorseller/2026-12-13/hikaye-ipucu-canli-haber.jpg | 465490586 |
-| 2026-12-13 16:00 | STORY | Soru: "Sitenizde canlı haber kullanıyor musunuz?" (A–D) | gorseller/2026-12-13/hikaye-soru-canli-haber.jpg | 465490617 |
+| 2026-12-13 09:40 | STORY | Haberciye ipucu: Canlı haber anlatırken 4 kural | gorseller/2026-12-13/hikaye-ipucu-canli-haber.jpg | 465638243 (eski 465490586) |
+| 2026-12-13 16:00 | STORY | Soru: "Sitenizde canlı haber kullanıyor musunuz?" (A–D) | gorseller/2026-12-13/hikaye-soru-canli-haber.jpg | 465638251 (eski 465490617) |
+
+## 2026-12-13 00:52 — otomatik yayına geçiş
+Oğuzhan bildirimle uğraşmak istemediğini söyledi. 13.12'deki 4 paylaşım autoPublish: true yapıldı (yeni idler yukarıdaki tablolarda). Bundan sonra tüm paylaşımlar autoPublish: true planlanır (KILAVUZ.md güncellendi).

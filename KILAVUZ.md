@@ -80,7 +80,7 @@ Karusel/hikâye: aynı tasarım diliyle HTML yaz, Playwright ile 1080x1350 (karu
 - Dosyaları commit et ve `git -c push.negotiate=true push origin master` ile gönder.
 - Medya linki: `https://raw.githubusercontent.com/ozi-wa/post/master/<yol>` (önce curl -sI ile 200 döndüğünü doğrula).
 - Metricool brand/blogId: **8721046**, zaman dilimi Europe/Istanbul. Araç: createScheduledPost.
-- Zamanlanmış (gözetimsiz) görevlerde `autoPublish: false` kullan: paylaşım saatinde Oğuzhan'ın Metricool uygulamasına bildirim gider, o yayınlar.
+- **`autoPublish: true` kullan (Oğuzhan'ın isteği, 13.12.2026: "bildirimle uğraşmak istemiyorum").** Paylaşımlar saatinde Metricool üzerinden kendiliğinden yayınlanır; instagramData içine de `"autoPublish": true` yaz. Hikâyelerde text boş kalmalı. Otomatik yayın olduğu için yayından önce görseli/videoyu Read ile mutlaka kontrol et.
 - Açıklama: güçlü ilk satır, 3–6 madde, CTA (0850 307 55 13 · teleks.com.tr), 6–8 hashtag (#haberyazılımı #habersitesi #teleks + konuya özel).
 - Yapay zekâ ile üretilmiş gerçekçi görsel içeren paylaşımlarda instagramData.isAiGenerated = true.
 
