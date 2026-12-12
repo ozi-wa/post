@@ -60,3 +60,17 @@ Not: Soru hikâyesine Oğuzhan yayınlarken anket/soru çıkartması ekleyebilir
 | 2026-12-12 09:00 | STORY | Haberciye ipucu: Haber adresi (URL) nasıl olmalı? | gorseller/2026-12-12/hikaye-ipucu-url.jpg | 464366381 |
 | 2026-12-12 10:15 | REEL (23.2 sn) | Mobil uygulama için 50.000 ₺ mi? Teleks'te ek modül 10.000 ₺ | videos/teleks-mobil-uygulama-maliyeti.mp4 (sablon/v7.html) | 464366358 |
 | 2026-12-12 16:00 | STORY | Soru: "Haber sitenizin mobil uygulaması var mı?" (A–D) | gorseller/2026-12-12/hikaye-soru-uygulama.jpg | 464366413 |
+
+## 2026-12-12 (sabah görevi)
+Metricool kontrolü (12–14.12): 12.12'de 09:00 STORY, 10:15 REEL, 16:00 STORY doluydu; 12:00, 13:00–13:30, 18:00–18:30 ve 20:00 dilimleri boştu. 13–14.12 için planlı paylaşım yok.
+Konular: öncelikli fikir #3 **yapay zekâ ile başlık/spot** (Trial Reel; örnek haber ve başlık önerileri temsili, ekranda "Örnek ekran temsilidir" notu var) ve öncelikli fikir #2 **Haber yazılımı alırken sorulacak 7 soru** (karusel, Haberciye ipucu #3; firma adı yok, Teleks cevapları KILAVUZ'daki gerçek bilgilerden). Kampanya hikâyesi yeni yıl açısıyla ("2027'ye yeni haber sitesiyle girin").
+Not: Soru hikâyesine Oğuzhan yayınlarken anket/soru çıkartması ekleyebilir. Üretim: sablon/v8.html, plan8.json, gorsel_2026_12_12_sabah.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Metricool id |
+|---|---|---|---|---|
+| 2026-12-12 12:00 | STORY | Soru: "Haber yazılımı seçerken sizin için en önemlisi ne?" (A–D) | gorseller/2026-12-12/hikaye-soru-oncelik.jpg | 464840448 |
+| 2026-12-12 13:10 | POST (karusel 7 kare) | Haberciye ipucu: Haber yazılımı alırken sorulacak 7 soru | gorseller/2026-12-12/karusel-7-soru-1..7.jpg | 464840435 |
+| 2026-12-12 18:15 | TRIAL_REEL (24 sn) | Yapay zekâ haberinizi yazmasın, hızlandırsın (başlık/spot önerisi, karar editörde) | videos/teleks-yapay-zeka-hizlandirsin.mp4 (sablon/v8.html) | 464840426 |
+| 2026-12-12 20:00 | STORY | Kampanya: "2027'ye yeni haber sitesiyle girin. Şimdi geç, 1 ay sonra öde" | gorseller/2026-12-12/hikaye-kampanya-2027.jpg | 464840455 |
+
+Etkileşim listesi (2026-12-12, tekrar etme): @orduhayatgazete, @ordudetayhaber, @yeniorduhaber, @ordutribungazetesi, @orduyenidonem.com.tr, @diyarbakirhaber, @amednews, @tigrishabercom, @diyarbakir.soz, @cegamedya, @erzurumgazetesicomtr, @erzurumolaygazetesi, @erzurumyenigungazetesi, @erzurumportalihaber, @erzurumsonhaber, @kentt09, @aydinsesgzt, @gazete.aydin, @ayyildizaydinhaber, @guneyegehaber, @hataygazetesi1955, @asigazetesihatay, @hatayhaberajansi, @hataysesgazetesi, @hataynabizgazetesi, @malatyailkhaber, @malatyanethabergzt, @_www.malatyahaber.com_, @ajansmalatya, @malatyahaberoku

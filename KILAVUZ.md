@@ -26,8 +26,8 @@ Her görev bu dosyayı baştan sona okuyarak başlar.
 ## Konu havuzu (sırayla dön, plan/gecmis.md'de kullanılanları işaretle)
 **Öncelikli (rakip raporu 2026-12-11, plan/raporlar/2026-12-11-rakip-performans.md):**
 1. ✅ (12.12 kullanıldı) Reels: "Mobil uygulama için 50–60 bin mi ödemeli?" — ilk saniyede soru+rakam; Teleks Flutter uygulaması ek modül 10.000 ₺ (firma adı yok).
-2. Karusel: "Haber yazılımı alırken sorulacak 7 soru" (lisans, sunucu, mobil, Google News/BİK hangi pakette, taşıma, yıllık yenileme, destek) → Teleks'te tüm modüller tek lisansta.
-3. Reels: "Yapay zekâ haberinizi yazmasın, hızlandırsın" — AI başlık/spot önerisi → editör onayı → yayın.
+2. ✅ (12.12 kullanıldı) Karusel: "Haber yazılımı alırken sorulacak 7 soru" (lisans, sunucu, mobil, Google News/BİK hangi pakette, taşıma, yıllık yenileme, destek) → Teleks'te tüm modüller tek lisansta.
+3. ✅ (12.12 Trial Reel) Reels: "Yapay zekâ haberinizi yazmasın, hızlandırsın" — AI başlık/spot önerisi → editör onayı → yayın.
 4. Karusel: "BİK 2027 teknik kuralları: siteniz hazır mı?"
 5. Reels: "Site taşırken trafiğiniz sıfırlanmasın" — eski link yönlendirme + ücretsiz taşıma; kapanışta 1 ay sonra öde.
 Reels notu (Metricool): izleyicilerin %82–96'sı ilk 3 sn'de kaydırıyor → ilk karede logo değil, büyük soru/rakam ile başla. Açıklamayı yalnızca hashtag bırakma.
