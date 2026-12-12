@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+#s1 .line{position:absolute;left:80px;font-weight:900;font-size:118px;line-height:1;letter-spacing:-4px;white-space:nowrap}
+#l3{font-size:160px!important;letter-spacing:-6px!important}
+#s1 .q{position:absolute;left:80px;right:80px;top:1240px;font-weight:700;font-size:46px;opacity:.85;line-height:1.35}
+#s2 .lb{position:absolute;left:80px;top:230px;font-weight:800;font-size:36px;letter-spacing:4px;opacity:.75}
+#s2 .hd{position:absolute;left:80px;right:80px;top:290px;font-weight:900;font-size:66px;line-height:1.1;letter-spacing:-2px}
+#pn{position:absolute;left:70px;right:70px;top:480px;height:1080px;border-radius:36px;background:rgba(255,255,255,.06);border:3px solid rgba(255,255,255,.18);padding:44px}
+#pn .ft{font-weight:800;font-size:34px;opacity:.7;margin-bottom:18px}
+.txt{height:26px;border-radius:13px;background:rgba(255,255,255,.22);margin-bottom:20px}
+.ai{font-weight:900;font-size:40px;margin:34px 0 22px;color:#ffd35a}
+.op{position:relative;border-radius:24px;border:3px solid rgba(255,255,255,.25);background:rgba(11,21,48,.7);padding:26px 30px;font-weight:800;font-size:40px;line-height:1.2;margin-bottom:22px}
+.op.sel{border-color:#2ee57a;background:rgba(46,229,122,.14)}
+#badge{position:absolute;right:20px;top:-30px;background:#2ee57a;color:#0b1530;font-weight:900;font-size:30px;padding:10px 22px;border-radius:30px}
+#vs{position:absolute;left:80px;right:80px;top:1620px;font-weight:900;font-size:56px;line-height:1.18}
+#s3 .tag{position:absolute;left:80px;top:300px;background:#e11d2e;font-weight:900;font-size:34px;letter-spacing:3px;padding:14px 28px;border-radius:14px}
+#pl{position:absolute;left:80px;right:60px;top:430px;font-weight:900;font-size:92px;line-height:1.06;letter-spacing:-3px}
+.chip2{position:absolute;left:80px;right:60px;min-height:120px;display:flex;align-items:center;gap:28px;font-weight:800;font-size:46px;line-height:1.2}
+.chip2 .ck{width:72px;height:72px}
+#note{position:absolute;left:80px;right:80px;top:1480px;font-weight:600;font-size:36px;opacity:.7;line-height:1.35}
+#s4 .h1{position:absolute;left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:96px;line-height:1.04;letter-spacing:-3px}
+#sub{position:absolute;left:0;right:0;top:290px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div class="layer" id="s1">
+  <div class="line" id="l1" style="top:400px">Yapay zekâ</div>
+  <div class="line" id="l2" style="top:530px">haberinizi</div>
+  <div class="line red" id="l3" style="top:680px">yazmasın,</div>
+  <div class="line green" id="l4" style="top:870px">hızlandırsın.</div>
+  <div class="q" id="q">Haberi siz yazın, başlık ve spotu<br><b class="green">saniyeler içinde önersin.</b></div>
+</div>
+<div class="layer" id="s2">
+  <div class="lb" id="lb">ÖRNEK HABER GİRİŞİ</div>
+  <div class="hd" id="hd">Haber metni hazır.<br>Başlık için öneri iste:</div>
+  <div id="pn">
+    <div class="ft">Haber metni (muhabirden)</div>
+    <div class="txt" style="width:96%"></div><div class="txt" style="width:88%"></div><div class="txt" style="width:92%"></div><div class="txt" style="width:60%"></div>
+    <div class="ai" id="ait">✦ Yapay zekâ başlık önerileri</div>
+    <div class="op" id="o0">Sahil yoluna yeni bisiklet yolu geliyor</div>
+    <div class="op" id="o1">Belediyeden sahil yoluna bisiklet yolu müjdesi<div id="badge">EDİTÖR SEÇTİ ✓</div></div>
+    <div class="op" id="o2">Bisikletliler için sahilde yeni dönem</div>
+  </div>
+  <div id="vs">Öneri yapay zekâdan,<br><span class="green">karar editörden.</span></div>
+</div>
+<div class="layer" id="s3">
+  <div class="tag" id="tg">TELEKS'TE</div>
+  <div id="pl">Yapay zekâ<br><span class="green">panelin içinde.</span></div>
+  <div class="chip2" id="k0" style="top:760px"><div class="ck"></div>Başlık ve spot önerisi</div>
+  <div class="chip2" id="k1" style="top:910px"><div class="ck"></div>Son söz her zaman editörde</div>
+  <div class="chip2" id="k2" style="top:1060px"><div class="ck"></div>Hız kazanırsınız, üslup sizde kalır</div>
+  <div class="chip2" id="k3" style="top:1210px"><div class="ck"></div>Tek seferlik lisans, tüm modüller dahil</div>
+  <div id="note">Örnek ekran temsilidir · Haber yazılımı lisansı 30.000 ₺ + KDV · Hosting ayrı.</div>
+</div>
+<div class="layer" id="s4">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div class="h1" id="h1">Şimdi geç,<br><span class="green">1 ay sonra öde.</span></div>
+  <div class="ctr" id="wal" style="top:1010px;font-weight:700;font-size:38px">Memnun kalmazsanız ödemezsiniz</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="url" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+document.querySelectorAll('.ck').forEach(e=>e.innerHTML=CK_SVG.replace(/28/g,'40'));
+const T1=3.4,T2=8.6,T3=13.0;
+window.render=function(t){
+  bg(t);
+  vis('s1',t<T1+.05);vis('s2',t>=T1&&t<T2+.05);vis('s3',t>=T2&&t<T3+.05);vis('s4',t>=T3);
+  if(t<T1+.05){
+    const p3=eob(seg(t,0,.35)); set('l3',Math.max(.6,seg(t,0,.15)),0,0,1.07-.07*p3);
+    set('l1',Math.max(.6,seg(t,0,.15)),0,0,1);
+    [['l2',.15],['l4',.45]].forEach(([id,a])=>{const p=eo5(seg(t,a,a+.45));set(id,p,(1-p)*-160,0,1,0,(1-p)*14)});
+    const qp=eo(seg(t,1.2,1.6)); set('q',qp,0,(1-qp)*40);
+    const ex=eio(seg(t,T1-.3,T1)); $('s1').style.transform=`scale(${1+ex*.35})`;$('s1').style.opacity=1-ex;$('s1').style.filter=ex>.05?`blur(${ex*20}px)`:'none';
+  }
+  flash(t,T1,.3,.8);
+  if(t>=T1&&t<T2+.05){
+    const l=t-T1;
+    const hp=eo(seg(l,0,.4)); set('hd',hp,0,(1-hp)*-60); set('lb',hp*.75,0,0);
+    const pp=eo(seg(l,.3,.7)); set('pn',pp,0,(1-pp)*80);
+    const ap=eo(seg(l,1.0,1.3)); set('ait',ap,0,0);
+    const dim=1-.5*seg(l,2.7,3.0);
+    [0,1,2].forEach(i=>{const a=1.3+i*.3;const p=eob(seg(l,a,a+.35));set('o'+i,seg(l,a,a+.12)*(i==1?1:dim),(1-p)*-500,0)});
+    const sp=seg(l,2.7,2.8); $('o1').classList.toggle('sel',sp>0);
+    const bp=eob(seg(l,2.7,3.0)); set('badge',seg(l,2.7,2.8),0,0,.5+.5*bp);
+    const vp=eo(seg(l,3.3,3.7)); set('vs',vp,0,(1-vp)*40);
+    const ex=eio(seg(t,T2-.3,T2)); $('s2').style.transform=`translateY(${-ex*1920}px)`;
+  }
+  if(t>=T2&&t<T3+.05){
+    const l=t-T2;
+    const en=eo(seg(l,0,.4)); $('s3').style.transform=`translateY(${(1-en)*1920}px)`;
+    const tp=eo(seg(l,.2,.5)); set('tg',tp,(1-tp)*-80,0);
+    const lp=eob(seg(l,.35,.8)); set('pl',seg(l,.35,.45),0,0,1.3-.3*lp);
+    [0,1,2,3].forEach(i=>{const a=1.0+i*.35;const p=eob(seg(l,a,a+.35));set('k'+i,seg(l,a,a+.12),(1-p)*-500,0)});
+    const np=eo(seg(l,2.6,2.9)); set('note',np*.7,0,0);
+    const ex=eio(seg(t,T3-.3,T3)); $('s3').style.opacity=1-ex;
+  }
+  if(t>=T3){
+    const l=t-T3;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const hp=eo5(seg(l,.2,.7)); set('h1',hp,0,(1-hp)*60,1,0,(1-hp)*12);
+    const wl=eo(seg(l,1.0,1.3)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.1,1.55)); const pulse=l>2?1+Math.max(0,Math.sin((l-2)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.1,1.25),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.4,1.7)); set('url',up,0,(1-up)*20);
+  }
+};
+installHolds([[1.7,1.6],[7.3,2.4],[12.2,2.2],[14.8,2.6]]);
+window.render(0);
+</script></body></html>
