@@ -13,6 +13,9 @@ Her görev bu dosyayı baştan sona okuyarak başlar.
   87 hazır tasarım parçası; 12 reklam alanı, AdSense; Facebook/Instagram/Threads'e otomatik paylaşım; yapay zekâ ile başlık/spot önerisi,
   ChatGPT/Claude bağlayıcısı (konuşarak/yazarak haber girme); Flutter mobil uygulama (ek modül).
   Örnek müşteri: Gerçek Taraf (gercektaraf.com.tr) — sitede yıllık haber sayısında %300+, trafikte %100+ artış belirtiliyor.
+- **Özellik ayrıntıları için `plan/ozellikler.md` dosyasını oku** (panel sürüm geçmişinden özet, Aralık 2026: maç kartı, manşet kilitleme,
+  Google Drive yedeği, yapay zekâ izi göstergesi, yapay zekâ bağlayıcısı, BİK 2027 uyumu, hız iyileştirmeleri…). İçerikte özellik anlatırken
+  oradaki bilgiye dayan; orada olmayan özellik/rakam uydurma. Yeni sürüm notu gelirse bu dosyayı güncelle.
 - Kampanya: **"Şimdi geç, 1 ay sonra öde"** — site taşınır, ayarlar yapılır, 1 ay kullanılır; memnun kalınmazsa ödenmez.
 - YAPMA: uydurma rakam/müşteri/yorum; rakip firmayı adıyla kötüleme; Google/Meta logosu taklidi; telif müzik; gerçek kişilerin fotoğrafı.
   Sonuç vaadi ("kesin 1. sıra", "garanti trafik") verme; "kaynağı çözülür", "altyapısı hazır" gibi dürüst ifadeler kullan.
@@ -30,6 +33,11 @@ Her görev bu dosyayı baştan sona okuyarak başlar.
 3. ✅ (12.12 Trial Reel) Reels: "Yapay zekâ haberinizi yazmasın, hızlandırsın" — AI başlık/spot önerisi → editör onayı → yayın.
 4. Karusel: "BİK 2027 teknik kuralları: siteniz hazır mı?"
 5. Reels: "Site taşırken trafiğiniz sıfırlanmasın" — eski link yönlendirme + ücretsiz taşıma; kapanışta 1 ay sonra öde.
+6. Reels: "Maçı canlı anlatırken skoru elle mi güncelliyorsunuz?" — canlı haberde maç kartı (hafta sonu maç günlerinde öne al).
+7. Reels/karusel: "Arşiviniz kimde?" — her gün kendi Google Drive'ınıza otomatik yedek.
+8. Karusel: "Haberiniz yapay zekâ kokuyor mu?" — yapay zekâ izi göstergesi + insan dokunuşu ipuçları.
+9. Reels: "Manşetiniz kendi kendine kayıyor mu?" — manşet kilitleme.
+(Ayrıntı ve diğer fikirler: plan/ozellikler.md.)
 Reels notu (Metricool): izleyicilerin %82–96'sı ilk 3 sn'de kaydırıyor → ilk karede logo değil, büyük soru/rakam ile başla. Açıklamayı yalnızca hashtag bırakma.
 
 Google Haberler'e nasıl girilir · Discover'a düşmenin kuralları · 404 hataları neden olur · "Keşfedildi – dizine eklenmedi" ·
