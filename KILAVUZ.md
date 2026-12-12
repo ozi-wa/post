@@ -117,7 +117,16 @@ Yeni Reels:
 
 Karusel/hikâye: aynı tasarım diliyle HTML yaz, Playwright ile 1080x1350 (karusel) / 1080x1920 (hikâye) JPEG (kalite 92) çek → `gorseller/` altına.
 
-## Yayınlama
+## Yayınlama (13.12.2026'dan itibaren GEÇERLİ olan bu bölüm; aşağıdaki eski Metricool maddeleri yalnızca analitik için)
+- Paylaşım: Windsor.ai for Social Media (connector "instagram", hesap 17841455290310938). create_video_post (Reels), create_carousel_post,
+  create_story, create_comment. Windsor ANINDA yayınlar, ileri saate planlayamaz → ileri saat için mcp__claude-code-remote__send_later ile
+  kendi oturumuna hatırlatma kur.
+- Metricool: ücretsiz plan otomatik yayın sınırı doldu ("You have reached your Metricool account limit"); Oğuzhan'ın telefonunda Metricool
+  uygulaması YOK, bildirimli (autoPublish:false) paylaşımlar ulaşmaz. Metricool ile paylaşım planlama.
+- Reels akışı (Oğuzhan: "hep böyle ilerleyelim"): konsept + seslendirme metni → Oğuzhan ElevenLabs'ta okutur, MP3'ü atar → sahneleri sese
+  oturt, fon, yüksek bit hızlı kodlama → videoyu Oğuzhan'a göster → onayla Windsor'la yayınla, ilk yoruma soru.
+
+## Yayınlama (eski — Metricool)
 - getScheduledPosts sonucunda draft=true olan kayıtları DOLU dilim sayma.
 - Dosyaları commit et ve `git -c push.negotiate=true push origin master` ile gönder.
 - Medya linki: `https://raw.githubusercontent.com/ozi-wa/post/master/<yol>` (önce curl -sI ile 200 döndüğünü doğrula).
