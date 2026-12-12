@@ -1,0 +1,194 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+/* A: gece yarısı + arama */
+#clk{position:absolute;left:0;right:0;top:210px;text-align:center;font-weight:900;font-size:230px;letter-spacing:-6px;line-height:1}
+#clkl{position:absolute;left:0;right:0;top:450px;text-align:center;font-weight:800;font-size:40px;letter-spacing:14px;opacity:.7}
+#ntf{position:absolute;left:70px;right:70px;top:560px;border-radius:34px;background:rgba(255,255,255,.95);color:#0b1530;padding:30px 36px;display:flex;gap:26px;align-items:center;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+#ntf .ic{flex:none;width:92px;height:92px;border-radius:22px;background:#e11d2e;color:#fff;font-weight:900;font-size:30px;display:flex;align-items:center;justify-content:center;letter-spacing:1px}
+#ntf .t1{font-weight:900;font-size:36px;color:#e11d2e;letter-spacing:2px}
+#ntf .t2{font-weight:700;font-size:34px;line-height:1.25;margin-top:4px}
+.cap{position:absolute;left:80px;right:80px;font-weight:900;line-height:1.05;letter-spacing:-2px}
+#y1{top:820px;font-size:84px;display:flex;align-items:center;gap:24px}
+#y2{top:930px;font-size:84px;display:flex;align-items:center;gap:24px}
+.okb{width:76px;height:76px;border-radius:50%;background:#22c55e;display:flex;align-items:center;justify-content:center;flex:none}
+#srch{position:absolute;left:60px;right:60px;top:560px;border-radius:30px;background:#f4f6fb;color:#0b1530;padding:30px 34px 14px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+#sb{display:flex;align-items:center;gap:20px;border:3px solid #cfd6e6;border-radius:60px;padding:18px 28px;font-weight:700;font-size:36px}
+.rr{margin-top:22px;padding:18px 20px;border-radius:20px;transition:none}
+.rr .s{font-weight:700;font-size:26px;opacity:.6}
+.rr .h{font-weight:800;font-size:34px;line-height:1.22;margin-top:4px;color:#1a3fb8}
+.rr .m{font-weight:600;font-size:24px;opacity:.55;margin-top:4px}
+#yok{position:absolute;left:0;right:0;top:1250px;text-align:center;font-weight:900;font-size:150px;letter-spacing:-5px;color:#ff2d3f}
+#diger{position:absolute;left:80px;right:80px;top:1250px;font-weight:900;font-size:76px;line-height:1.08;letter-spacing:-2px}
+/* C: altyapı */
+#c1{position:absolute;left:80px;right:80px;top:430px;font-weight:900;font-size:96px;line-height:1.05;letter-spacing:-3px}
+#c1 .st{position:relative;display:inline-block}
+#c1 .st:after{content:'';position:absolute;left:-6px;right:-6px;top:52%;height:12px;background:#ff2d3f;transform-origin:0 50%;transform:scaleX(var(--k,0))}
+#c2{position:absolute;left:80px;right:80px;top:720px;font-weight:800;font-size:60px;line-height:1.15;opacity:.9}
+#c3{position:absolute;left:0;right:0;top:880px;text-align:center;font-weight:900;font-size:190px;letter-spacing:-6px;color:#ff2d3f}
+#blk{position:absolute;left:140px;right:140px;top:1140px;height:300px}
+.bk{position:absolute;height:86px;border-radius:12px;background:rgba(255,255,255,.14);border:3px solid rgba(255,255,255,.3)}
+/* D: kayıp */
+#q1{position:absolute;left:80px;right:80px;top:300px;border-radius:40px;background:rgba(255,255,255,.1);border:3px solid rgba(255,255,255,.25);padding:44px 50px;font-weight:800;font-size:62px;line-height:1.18;font-style:italic}
+#q1:after{content:'';position:absolute;left:90px;bottom:-40px;border:20px solid transparent;border-top:22px solid rgba(255,255,255,.25)}
+#d1{position:absolute;left:80px;right:80px;top:640px;font-weight:900;font-size:92px;line-height:1.04;letter-spacing:-3px}
+#chart{position:absolute;left:80px;top:900px;width:920px;height:440px}
+#d2{position:absolute;left:80px;top:1370px;font-weight:900;font-size:84px;letter-spacing:-2px}
+#d3{position:absolute;right:80px;top:1370px;font-weight:900;font-size:84px;letter-spacing:-2px;color:#ff2d3f}
+/* E: geçiş */
+#e1{position:absolute;left:80px;right:80px;top:300px;font-weight:900;font-size:110px;letter-spacing:-3px;line-height:1}
+#mv{position:absolute;left:80px;right:80px;top:500px;height:420px}
+.box{position:absolute;top:0;width:360px;height:420px;border-radius:30px;border:4px solid rgba(255,255,255,.3);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:26px;font-weight:900;font-size:34px;letter-spacing:3px}
+#bx1{left:0;background:rgba(255,255,255,.06)}#bx2{right:0;background:rgba(46,229,122,.12);border-color:#2ee57a}
+.doc{position:absolute;width:150px;height:64px;border-radius:12px;background:#fff;top:0;left:0}
+.doc:before{content:'';position:absolute;left:16px;right:16px;top:16px;height:8px;border-radius:4px;background:#0b1530;opacity:.7;box-shadow:0 16px 0 rgba(11,21,48,.35)}
+#e2{position:absolute;left:80px;right:80px;top:990px;font-weight:900;font-size:72px;line-height:1.1;letter-spacing:-2px}
+#e3{position:absolute;left:80px;right:80px;top:1190px;min-height:150px;border-radius:30px;background:#2ee57a;color:#0b1530;display:flex;align-items:center;gap:28px;padding:20px 40px;font-weight:900;font-size:58px;line-height:1.1}
+#e3 .okb{background:#0b1530;width:90px;height:90px}
+/* F: teklif */
+#f1{position:absolute;left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:120px;letter-spacing:-4px;line-height:1}
+#f2{position:absolute;left:80px;right:80px;top:760px;text-align:center;font-weight:900;font-size:84px;letter-spacing:-2px;line-height:1.1}
+/* G: kapanış */
+#sub{position:absolute;left:0;right:0;top:290px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+#g1{position:absolute;left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:100px;line-height:1.04;letter-spacing:-3px}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div class="layer" id="sA">
+  <div id="clk">23:47</div><div id="clkl">GECE YARISI</div>
+  <div id="ntf"><div class="ic">SON<br>DK</div><div><div class="t1">SON DAKİKA</div><div class="t2">Haberiniz hazır. Yayına alındı.</div></div></div>
+  <div class="cap" id="y1"><div class="okb" id="ok1"></div>Yazdınız.</div>
+  <div class="cap" id="y2"><div class="okb" id="ok2"></div>Yayınladınız.</div>
+  <div id="srch">
+    <div id="sb"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0b1530" stroke-width="3"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><span id="sq"></span></div>
+    <div class="rr" id="r1"><div class="s">diğer-site.com · 2 dk önce</div><div class="h">Son dakika: Şehirde gece yarısı gelişmesi</div></div>
+    <div class="rr" id="r2"><div class="s">ulusal-haber.com · 4 dk önce</div><div class="h">Gece yarısı son dakika gelişmesi</div></div>
+    <div class="rr" id="r3"><div class="s">baska-site.com · 6 dk önce</div><div class="h">Şehirde gece saatlerinde son dakika</div></div>
+    <div class="rr" id="r4" style="opacity:.35"><div class="s">sizin-siteniz.com</div><div class="h" style="color:#888">— sonuçlarda yok —</div></div>
+  </div>
+  <div id="yok">Yoksunuz.</div>
+  <div id="diger">Şehrin diğer sitesi<br><span class="red">çoktan almış.</span></div>
+</div>
+<div class="layer" id="sC">
+  <div id="c1">Sorun çoğu zaman<br><span class="st" id="cst">haberiniz</span> değil…</div>
+  <div id="c2">haberi taşıyan</div>
+  <div id="c3">ALTYAPI.</div>
+  <div id="blk"></div>
+</div>
+<div class="layer" id="sD">
+  <div id="q1">“Değiştirsem trafiğim sıfırlanır.”</div>
+  <div id="d1">Asıl şimdi<br><span class="red">kaybediyorsunuz.</span></div>
+  <svg id="chart" viewBox="0 0 920 440"><path id="cl" d="" fill="none" stroke="#ff2d3f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path id="ca" d="" fill="rgba(255,45,63,.15)"/><line x1="0" y1="438" x2="920" y2="438" stroke="rgba(255,255,255,.25)" stroke-width="4"/></svg>
+  <div id="d2">Her gün.</div><div id="d3">Sessizce.</div>
+</div>
+<div class="layer" id="sE">
+  <div id="e1">Teleks'e <span class="green">geçin.</span></div>
+  <div id="mv"><div class="box" id="bx1">ESKİ SİTE</div><div class="box" id="bx2">TELEKS</div></div>
+  <div id="e2">Haberleriniz <span class="green">ücretsiz</span> taşınır.</div>
+  <div id="e3"><div class="okb" id="ok3"></div>Link kaybı asla yaşamıyorsunuz.</div>
+</div>
+<div class="layer" id="sF">
+  <div id="f1">1 ay <span class="green">kullanın.</span></div>
+  <div id="f2">Memnun kalmazsanız<br><span class="green">ödemeyin.</span></div>
+</div>
+<div class="layer" id="sG">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div id="g1">Haberiniz<br><span class="green">kaybolmasın.</span></div>
+  <div class="ctr" id="wal" style="top:1000px;font-weight:700;font-size:40px">Şimdi geç, 1 ay sonra öde</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="url" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+['ok1','ok2'].forEach(i=>$(i).innerHTML=CK_SVG.replace(/28/g,'44'));
+$('ok3').innerHTML=CK_SVG.replace(/28/g,'52').replace('#fff','#2ee57a');
+// altyapı blokları
+(function(){let h='';const rows=[[0,0,300],[310,0,330],[0,100,190],[200,100,420],[0,200,410],[420,200,380]];rows.forEach((r,i)=>h+=`<div class="bk" id="bk${i}" style="left:${r[0]}px;top:${r[1]}px;width:${r[2]}px"></div>`);$('blk').innerHTML=h})();
+// taşınan haber kartları
+(function(){let h='';for(let i=0;i<6;i++)h+=`<div class="doc" id="dc${i}"></div>`;$('mv').insertAdjacentHTML('beforeend',h)})();
+const O=0.3; // seslendirme başlangıç ofseti
+const TA=0,TC=7.85,TD=11.4,TE=17.3,TF=22.1,TG=24.6;
+const Q='son dakika şehir';
+function chartPath(p){ // düşen trafik çizgisi (temsili, rakamsız)
+  const pts=[];const n=40;for(let i=0;i<=n;i++){const x=i/n;const y=0.18+0.62*Math.pow(x,1.25)+Math.sin(x*23)*0.035;pts.push([x*900+10,y*420+10])}
+  const k=Math.max(1,Math.round(p*n));const s=pts.slice(0,k+1);
+  const d='M'+s.map(q=>q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' L');
+  const last=s[s.length-1];return [d,d+` L${last[0]} 438 L10 438 Z`];
+}
+window.render=function(t){
+  bg(t);
+  vis('sA',t<TC+.05);vis('sC',t>=TC&&t<TD+.05);vis('sD',t>=TD&&t<TE+.05);vis('sE',t>=TE&&t<TF+.05);vis('sF',t>=TF&&t<TG+.05);vis('sG',t>=TG);
+  if(t<TC+.05){
+    const cp=eo(seg(t,0,.35)); set('clk',cp,0,(1-cp)*-40,1.15-.15*cp); set('clkl',cp*.7,0,0);
+    const np=eob(seg(t,1.15,1.55)); const nOut=eio(seg(t,3.9,4.2)); set('ntf',seg(t,1.15,1.25)*(1-nOut),0,(1-np)*-260-nOut*80);
+    const y1=eo5(seg(t,2.36,2.7)), y2=eo5(seg(t,3.1,3.45));
+    const yOut=eio(seg(t,3.9,4.2));
+    set('y1',y1*(1-yOut),(1-y1)*-200,0); set('y2',y2*(1-yOut),(1-y2)*-200,0);
+    // saat ekranı yukarı kayar, arama kartı gelir
+    const sp=eo(seg(t,3.95,4.35)); set('srch',sp,0,(1-sp)*120);
+    const cO=eio(seg(t,3.9,4.3)); $('clk').style.opacity=cp*(1-cO); $('clkl').style.opacity=.7*cp*(1-cO);
+    const nq=Math.round(seg(t,4.0,4.5)*Q.length); $('sq').textContent=Q.slice(0,nq)+(t>4&&t<5.3&&Math.floor(t*3)%2?'|':'');
+    ['r1','r2','r3'].forEach((id,i)=>{const p=eo(seg(t,4.5+i*.12,4.8+i*.12));set(id,p,0,(1-p)*30)});
+    const p4=eo(seg(t,4.9,5.2)); set('r4',p4*.45,0,(1-p4)*30);
+    const yk=eob(seg(t,4.3,4.65)); const ykOut=eio(seg(t,5.2,5.45)); set('yok',seg(t,4.3,4.4)*(1-ykOut),0,0,(1.4-.4*yk)*(1-ykOut*.2));
+    // diğer site vurgusu
+    const dg=eo(seg(t,5.35,5.75)); set('diger',dg,0,(1-dg)*40);
+    const hl=seg(t,5.4,5.7); $('r1').style.background=`rgba(46,229,122,${hl*.25})`; $('r1').style.boxShadow=hl>0?`0 0 0 ${hl*4}px #2ee57a inset`:'none';
+    const ex=eio(seg(t,TC-.3,TC)); $('sA').style.transform=`translateY(${-ex*1920}px)`;
+  }
+  if(t>=TC&&t<TD+.05){
+    const l=t-TC;
+    const en=eo(seg(l,0,.35)); $('sC').style.transform=`translateY(${(1-en)*1920}px)`;
+    const c1=eo(seg(l,.05,.4)); set('c1',c1,0,(1-c1)*40);
+    $('cst').style.setProperty('--k',eio(seg(l,1.0,1.4)));
+    const c2=eo(seg(l,1.65,1.95)); set('c2',c2*.9,0,(1-c2)*30);
+    const c3=eob(seg(l,2.55,2.95)); const shake=l>2.95&&l<3.5?Math.sin(l*70)*8*(1-seg(l,2.95,3.5)):0;
+    set('c3',seg(l,2.55,2.65),shake,0,1.3-.3*c3);
+    for(let i=0;i<6;i++){const a=.3+i*.08;const p=eo(seg(l,a,a+.3));const crack=seg(l,2.85+i*.05,3.5);
+      set('bk'+i,p*(1-crack*.5),(i%2?1:-1)*crack*40,(1-p)*60+crack*(80+i*30),1,(i%2?1:-1)*crack*(8+i*3));
+      $('bk'+i).style.borderColor=crack>0?`rgba(255,45,63,${.3+crack*.6})`:'rgba(255,255,255,.3)';}
+    const ex=eio(seg(t,TD-.3,TD)); $('sC').style.opacity=1-ex;
+  }
+  if(t>=TD&&t<TE+.05){
+    const l=t-TD;
+    const q=eob(seg(l,0,.4)); set('q1',seg(l,0,.1),0,0,.7+.3*q);
+    const qd=seg(l,2.3,2.6); $('q1').style.opacity=Math.min(seg(l,0,.1),1-qd*.6);
+    const d1=eo5(seg(l,2.35,2.75)); set('d1',d1,0,(1-d1)*50,1,0,(1-d1)*10);
+    const cp=eio(seg(l,2.6,5.6)); const [d,a]=chartPath(cp); $('cl').setAttribute('d',d); $('ca').setAttribute('d',a); $('chart').style.opacity=seg(l,2.6,2.8);
+    const d2=eo(seg(l,4.15,4.45)); set('d2',d2,0,(1-d2)*30);
+    const d3=eo(seg(l,4.9,5.3)); set('d3',d3*(1-seg(l,5.3,5.8)*.4),0,0,1,0,(1-d3)*16);
+    const ex=eio(seg(t,TE-.25,TE)); $('sD').style.opacity=1-ex;
+  }
+  flash(t,TE,.3,.7);
+  if(t>=TE&&t<TF+.05){
+    const l=t-TE;
+    const e1=eob(seg(l,0,.4)); set('e1',seg(l,0,.08),0,0,1.25-.25*e1);
+    const m=eo(seg(l,.3,.6)); set('mv',m,0,(1-m)*60);
+    for(let i=0;i<6;i++){const a=1.0+i*.22;const p=eio(seg(l,a,a+.55));
+      const x0=105,y0=30+i*44,x1=665,y1=30+i*44;const arc=Math.sin(p*Math.PI)*-120;
+      set('dc'+i,seg(l,.6,.7),x0+(x1-x0)*p,y0+(y1-y0)*p+arc,1);}
+    const e2=eo(seg(l,1.0,1.35)); set('e2',e2,0,(1-e2)*30);
+    const e3=eob(seg(l,2.75,3.15)); set('e3',seg(l,2.75,2.85),(1-e3)*-600,0);
+    const ex=eio(seg(t,TF-.25,TF)); $('sE').style.opacity=1-ex;
+  }
+  if(t>=TF&&t<TG+.05){
+    const l=t-TF;
+    const f1=eob(seg(l,0,.35)); set('f1',seg(l,0,.08),0,0,1.3-.3*f1);
+    const f2=eo5(seg(l,.9,1.3)); set('f2',f2,0,(1-f2)*50,1,0,(1-f2)*10);
+    const ex=eio(seg(t,TG-.25,TG)); $('sF').style.opacity=1-ex;
+  }
+  if(t>=TG){
+    const l=t-TG;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const gp=eo5(seg(l,.4,.8)); set('g1',gp,0,(1-gp)*60,1,0,(1-gp)*12);
+    const wl=eo(seg(l,1.0,1.3)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.1,1.5)); const pulse=l>1.8?1+Math.max(0,Math.sin((l-1.8)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.1,1.2),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.3,1.6)); set('url',up,0,(1-up)*20);
+  }
+};
+window.render(0);
+</script></body></html>

@@ -2,7 +2,9 @@
 # Tamamen sentezlenir (telif yok). Kullanım:
 #   python3 music3.py '{"dur":24,"intro":5,"out":"m.wav","style":"lofi","key":0,"seed":3,
 #                       "beeps":[],"risers":[],"booms":[],"whoosh":[],"ticks":[],"pops":[]}'
-# style: haber | lofi | synthwave | marimba | trap | piyano | house | gerilim
+# style: haber | lofi | synthwave | marimba | trap | piyano | house | gerilim | turku
+# turku: bağlama (Karplus-Strong, çift tel + tezene tremolosu), darbuka, aksak 9/8 (2+2+2+3), hicaz/uşşak dizisi, dem (drone).
+#   ek alanlar: "makam": "hicaz"|"ussak" (varsayılan seed'e göre), "tempo": sekizlik süresi sn (vars. 0.17)
 # key: yarım ses kaydırma (-6..+6), seed: melodi/ritim varyasyonu. Stil+key+seed üçlüsünü plan/gecmis.md'ye yaz.
 import numpy as np, wave, sys, json
 CFG=json.loads(sys.argv[1])
@@ -71,6 +73,68 @@ STY={
  'house':    dict(beat=.48,prog=[(45,m7),(41,M7),(36,MAJ),(43,SUS)],drums='house',bass='offbass',lead='stab'),
  'gerilim':  dict(beat=.45,prog=[(40,MIN),(40,MIN),(41,MAJ),(39,MAJ)],drums='tick',bass='808',lead='saw'),
 }
+
+# --- TÜRKÜ (bağlama + darbuka, aksak 9/8) ---
+def pluck(f,d,bright=0.5,decay=0.996):
+    n=int(d*SR); P=max(2,int(SR/f)); y=np.zeros(n+P+1)
+    y[:P]=lp(rng.standard_normal(P),2+int((1-bright)*6)); y[:P]-=y[:P].mean()
+    for i in range(P,n+P,P):
+        a=y[i-P:i]; b=np.r_[y[i-P+1:i+1]]
+        k=min(P,n+P-i); y[i:i+k]=(0.5*(a+b)*decay)[:k]
+    y=y[:n]; return y*np.minimum(1,np.arange(n)/(SR*0.002))
+def baglama(f,d,g=1.0,trem=False):
+    if trem:  # tezene tremolosu: hızlı ardışık vuruşlar
+        st=0.055; sig=np.zeros(int(d*SR))
+        for k in range(int(d/st)):
+            x=pluck(f*(1+rng.normal(0,.0008)),min(.35,d-k*st)+.01,.75,.993)*(0.55+0.45*rng.random())
+            i=int(k*st*SR); j=min(len(sig),i+len(x)); sig[i:j]+=x[:j-i]
+        return sig*0.6
+    x=pluck(f,d,.8,.997)+0.6*pluck(f*1.003,d,.7,.996)+0.35*pluck(f*2,d,.9,.994)
+    t=np.arange(len(x))/SR; x=x+0.15*pluck(f*3,d,.9,.99)  # metalik tını (üst tel)
+    return x*g
+def dum(): t=T(.4); f=70+60*np.exp(-t*30); return np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-t*9)*1.0
+def tek(): t=T(.12); return (np.sin(2*np.pi*720*t)*.5+hp(rng.standard_normal(len(t)))*.6)*np.exp(-t*45)
+def ka():  t=T(.08); return hp(rng.standard_normal(len(t)))*np.exp(-t*70)*.5
+if STYLE=='turku':
+    E=float(CFG.get('tempo',0.17)); BAR=9*E
+    mk=CFG.get('makam',['hicaz','ussak'][SEED%2])
+    SC={'hicaz':[0,1,4,5,7,8,10,12,13,16],'ussak':[0,1.5,3,5,7,8,10,12,13.5,15]}[mk]  # uşşak 2. derece ~ çeyrek ses
+    tonic=50+KEY  # D3 civarı
+    def nf(deg,oct=0): return 440*2**((tonic+12+SC[deg%len(SC)]+12*oct-69)/12)
+    INTRO=CFG['intro']
+    # dem: tonik + beşli, yumuşak
+    for c in range(int(DUR/BAR)+1):
+        add(pad([nf(0,-1),nf(4,-1)],BAR,0.7),c*BAR,0.10)
+    # darbuka 2+2+2+3: D . T . D . T k T
+    pat=[(0,'D'),(1,'k'),(2,'T'),(4,'D'),(5,'k'),(6,'T'),(7,'k'),(8,'T')]
+    nbar=int(DUR/BAR)+1
+    # melodi: seed'li, adım adım hareket, cümle sonu tonik
+    walk=[0]; 
+    for i in range(400):
+        st=int(rng.choice([-1,1,1,-1,2,-2,0],p=[.25,.25,.15,.1,.1,.08,.07])); walk.append(int(np.clip(walk[-1]+st,0,7)))
+    wi=0
+    for b in range(nbar):
+        t0=b*BAR; intro=t0<INTRO
+        for pos,kind in pat:
+            if intro and kind=='k': continue
+            fn={'D':dum,'T':tek,'k':ka}[kind]; add(fn(),t0+pos*E,(.45 if kind=='D' else .22 if kind=='T' else .1)*(0.7 if intro else 1),(-.2 if kind=='T' else .1))
+        # bağlama ritmi: aksak gruplar 2+2+2+3 → her grubun başında nota, son grupta uzun (tremolo)
+        groups=[(0,2),(2,2),(4,2),(6,3)]
+        phrase_end=(b%4==3)
+        for gi,(gs,gl) in enumerate(groups):
+            deg=walk[wi]; wi+=1
+            if phrase_end and gi==3: deg=0
+            long=(gi==3)
+            add(baglama(nf(deg),gl*E+(.25 if long else .1),trem=long and rng.random()<.7),t0+gs*E,.5 if not intro else .4,(-.15 if gi%2 else .15))
+            if not long and rng.random()<.45:  # süsleme: ara nota
+                add(baglama(nf(deg+1),E*.9),t0+(gs+1)*E,.3,.1)
+    t=np.arange(N)/SR; out*=np.clip((DUR-t)/1.2,0,1)[:,None]*np.clip(t/0.05,0,1)[:,None]
+    for tt in CFG.get('booms',[]): add(boom(),tt,.6)
+    for tt in CFG.get('whoosh',[]): add(whoosh(),tt-.25,.8)
+    for tt in CFG.get('ticks',[]): add(tick(1600),tt,.2)
+    out=out/np.max(np.abs(out)); out=np.tanh(out*1.6)/np.tanh(1.6)*0.85  # akustik tını: hafif sıkıştırma, distorsiyon yok
+    w=wave.open(CFG['out'],'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+    w.writeframes((out*32767).astype('<i2').tobytes()); w.close(); print('ok',STYLE,mk,KEY,SEED); sys.exit(0)
 S=STY[STYLE]; BEAT=S['beat']; INTRO=CFG['intro']
 nb=int(DUR/BEAT)+1
 # seed'e göre melodi motifi (akor tonlarından)
