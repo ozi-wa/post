@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+#s1 .line{position:absolute;left:80px;font-weight:900;font-size:104px;line-height:1;letter-spacing:-3px;white-space:nowrap}
+#l3{font-size:190px!important;letter-spacing:-7px!important}
+#s1 .q{position:absolute;left:80px;right:80px;top:1250px;font-weight:700;font-size:46px;opacity:.85;line-height:1.35}
+#s2 .lb{position:absolute;left:80px;top:230px;font-weight:800;font-size:36px;letter-spacing:4px;opacity:.75}
+#s2 .hd{position:absolute;left:80px;right:80px;top:290px;font-weight:900;font-size:66px;line-height:1.1;letter-spacing:-2px}
+#art{position:absolute;left:60px;right:60px;top:520px;height:780px;border-radius:30px;background:#f4f6fb;overflow:hidden;color:#0b1530}
+#art .ah{padding:34px 40px 0;font-weight:900;font-size:40px;line-height:1.2}
+#art .live{display:inline-block;background:#e11d2e;color:#fff;font-size:26px;letter-spacing:2px;padding:6px 14px;border-radius:8px;margin-right:12px;vertical-align:middle}
+#art .km{padding:12px 40px 0;font-weight:600;font-size:24px;opacity:.6}
+#band{margin:26px 0 0;background:#0b1530;color:#fff;padding:34px 30px 30px}
+.tm{display:flex;align-items:center;justify-content:space-between}
+.team{width:300px;text-align:center;font-weight:800;font-size:32px;line-height:1.2}
+.crest{width:104px;height:104px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:40px}
+#score{font-weight:900;font-size:120px;letter-spacing:4px;text-align:center;width:300px;line-height:1}
+#st{text-align:center;font-weight:900;font-size:30px;letter-spacing:2px;color:#2ee57a;margin-top:14px}
+.gl3{display:flex;justify-content:space-between;margin-top:22px;font-weight:700;font-size:26px;opacity:.85}
+.gl3 div{width:45%}.gl3 .r{text-align:right}
+#kad{padding:28px 40px;font-weight:800;font-size:30px;display:flex;justify-content:space-between;border-bottom:2px solid #dde2ee}
+.gx{padding:26px 40px 0}
+.gx .tt{font-weight:900;font-size:28px;color:#e11d2e}
+.gx .tx{font-weight:600;font-size:28px;line-height:1.35;margin-top:6px}
+#vs{position:absolute;left:80px;right:80px;top:1400px;font-weight:900;font-size:52px;line-height:1.18}
+#s3 .tag{position:absolute;left:80px;top:300px;background:#e11d2e;font-weight:900;font-size:34px;letter-spacing:3px;padding:14px 28px;border-radius:14px}
+#pl{position:absolute;left:80px;right:60px;top:430px;font-weight:900;font-size:92px;line-height:1.06;letter-spacing:-3px}
+.chip2{position:absolute;left:80px;right:60px;min-height:120px;display:flex;align-items:center;gap:28px;font-weight:800;font-size:46px;line-height:1.2}
+.chip2 .ck{width:72px;height:72px}
+#note{position:absolute;left:80px;right:80px;top:1500px;font-weight:600;font-size:34px;opacity:.7;line-height:1.35}
+#s4 .h1{position:absolute;left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:96px;line-height:1.04;letter-spacing:-3px}
+#sub{position:absolute;left:0;right:0;top:290px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div class="layer" id="s1">
+  <div class="line" id="l1" style="top:380px">Maçı canlı</div>
+  <div class="line" id="l2" style="top:500px">anlatırken skoru</div>
+  <div class="line red" id="l3" style="top:650px">elle mi</div>
+  <div class="line" id="l4" style="top:880px">güncelliyorsunuz?</div>
+  <div class="q" id="q">Her golde haberi açıp skoru düzeltmek<br><b class="green">artık gerekmiyor.</b></div>
+</div>
+<div class="layer" id="s2">
+  <div class="lb" id="lb">ÖRNEK CANLI HABER</div>
+  <div class="hd" id="hd">Canlı haberin üstünde<br><span class="green">maç kartı.</span></div>
+  <div id="art">
+    <div class="ah"><span class="live">CANLI</span>Şehir derbisinde ikinci yarı başladı</div>
+    <div class="km">Spor · Editör</div>
+    <div id="band">
+      <div class="tm">
+        <div class="team"><div class="crest" style="background:#1d4ed8">KS</div>Kuzeyspor</div>
+        <div><div id="score">1 – 0</div><div id="st">52' · 2. YARI</div></div>
+        <div class="team"><div class="crest" style="background:#f59e0b;color:#0b1530">LG</div>Liman Gücü</div>
+      </div>
+      <div class="gl3"><div id="gA">⚽ A. Demirtaş 23'</div><div class="r" id="gB"></div></div>
+    </div>
+    <div id="kad"><span>Kadrolar ve hakemler</span><span>▾</span></div>
+    <div class="gx"><div class="tt" id="gxt">52'</div><div class="tx" id="gxx">İkinci yarı başladı. Konuk ekip baskıyı artırdı.</div></div>
+  </div>
+  <div id="vs">Skor dakikada bir yenilenir;<br><span class="green">okur sayfayı yenilemeden görür.</span></div>
+</div>
+<div class="layer" id="s3">
+  <div class="tag" id="tg">TELEKS'TE</div>
+  <div id="pl">Maçı seç,<br><span class="green">kart kendi gelsin.</span></div>
+  <div class="chip2" id="k0" style="top:760px"><div class="ck"></div>Süper Lig maçı listeden seçilir</div>
+  <div class="chip2" id="k1" style="top:900px"><div class="ck"></div>Skor, golcüler, maçın durumu</div>
+  <div class="chip2" id="k2" style="top:1040px"><div class="ck"></div>İlk 11, yedekler ve hakemler</div>
+  <div class="chip2" id="k3" style="top:1180px"><div class="ck"></div>Gelişmeleri yine siz yazarsınız</div>
+  <div id="note">Örnek ekran temsilidir; takım ve oyuncu adları hayalidir.</div>
+</div>
+<div class="layer" id="s4">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div class="h1" id="h1">Şimdi geç,<br><span class="green">1 ay sonra öde.</span></div>
+  <div class="ctr" id="wal" style="top:1010px;font-weight:700;font-size:38px">Memnun kalmazsanız ödemezsiniz</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="url" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+document.querySelectorAll('.ck').forEach(e=>e.innerHTML=CK_SVG.replace(/28/g,'40'));
+const T1=3.4,T2=8.8,T3=13.2;
+window.render=function(t){
+  bg(t);
+  vis('s1',t<T1+.05);vis('s2',t>=T1&&t<T2+.05);vis('s3',t>=T2&&t<T3+.05);vis('s4',t>=T3);
+  if(t<T1+.05){
+    const p3=eob(seg(t,0,.35)); set('l3',Math.max(.6,seg(t,0,.15)),0,0,1.07-.07*p3);
+    set('l1',Math.max(.6,seg(t,0,.15)),0,0,1);
+    [['l2',.15],['l4',.45]].forEach(([id,a])=>{const p=eo5(seg(t,a,a+.45));set(id,p,(1-p)*-160,0,1,0,(1-p)*14)});
+    const qp=eo(seg(t,1.2,1.6)); set('q',qp,0,(1-qp)*40);
+    const ex=eio(seg(t,T1-.3,T1)); $('s1').style.transform=`scale(${1+ex*.35})`;$('s1').style.opacity=1-ex;$('s1').style.filter=ex>.05?`blur(${ex*20}px)`:'none';
+  }
+  flash(t,T1,.3,.8);
+  if(t>=T1&&t<T2+.05){
+    const l=t-T1;
+    const hp=eo(seg(l,0,.4)); set('hd',hp,0,(1-hp)*-60); set('lb',hp*.75,0,0);
+    const ap=eo(seg(l,.3,.7)); set('art',ap,0,(1-ap)*80);
+    // skor değişimi: 1-0 -> 1-1 -> 2-1
+    let sc='1 – 0',st="52' · 2. YARI",gB='',gx="52'",gxx='İkinci yarı başladı. Konuk ekip baskıyı artırdı.';
+    if(l>=1.8){sc='1 – 1';st="61' · 2. YARI";gB="K. Uslu 61' ⚽";gx="61'";gxx='Gol! Konuk ekip beraberliği yakaladı.'}
+    if(l>=3.0){sc='2 – 1';st="78' · 2. YARI";$('gA').textContent="⚽ A. Demirtaş 23', 78'";gx="78'";gxx='Gol! Ev sahibi yeniden öne geçti.'}else{$('gA').textContent="⚽ A. Demirtaş 23'"}
+    $('score').textContent=sc;$('st').textContent=st;$('gB').textContent=gB;$('gxt').textContent=gx;$('gxx').textContent=gxx;
+    const pop=Math.max(l>=1.8?1-seg(l,1.8,2.2):0,l>=3.0?1-seg(l,3.0,3.4):0);
+    $('score').style.transform=`scale(${1+pop*.25})`;$('score').style.color=pop>.05?'#2ee57a':'#fff';
+    const vp=eo(seg(l,3.6,4.0)); set('vs',vp,0,(1-vp)*40);
+    const ex=eio(seg(t,T2-.3,T2)); $('s2').style.transform=`translateY(${-ex*1920}px)`;
+  }
+  if(t>=T2&&t<T3+.05){
+    const l=t-T2;
+    const en=eo(seg(l,0,.4)); $('s3').style.transform=`translateY(${(1-en)*1920}px)`;
+    const tp=eo(seg(l,.2,.5)); set('tg',tp,(1-tp)*-80,0);
+    const lp=eob(seg(l,.35,.8)); set('pl',seg(l,.35,.45),0,0,1.3-.3*lp);
+    [0,1,2,3].forEach(i=>{const a=1.0+i*.35;const p=eob(seg(l,a,a+.35));set('k'+i,seg(l,a,a+.12),(1-p)*-500,0)});
+    const np=eo(seg(l,2.6,2.9)); set('note',np*.7,0,0);
+    const ex=eio(seg(t,T3-.3,T3)); $('s3').style.opacity=1-ex;
+  }
+  if(t>=T3){
+    const l=t-T3;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const hp=eo5(seg(l,.2,.7)); set('h1',hp,0,(1-hp)*60,1,0,(1-hp)*12);
+    const wl=eo(seg(l,1.0,1.3)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.1,1.55)); const pulse=l>2?1+Math.max(0,Math.sin((l-2)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.1,1.25),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.4,1.7)); set('url',up,0,(1-up)*20);
+  }
+};
+installHolds([[1.7,1.6],[4.6,0.8],[8.2,1.8],[12.4,2.2],[15.0,2.6]]);
+window.render(0);
+</script></body></html>
