@@ -98,7 +98,8 @@ Yeni Reels:
 3. Müzik — **HER VİDEODA FARKLI MÜZİK (Oğuzhan'ın isteği, 12.12.2026).** `music2.py` artık kullanılmaz (hepsi aynı parçayı üretiyordu).
    `python3 music3.py '{"dur":..,"intro":..,"out":"mNN.wav","style":"..","key":..,"seed":..,"beeps":[],"risers":[],"booms":[],"whoosh":[],"ticks":[],"pops":[]}'`
    Stiller: haber, lofi, synthwave, marimba, trap, piyano, house, gerilim, turku (bağlama+darbuka, aksak 9/8; ek alan "makam": hicaz|ussak, "tempo").
-   Seslendirmeli videoda fon = turku (Oğuzhan'ın isteği). Ses dosyası ses/ altına; miks: ses 300 ms gecikme, müzik volume 0.35 + sidechaincompress, loudnorm I=-14
+   Seslendirmeli videoda fon HİKÂYENİN HAVASINA göre seçilir (13.12: gece/gerilim girişli videoda sentez türkü beğenilmedi, "gizem" stili seçildi).
+   gizem = esrarengiz giriş (dron, saat, kalp atışı) → "lift" anında ürün görününce sıcak çözülme. Türkü sentezi şimdilik kullanma; gerçek telifsiz türkü kaydı gelirse onu kullan. Ses dosyası ses/ altına; miks: ses 300 ms gecikme, müzik volume 0.35 + sidechaincompress, loudnorm I=-14
    (örnek komut: plan/gecmis.md 13.12 kaydı / sablon/v10.html). Sessizlik analizi (ffmpeg silencedetect -30dB d=0.12) ile cümle zamanlarını çıkar, sahneleri sese oturt.
    ElevenLabs sesi kullanılan paylaşımlarda instagramData.isAiGenerated = true. `key` -6..+6 (ton), `seed` 1..99 (melodi/ritim varyasyonu).
    Kural: plan/gecmis.md'deki son 4 videonun stilini KULLANMA; key ve seed'i de değiştir. Konuya uygun seç (spor/hız → trap/house,

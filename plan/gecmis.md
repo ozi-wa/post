@@ -111,4 +111,4 @@ Fon: music3.py yeni "turku" stili (bağlama + darbuka, aksak 9/8). Miks: ffmpeg 
 
 | Tarih | Tür | İçerik / konu | Dosya | Metricool id |
 |---|---|---|---|---|
-| 2026-12-13 13:00 | REEL (27,6 sn, seslendirmeli, otomatik yayın) | "Gece yarısı son dakika… ve aramada yoksunuz" — site taşıma korkusu, link kaybı yaşamazsınız, 1 ay sonra öde | videos/teleks-gece-yarisi-tasima-seslendirmeli.mp4 (sablon/v10.html) · müzik: turku/hicaz/0/4 | 465659246 |
+| 2026-12-13 13:00 | REEL (27,6 sn, seslendirmeli, otomatik yayın) | "Gece yarısı son dakika… ve aramada yoksunuz" — site taşıma korkusu, link kaybı yaşamazsınız, 1 ay sonra öde | videos/teleks-gece-yarisi-tasima-gizem.mp4 (sablon/v10.html) · müzik: gizem/0/5 (lift 17.3) — türkü fon beğenilmedi | 465663469 (eski 465659246) |
