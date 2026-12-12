@@ -92,6 +92,13 @@ def baglama(f,d,g=1.0,trem=False):
     x=pluck(f,d,.8,.997)+0.6*pluck(f*1.003,d,.7,.996)+0.35*pluck(f*2,d,.9,.994)
     t=np.arange(len(x))/SR; x=x+0.15*pluck(f*3,d,.9,.99)  # metalik tını (üst tel)
     return x*g
+def ney(f,d):
+    t=T(d); vib=1+0.006*np.sin(2*np.pi*5.2*t)*np.minimum(1,t/0.4)
+    ph=2*np.pi*np.cumsum(f*vib)/SR
+    tone=np.sin(ph)+0.3*np.sin(2*ph)+0.08*np.sin(3*ph)
+    br=lp(rng.standard_normal(len(t)),6)*0.12
+    env=np.minimum(1,t/0.12)*np.minimum(1,(d-t)/0.25)
+    return (tone+br)*np.clip(env,0,1)*0.5
 def dum(): t=T(.4); f=70+60*np.exp(-t*30); return np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-t*9)*1.0
 def tek(): t=T(.12); return (np.sin(2*np.pi*720*t)*.5+hp(rng.standard_normal(len(t)))*.6)*np.exp(-t*45)
 def ka():  t=T(.08); return hp(rng.standard_normal(len(t)))*np.exp(-t*70)*.5
@@ -108,25 +115,27 @@ if STYLE=='turku':
     # darbuka 2+2+2+3: D . T . D . T k T
     pat=[(0,'D'),(1,'k'),(2,'T'),(4,'D'),(5,'k'),(6,'T'),(7,'k'),(8,'T')]
     nbar=int(DUR/BAR)+1
-    # melodi: seed'li, adım adım hareket, cümle sonu tonik
-    walk=[0]; 
-    for i in range(400):
-        st=int(rng.choice([-1,1,1,-1,2,-2,0],p=[.25,.25,.15,.1,.1,.08,.07])); walk.append(int(np.clip(walk[-1]+st,0,7)))
-    wi=0
+    # melodi: elle yazılmış özgün türkü cümleleri (derece: 0=karar,4=güçlü). Her ölçü 4 nota (2+2+2+3), son nota uzun.
+    PH=[[[4,3,2,3],[2,1,0,1],[2,3,4,5],[4,3,2,2]],[[5,4,3,4],[3,2,1,2],[3,2,1,1],[2,1,1,0]],
+        [[0,1,2,3],[4,4,3,4],[5,4,3,2],[3,2,1,0]],[[7,6,5,4],[5,4,3,4],[3,2,1,2],[1,0,1,0]]]
+    order=[(SEED+i)%4 for i in range(8)]
+    MEL=[n for o in order for bar in PH[o] for n in bar]
+    sparse=CFG.get('perc','darbuka'); NEY=CFG.get('ney',False); wi=0
     for b in range(nbar):
         t0=b*BAR; intro=t0<INTRO
         for pos,kind in pat:
-            if intro and kind=='k': continue
+            if sparse=='yok': break
+            if (intro or sparse=='hafif') and kind=='k': continue
             fn={'D':dum,'T':tek,'k':ka}[kind]; add(fn(),t0+pos*E,(.45 if kind=='D' else .22 if kind=='T' else .1)*(0.7 if intro else 1),(-.2 if kind=='T' else .1))
         # bağlama ritmi: aksak gruplar 2+2+2+3 → her grubun başında nota, son grupta uzun (tremolo)
         groups=[(0,2),(2,2),(4,2),(6,3)]
         phrase_end=(b%4==3)
         for gi,(gs,gl) in enumerate(groups):
-            deg=walk[wi]; wi+=1
-            if phrase_end and gi==3: deg=0
+            deg=MEL[wi%len(MEL)]; wi+=1
             long=(gi==3)
-            add(baglama(nf(deg),gl*E+(.25 if long else .1),trem=long and rng.random()<.7),t0+gs*E,.5 if not intro else .4,(-.15 if gi%2 else .15))
-            if not long and rng.random()<.45:  # süsleme: ara nota
+            if NEY and long: add(ney(nf(deg,1),gl*E+.5),t0+gs*E,.32,0)
+            add(baglama(nf(deg),gl*E+(.25 if long else .1),trem=long and not NEY),t0+gs*E,(.5 if not intro else .4)*(.7 if NEY else 1),(-.15 if gi%2 else .15))
+            if not long and gi==1 and b%2==1:  # süsleme: ara nota (ölççü aşırı)
                 add(baglama(nf(deg+1),E*.9),t0+(gs+1)*E,.3,.1)
     t=np.arange(N)/SR; out*=np.clip((DUR-t)/1.2,0,1)[:,None]*np.clip(t/0.05,0,1)[:,None]
     for tt in CFG.get('booms',[]): add(boom(),tt,.6)
