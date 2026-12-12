@@ -62,7 +62,12 @@ Yeni Reels:
    her yazı tamamlandıktan sonra `installHolds([[t,1.2..2.0],...])` ile beklet. Uzun satırlar için `.fit` span tekniği (v3.html'deki gibi).
 2. Kareleri kontrol et: `python3 snap2.py vNN.html t1 t2 ...` → `sheet_vNN.html.jpg` dosyasını Read ile AÇ ve taşma/çakışma düzelt.
    (Repo /home/claude/post altına klonlanmalı; snap2.py ve render2.py bu yolu kullanır. Komutları sablon/ içinden çalıştır.)
-3. Müzik: `python3 music2.py '{"dur":..,"intro":..,"out":"mNN.wav","beeps":[],"risers":[],"booms":[],"whoosh":[],"ticks":[],"pops":[]}'`
+3. Müzik — **HER VİDEODA FARKLI MÜZİK (Oğuzhan'ın isteği, 12.12.2026).** `music2.py` artık kullanılmaz (hepsi aynı parçayı üretiyordu).
+   `python3 music3.py '{"dur":..,"intro":..,"out":"mNN.wav","style":"..","key":..,"seed":..,"beeps":[],"risers":[],"booms":[],"whoosh":[],"ticks":[],"pops":[]}'`
+   Stiller: haber, lofi, synthwave, marimba, trap, piyano, house, gerilim. `key` -6..+6 (ton), `seed` 1..99 (melodi/ritim varyasyonu).
+   Kural: plan/gecmis.md'deki son 4 videonun stilini KULLANMA; key ve seed'i de değiştir. Konuya uygun seç (spor/hız → trap/house,
+   yapay zekâ/teknoloji → synthwave, ipucu/sakin anlatım → lofi/piyano, kampanya/neşeli → marimba, sorun/dert → gerilim).
+   Seçilen "müzik: stil/key/seed" bilgisini gecmis.md tablosunda içerik satırına yaz. Müzik tamamen sentez, telif yok.
    (zamanlar gerçek saniye; holdları hesaba kat — plan.json üretimi için v1/v2 örneğine bak).
 4. Render: `python3 render2.py vNN.html '[[0,a],[a,b],...]'` → `vNN_scK.mp4`; concat + ses:
    `ffmpeg -f concat -i list.txt -c copy v.mp4 && ffmpeg -i v.mp4 -i mNN.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart videos/AD.mp4`

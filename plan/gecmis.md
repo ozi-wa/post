@@ -70,7 +70,7 @@ Not: Soru hikâyesine Oğuzhan yayınlarken anket/soru çıkartması ekleyebilir
 |---|---|---|---|---|
 | 2026-12-12 12:00 | STORY | Soru: "Haber yazılımı seçerken sizin için en önemlisi ne?" (A–D) | gorseller/2026-12-12/hikaye-soru-oncelik.jpg | 464840448 |
 | 2026-12-12 13:10 | POST (karusel 7 kare) | Haberciye ipucu: Haber yazılımı alırken sorulacak 7 soru | gorseller/2026-12-12/karusel-7-soru-1..7.jpg | 464840435 |
-| 2026-12-12 18:15 | TRIAL_REEL (24 sn) | Yapay zekâ haberinizi yazmasın, hızlandırsın (başlık/spot önerisi, karar editörde) | videos/teleks-yapay-zeka-hizlandirsin.mp4 (sablon/v8.html) | 464840426 |
+| 2026-12-12 18:15 | TRIAL_REEL (24 sn) | Yapay zekâ haberinizi yazmasın, hızlandırsın (başlık/spot önerisi, karar editörde) | videos/teleks-yapay-zeka-hizlandirsin-synthwave.mp4 (sablon/v8.html) · müzik: synthwave/+2/5 | 464840426 → güncellendi, aşağıya bak |
 | 2026-12-12 20:00 | STORY | Kampanya: "2027'ye yeni haber sitesiyle girin. Şimdi geç, 1 ay sonra öde" | gorseller/2026-12-12/hikaye-kampanya-2027.jpg | 464840455 |
 
 Etkileşim listesi (2026-12-12, tekrar etme): @orduhayatgazete, @ordudetayhaber, @yeniorduhaber, @ordutribungazetesi, @orduyenidonem.com.tr, @diyarbakirhaber, @amednews, @tigrishabercom, @diyarbakir.soz, @cegamedya, @erzurumgazetesicomtr, @erzurumolaygazetesi, @erzurumyenigungazetesi, @erzurumportalihaber, @erzurumsonhaber, @kentt09, @aydinsesgzt, @gazete.aydin, @ayyildizaydinhaber, @guneyegehaber, @hataygazetesi1955, @asigazetesihatay, @hatayhaberajansi, @hataysesgazetesi, @hataynabizgazetesi, @malatyailkhaber, @malatyanethabergzt, @_www.malatyahaber.com_, @ajansmalatya, @malatyahaberoku
@@ -84,4 +84,8 @@ Konu: yeni özellik **canlı haberde maç kartı** (Pazar maç günü için Reel
 | Tarih | Tür | İçerik / konu | Dosya | Metricool id |
 |---|---|---|---|---|
 | 2026-12-13 09:00 | STORY | Bu hafta Teleks'e ne geldi? 3 yenilik | gorseller/2026-12-13/hikaye-bu-hafta-yenilikler.jpg | 465091172 |
-| 2026-12-13 10:15 | REEL (24.4 sn) | Maçı canlı anlatırken skoru elle mi güncelliyorsunuz? Maç kartı | videos/teleks-canli-mac-karti.mp4 (sablon/v9.html) | 465091152 |
+| 2026-12-13 10:15 | REEL (24.4 sn) | Maçı canlı anlatırken skoru elle mi güncelliyorsunuz? Maç kartı | videos/teleks-canli-mac-karti-trap.mp4 (sablon/v9.html) · müzik: trap/-2/7 | 465091152 → güncellendi, aşağıya bak |
+
+Müzik notu (12.12 öğleden sonra): Oğuzhan "tüm postlarda aynı müziği kullanma" dedi. 10.12–12.12 videolarının hepsi music2.py ile aynı parçayı kullanıyordu (stil "haber").
+Yeni üretici sablon/music3.py (8 stil). Henüz yayınlanmamış iki video yeni müzikle yeniden kodlandı ve Metricool kayıtları güncellendi.
+Son kullanılan stiller (yeniden kullanma sırası için): haber (12.12 10:15 ve öncesi), synthwave (12.12 18:15), trap (13.12 10:15).
