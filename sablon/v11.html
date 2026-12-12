@@ -1,0 +1,169 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+.lbl{position:absolute;left:60px;font-weight:900;font-size:44px;letter-spacing:4px;display:flex;align-items:center;gap:18px}
+.lbl i{font-style:normal;font-size:26px;letter-spacing:2px;padding:8px 16px;border-radius:10px}
+.clock{position:absolute;right:60px;font-weight:900;font-size:56px;letter-spacing:1px;font-variant-numeric:tabular-nums}
+/* üst: klasik panel */
+#card{position:absolute;left:50px;right:50px;top:180px;height:620px;border-radius:26px;background:#eef1f7;color:#1b2333;padding:26px 30px;overflow:hidden}
+.fl{font-weight:800;font-size:22px;letter-spacing:1px;color:#6b7488;margin:0 0 8px}
+.inp{background:#fff;border:3px solid #cfd6e6;border-radius:12px;padding:12px 16px;font-weight:700;font-size:30px;min-height:58px;white-space:nowrap;overflow:hidden}
+.ta{font-weight:600;font-size:24px;line-height:1.35;white-space:normal;height:100px}
+.caret{display:inline-block;width:3px;height:1em;background:#1b2333;vertical-align:-3px;margin-left:2px}
+#dz{height:96px;border:3px dashed #aab3c7;border-radius:12px;display:flex;align-items:center;gap:20px;padding:0 18px;font-weight:700;font-size:26px;position:relative}
+#pb{position:absolute;left:18px;right:18px;bottom:12px;height:10px;border-radius:5px;background:#d7dcea;overflow:hidden}
+#pbf{height:100%;width:0;background:#3b82f6}
+#err{position:absolute;left:50px;right:50px;top:430px;background:#e11d2e;color:#fff;border-radius:18px;padding:18px 26px;font-weight:900;font-size:38px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.sbtn{display:inline-flex;align-items:center;gap:10px;background:#fff;border:3px solid #cfd6e6;border-radius:40px;padding:10px 20px;font-weight:800;font-size:24px;margin-right:10px}
+#think{position:absolute;right:70px;top:250px;font-size:70px}
+/* orta */
+#vs{position:absolute;left:50%;top:812px;width:110px;height:110px;margin-left:-55px;border-radius:50%;background:#0b1530;border:5px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:40px;z-index:5}
+#div{position:absolute;left:0;right:0;top:864px;height:6px;background:linear-gradient(90deg,#e11d2e,#fff,#2ee57a)}
+/* alt: teleks */
+#phone{position:absolute;left:50px;top:990px;width:430px;height:640px;border-radius:44px;background:#111827;border:6px solid #2a3447;padding:28px 20px;overflow:hidden}
+#phone .hd{font-weight:800;font-size:22px;opacity:.6;text-align:center;margin-bottom:14px;letter-spacing:1px}
+.bb{position:absolute;left:20px;right:20px;border-radius:24px;padding:16px 20px;font-weight:700;font-size:26px;line-height:1.3}
+.bu{background:#2563eb;margin-left:50px}
+.ba{background:#e8edf7;color:#0b1530;margin-right:40px}
+.mic{display:inline-block;width:30px;height:30px;border-radius:50%;background:#fff;color:#2563eb;font-size:18px;text-align:center;line-height:30px;margin-right:8px;vertical-align:2px}
+#site{position:absolute;left:510px;right:50px;top:990px;height:640px;border-radius:26px;background:#fff;color:#0b1530;overflow:hidden}
+#sbar{background:#0b1530;color:#fff;font-weight:900;font-size:24px;letter-spacing:3px;padding:14px 20px}
+#img{position:relative;height:290px;overflow:hidden}
+.ih{position:absolute;inset:0}
+#hl{position:absolute;left:18px;right:18px;bottom:16px;color:#fff;font-weight:900;font-size:34px;line-height:1.12;text-shadow:0 3px 12px rgba(0,0,0,.6)}
+#badge{position:absolute;left:18px;top:16px;background:#e11d2e;color:#fff;font-weight:900;font-size:20px;letter-spacing:2px;padding:6px 12px;border-radius:8px}
+#chips{padding:16px 16px 0;display:flex;flex-wrap:wrap;gap:10px}
+.ch{display:inline-flex;align-items:center;gap:8px;background:#dcfce7;color:#14532d;border-radius:30px;padding:8px 14px;font-weight:800;font-size:22px}
+#cnt{position:absolute;left:16px;right:16px;bottom:16px;background:#0b1530;color:#2ee57a;border-radius:16px;padding:14px;text-align:center;font-weight:900;font-size:32px}
+#stamp{position:absolute;left:560px;top:1190px;border:8px solid #2ee57a;color:#2ee57a;border-radius:20px;padding:10px 26px;font-weight:900;font-size:66px;letter-spacing:3px;background:rgba(11,21,48,.85);z-index:6}
+/* tam ekran katmanlar */
+.full{position:absolute;inset:0;background:rgba(11,21,48,.93)}
+#h1{position:absolute;left:0;right:0;top:620px;text-align:center;font-weight:900;font-size:120px;line-height:1.02;letter-spacing:-4px}
+#h2{position:absolute;left:0;right:0;top:900px;text-align:center;font-weight:800;font-size:60px;opacity:.9}
+.cmp{position:absolute;left:70px;right:70px;border-radius:30px;padding:34px 40px;font-weight:900}
+.cmp .a{font-size:40px;letter-spacing:3px;opacity:.8}.cmp .b{font-size:74px;letter-spacing:-2px;margin-top:8px;line-height:1.05}
+#fark{position:absolute;left:0;right:0;top:1270px;text-align:center;font-weight:900;font-size:96px;letter-spacing:-3px}
+#sub{position:absolute;left:0;right:0;top:300px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+#g1{position:absolute;left:0;right:0;top:500px;text-align:center;font-weight:900;font-size:104px;line-height:1.04;letter-spacing:-3px}
+#note{position:absolute;left:60px;right:60px;top:1660px;text-align:center;font-weight:600;font-size:26px;opacity:.55}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div class="layer" id="race">
+  <div class="lbl" style="top:110px">KLASİK PANEL <i style="background:#e11d2e">ELLE</i></div>
+  <div class="clock red" id="c1" style="top:100px">09:00</div>
+  <div id="card">
+    <div class="fl">BAŞLIK</div><div class="inp" id="tTitle"></div>
+    <div class="fl" style="margin-top:14px">İÇERİK</div><div class="inp ta" id="tBody"></div>
+    <div class="fl" style="margin-top:14px">GÖRSEL</div>
+    <div id="dz"><span id="dzt">Görsel seçilmedi</span><div id="pb"><div id="pbf"></div></div></div>
+    <div class="fl" style="margin-top:14px">SEO AÇIKLAMA · ETİKETLER</div><div class="inp" id="tSeo" style="font-size:24px;min-height:50px"></div>
+    <div style="margin-top:16px" id="soc"><span class="sbtn" id="s1">Facebook'a kopyala</span><span class="sbtn" id="s2">Instagram</span><span class="sbtn" id="s3">Threads</span></div>
+  </div>
+  <div id="err">Dosya çok büyük (6,2 MB) ✕</div>
+  <div id="think">🤔</div>
+  <div id="div"></div><div id="vs">VS</div>
+  <div class="lbl" style="top:900px">TELEKS <i style="background:#22c55e;color:#0b1530">YAPAY ZEKÂ</i></div>
+  <div class="clock green" id="c2" style="top:890px">09:00</div>
+  <div id="phone"><div class="hd">ChatGPT · Teleks bağlı</div>
+    <div class="bb bu" id="u1" style="top:80px"><span class="mic">🎙</span>Sahil yoluna yeni bisiklet yolu açıldı. Haberi gir, manşete koy, yayınla.</div>
+    <div class="bb ba" id="a1" style="top:300px">Tamam ✓ Başlık, spot ve manşet görseli hazır. <b>Haber yayında.</b></div>
+    <div class="bb bu" id="u2" style="top:80px"><span class="mic">🎙</span>Belediye meclisi toplantısını da gir.</div>
+    <div class="bb ba" id="a2" style="top:220px">Yayında ✓</div>
+    <div class="bb bu" id="u3" style="top:340px"><span class="mic">🎙</span>Maç sonucunu ekle.</div>
+    <div class="bb ba" id="a3" style="top:470px">Yayında ✓</div>
+  </div>
+  <div id="site"><div id="sbar">SİZİN SİTENİZ</div>
+    <div id="img"><div class="ih" id="ih"></div><div id="emo" style="position:absolute;right:40px;top:40px;font-size:150px;filter:drop-shadow(0 10px 20px rgba(0,0,0,.4))"></div><div id="badge">MANŞET</div><div id="hl"></div></div>
+    <div id="chips"><span class="ch" id="k1">Manşette ✓</span><span class="ch" id="k2">Facebook ✓</span><span class="ch" id="k3">Instagram ✓</span><span class="ch" id="k4">Threads ✓</span></div>
+    <div id="cnt">Yayında: 1 haber</div>
+  </div>
+  <div id="stamp">YAYINDA ✓</div>
+</div>
+<div class="layer" id="hook"><div class="full"></div>
+  <div id="h1">Aynı haber.<br><span class="green">İki site.</span></div><div id="h2">Hangisi sizsiniz?</div></div>
+<div class="layer" id="comp"><div class="full"></div>
+  <div class="cmp" id="cA" style="top:330px;background:rgba(225,29,46,.18);border:4px solid #e11d2e"><div class="a red">KLASİK PANEL · 09:34</div><div class="b">Hâlâ ilk haber.</div></div>
+  <div class="cmp" id="cB" style="top:760px;background:rgba(46,229,122,.15);border:4px solid #2ee57a"><div class="a green">TELEKS · 09:03</div><div class="b">3 haber yayında.</div></div>
+  <div id="fark">Fark: <span class="green">altyapı.</span></div></div>
+<div class="layer" id="cta">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div id="g1">Haberi söyle,<br><span class="green">yayına girsin.</span></div>
+  <div class="ctr" id="wal" style="top:1000px;font-weight:700;font-size:40px">1 ay kullanın, memnun kalmazsanız ödemeyin</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="url" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div id="note">Görüntüler ve haberler temsilidir. Yapay zekâ bağlayıcısı (ChatGPT, Claude) yeni özelliktir.</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+const IMGS=[
+ 'linear-gradient(180deg,#7dd3fc 0%,#38bdf8 38%,#0ea5e9 40%,#0369a1 62%,#475569 62%,#334155 100%)',
+ 'linear-gradient(160deg,#fde68a,#f59e0b 45%,#92400e 46%,#78350f)',
+ 'linear-gradient(180deg,#14532d,#16a34a 55%,#e5e7eb 56%,#16a34a 58%,#15803d)'];
+const HL=['Sahil yoluna 4 km\'lik yeni bisiklet yolu','Belediye meclisi yarın olağanüstü toplanıyor','Kuzeyspor sahasında 2-1 kazandı'];
+function typed(s,t,a,cps){const n=Math.floor(cl((t-a)*cps,0,s.length));return s.slice(0,n)}
+const CARET='<span class="caret"></span>';
+function clk(id,m){const h=9+Math.floor(m/60),mm=Math.floor(m%60);$(id).textContent=String(h).padStart(2,'0')+':'+String(mm).padStart(2,'0')}
+const TH=0,TR=2.0,TC=17.2,TT=20.4;
+window.render=function(t){
+  bg(t);
+  vis('hook',t<TR+.05);vis('race',t>=TR-.3&&t<TC+.6);vis('comp',t>=TC&&t<TT+.05);vis('cta',t>=TT);
+  $('note').style.opacity=(t>=TR&&t<TT)?.55:0;
+  if(t<TR+.05){const p=eob(seg(t,0,.4));set('h1',seg(t,0,.1),0,0,1.25-.25*p);const q=eo(seg(t,.7,1.0));set('h2',q*.9,0,(1-q)*30);
+    $('hook').style.opacity=1-eio(seg(t,TR-.3,TR));}
+  if(t>=TR-.3&&t<TC+.6){
+    const l=t;
+    // ÜST: klasik
+    clk('c1',cl((t-TR)/(TC-TR))*34);
+    let ti;if(l<3.5)ti=typed('Sahil yoluna bisiklet',l,2.2,16);else if(l<4.1)ti='Sahil yoluna bisiklet'.slice(0,21-Math.floor((l-3.5)*20));else ti=typed('Sahil yoluna yeni bisiklet yolu açıl',l,4.1,9);
+    $('tTitle').innerHTML=ti+(l<5.8?CARET:'');
+    $('tBody').innerHTML=typed('Belediye tarafından yapımı süren sahil yolu bisiklet şeridi bugün düzenlenen törenle hizmete',l,5.8,13)+(l>=5.8&&l<8.6?CARET:'');
+    set('think',(l>3.3&&l<5.6)?1:0,0,Math.sin(l*6)*6,1);
+    let dz='Görsel seçilmedi',pw=0,pc='#3b82f6';
+    if(l>=8.6&&l<9.7){dz='manset.png yükleniyor…';pw=seg(l,8.6,9.6)*62}
+    if(l>=9.7&&l<10.6){dz='Yükleme başarısız';pw=62;pc='#e11d2e'}
+    if(l>=10.6&&l<11.6){dz='Kırpılıyor… küçültülüyor…';pw=seg(l,10.6,11.5)*100}
+    if(l>=11.6){dz='manset-kucuk.jpg ✓';pw=100;pc='#22c55e'}
+    $('dzt').textContent=dz;$('pbf').style.width=pw+'%';$('pbf').style.background=pc;
+    const er=(l>=9.7&&l<10.6)?eob(seg(l,9.7,10.0)):0; set('err',er>0?1:0,0,0,(.6+.4*er)+(l>9.7&&l<10.6?Math.sin(l*40)*.01:0));
+    $('tSeo').innerHTML=typed('bisiklet yolu, sahil, belediye, aç',l,11.7,8)+(l>=11.7&&l<13.2?CARET:'');
+    const s1=l>=13.6, s2=l>=15.0;
+    $('s1').textContent=l<13.3?"Facebook'a kopyala":(s1?'Facebook ✓':'Facebook…');
+    $('s2').textContent=l<14.2?'Instagram':(s2?'Instagram: görseli kırp…':'Instagram…');
+    $('s3').textContent=l<15.9?'Threads':'Threads…';
+    ['s1','s2','s3'].forEach((id,i)=>{const on=(i==0&&l>=13.3&&l<13.6)||(i==1&&l>=14.2)||(i==2&&l>=15.9);$(id).style.borderColor=on?'#f59e0b':'#cfd6e6'});
+    // ALT: teleks
+    let m2=0; if(l>=6.9)m2=1; if(l>=10.4)m2=2; if(l>=13.8)m2=3; clk('c2',m2);
+    const u1=eo(seg(l,2.3,2.6)), a1=eo(seg(l,4.4,4.7)), part2=seg(l,8.8,9.1);
+    set('u1',u1*(1-part2),0,(1-u1)*30); set('a1',a1*(1-part2),0,(1-a1)*30);
+    $('u1').innerHTML='<span class="mic">🎙</span>'+typed('Sahil yoluna yeni bisiklet yolu açıldı. Haberi gir, manşete koy, yayınla.',l,2.4,40);
+    if(l>=3.9&&l<4.4)$('a1').style.opacity=1,$('a1').innerHTML='• • •';else $('a1').innerHTML='Tamam ✓ Başlık, spot ve manşet görseli hazır. <b>Haber yayında.</b>';
+    if(l>=3.9&&l<4.4)set('a1',1,0,0);
+    const u2=eo(seg(l,9.0,9.3)),a2=eo(seg(l,10.2,10.5)),u3=eo(seg(l,12.6,12.9)),a3=eo(seg(l,13.6,13.9));
+    set('u2',u2,0,(1-u2)*30);set('a2',a2,0,(1-a2)*30);set('u3',u3,0,(1-u3)*30);set('a3',a3,0,(1-a3)*30);
+    const sp=eo(seg(l,4.8,5.4)); set('site',sp,(1-sp)*300,0);
+    const idx=l<10.4?0:(l<13.8?1:2);
+    $('ih').style.background=IMGS[idx]; $('emo').textContent=['🚲','🏛️','⚽'][idx]; $('hl').textContent=HL[idx];
+    const sw=Math.max(l>=10.4?1-seg(l,10.4,10.8):0,l>=13.8?1-seg(l,13.8,14.2):0); $('img').style.transform=`scale(${1+sw*.08})`;$('img').style.opacity=1-sw*.5;
+    ['k1','k2','k3','k4'].forEach((id,i)=>{const p=eob(seg(l,5.7+i*.25,6.0+i*.25));set(id,seg(l,5.7+i*.25,5.8+i*.25),0,0,.5+.5*p)});
+    $('cnt').textContent='Yayında: '+(idx+1)+' haber';
+    const stp=eob(seg(l,6.9,7.2)); const stOut=seg(l,8.4,8.8); set('stamp',seg(l,6.9,6.95)*(1-stOut),0,0,(1.8-.8*stp),-8);
+    $('race').style.opacity=1-eio(seg(t,TC,TC+.5))*.7;
+  }
+  flash(t,6.9,.2,.18);
+  if(t>=TC&&t<TT+.05){const l=t-TC; $('comp').style.opacity=eo(seg(l,0,.3))*(1-eio(seg(t,TT-.25,TT)));
+    const a=eo5(seg(l,.2,.6)),b=eo5(seg(l,.9,1.3)),f=eob(seg(l,1.8,2.2));
+    set('cA',a,(1-a)*-400,0); set('cB',b,(1-b)*400,0); set('fark',seg(l,1.8,1.9),0,0,1.3-.3*f);}
+  if(t>=TT){const l=t-TT;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const gp=eo5(seg(l,.3,.7)); set('g1',gp,0,(1-gp)*60,1,0,(1-gp)*12);
+    const wl=eo(seg(l,.9,1.2)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.0,1.4)); const pulse=l>1.8?1+Math.max(0,Math.sin((l-1.8)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.0,1.1),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.2,1.5)); set('url',up,0,(1-up)*20);}
+};
+window.render(0);
+</script></body></html>
