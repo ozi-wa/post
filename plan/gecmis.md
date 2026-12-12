@@ -89,3 +89,15 @@ Konu: yeni özellik **canlı haberde maç kartı** (Pazar maç günü için Reel
 Müzik notu (12.12 öğleden sonra): Oğuzhan "tüm postlarda aynı müziği kullanma" dedi. 10.12–12.12 videolarının hepsi music2.py ile aynı parçayı kullanıyordu (stil "haber").
 Yeni üretici sablon/music3.py (8 stil). Henüz yayınlanmamış iki video yeni müzikle yeniden kodlandı ve Metricool kayıtları güncellendi.
 Son kullanılan stiller (yeniden kullanma sırası için): haber (12.12 10:15 ve öncesi), synthwave (12.12 18:15), trap (13.12 10:15).
+
+## 2026-12-12 (akşam görevi → 13 Aralık içerikleri)
+Metricool kontrolü (13–14.12): 13.12'de 09:00 STORY (465091172) ve 10:15 REEL (465240131, maç kartı) zaten doluydu → sabah Reels dilimi dolu olduğu için yeni Reels üretilmedi. 09:00 dolu olduğundan ipucu hikâyesi 09:40'a kondu. 14.12 için planlı paylaşım yok.
+Haftalık zorunlular: Gerçek Taraf Reels (10.12) ve lisans vs yıllık ücret (11.12) bu hafta yapıldı; Reels dilimi dolu olduğu için bu görevde yeniden üretilmedi. Gerçek Taraf için sonraki uygun tarih 17.12 sonrası.
+Konu: Pazar maç günü Reels'iyle uyumlu **canlı haber** (ipucu: canlı haberde 4 editoryal kural — genel habercilik pratiği, rakam yok; Teleks: gelişmeler madde madde + maç kartı) ve soru hikâyesi.
+Analitik (05–12.12, Metricool): takipçi 1, kazanılan takipçi 0 (12.12), Reels izlenme 301 (09.12) + 63 (11.12) = 364, Reels etkileşim 4 + 3 = 7, toplam içerik 5 + 1 + 2 = 8. 12.12 içerik verisi henüz işlenmedi. Erişimi yine Reels getiriyor; en iyi giden Reels 09.12'deki (ilk elle paylaşılan videolar). Hikâyeler Pazar Reels'ine (maç kartı) destek olacak şekilde seçildi.
+Not: Soru hikâyesine Oğuzhan yayınlarken anket/soru çıkartması ekleyebilir. Üretim: sablon/gorsel_2026_12_13_aksam.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Metricool id |
+|---|---|---|---|---|
+| 2026-12-13 09:40 | STORY | Haberciye ipucu: Canlı haber anlatırken 4 kural | gorseller/2026-12-13/hikaye-ipucu-canli-haber.jpg | 465490586 |
+| 2026-12-13 16:00 | STORY | Soru: "Sitenizde canlı haber kullanıyor musunuz?" (A–D) | gorseller/2026-12-13/hikaye-soru-canli-haber.jpg | 465490617 |
