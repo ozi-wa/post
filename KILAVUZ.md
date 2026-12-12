@@ -22,6 +22,37 @@ Her görev bu dosyayı baştan sona okuyarak başlar.
 - **Taşıma dili (Oğuzhan, 13.12.2026):** "eski linkleri yönlendiriyoruz / linkler yönlendirilir" ASLA deme (yazıda, seslendirmede, açıklamada).
   Bunun yerine "link kaybı yaşamazsınız" / "link kaybı asla yaşamıyorsunuz" de.
 
+## STRATEJİ (Oğuzhan, 13.12.2026: "yazılımı övme, insanların ihtiyacı haline getir") — HER İÇERİKTEN ÖNCE OKU
+Temel fikir: Haber sitesi sahibi yazılım almaz; trafik, gelir, zaman ve "rakibime yenilmeme" satın alır. Yazılım görünmez kalır,
+**satılan şey mevcut durumun bedelidir.** Düşman rakip firma değil, STATÜKO: yamalı altyapı, her yıl yenilenen lisans, elle yapılan işler,
+Google'da görünmeyen haber, gece yarısı çöken site.
+
+Kurallar:
+1. Markayla, özellik listesiyle ya da "Teleks'te şu var" ile AÇMA. İlk 2 sn: izleyicinin yaşadığı somut bir an ya da canını sıkan bir soru
+   ("Gece 23:40, son dakika düştü, siz hâlâ görseli küçültüyorsunuz.").
+2. Ürün en sonda, çıkış yolu olarak görünür (son 20–25%). Özellik sayma yok; en fazla 1–2 sonuç cümlesi.
+3. Kayıp korkusu > kazanç vaadi: "Her gün sessizce kaybediyorsunuz." Rakam uydurma YOK; izleyiciye kendi hesabını yaptır
+   ("Günde kaç haber giriyorsunuz? Her birine 5 dk paylaşım… hesaplayın.").
+4. Yerel rekabet: "Şehrinizdeki diğer haber sitesi neden sizden önce çıkıyor?" (firma adı yok).
+5. Statükoyu sorgulat: izleyicinin "zaten böyle olur" dediği şeyi kırk yıllık alışkanlık gibi göster, sonra "olmak zorunda değil" de.
+6. Tek video = tek dert = tek eylem. Kapanış: risk yok → "1 ay kullanın, memnun kalmazsanız ödemeyin" + WhatsApp.
+7. Dil: ikinci şahıs, kısa cümle, konuşma dili, haberci jargonu (manşet, son dakika, sürmanşet, Search Console, BİK). Reklam klişesi yok
+   ("en iyi", "kaliteli", "profesyonel çözüm" YASAK).
+8. Seslendirmeli Reels: metin önce yazılır, Oğuzhan ElevenLabs'ta okutur. Metin 60–75 kelime (~25–30 sn), "…" ile nefes yerleri.
+   Fon: türkü havası (bağlama tınısı, aksak ritim), sentez/telifsiz; seslendirme altında kısık.
+
+Huni:
+- Keşif (TRIAL_REEL, takipçi olmayanlara): dert/an/rekabet videoları, ürün adı sadece sonda.
+- Güven (karusel "Haberciye ipucu", kaydedilsin diye): gerçekten işe yarayan bilgi, satış yok.
+- Karar (REEL + hikâye): Gerçek Taraf, lisans hesabı, "1 ay sonra öde" — tek net teklif.
+- Hikâyeler: soru/anket ile dert topla → gelen cevaplar sonraki videoların konusu olur.
+
+Seriler (dönüşümlü kullan):
+- "Tanıdık mı?" — haberci POV anları (gece son dakika, çöken site, AdSense reddi, Search Console kırmızısı).
+- "Hesabını yap" — izleyicinin kendi rakamıyla 5 yıllık yıllık-lisans maliyeti, elle paylaşıma giden saat.
+- "Şehrin diğer sitesi" — yerel rekabet sorusu.
+- "Kimse söylemiyor ama…" — sektör içi gerçekler (yazılım firmasının sunucusunda kalan arşiv, taşırken kaybolan linkler).
+
 ## Tempo (haftalık hedef)
 - Günde 2 Reels: sabah 10:00–10:30 arası normal REEL, akşam 18:00–18:30 arası TRIAL_REEL.
 - Haftada 6 karusel (POST, 5–8 kare, 1080x1350): "Haberciye ipucu" serisi.
