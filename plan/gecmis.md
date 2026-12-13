@@ -137,3 +137,6 @@ Kampanya hikâyesi: "Yazılım değiştirmeyi hep erteliyor musunuz? Riski biz a
 | 2026-12-13 20:00 | STORY | Kampanya: 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-13/hikaye-kampanya-1-ay.jpg | (20:00'de send_later ile yayınlanacak) |
 
 Etkileşim listesi (2026-12-13, tekrar etme): @bizimsivascomtr, @sivashabermerkezi, @buyuksivashaber, @mysivascom, @gundemsivas, @zonguldakhaberajansi, @tempogazetesi67, @kanal67gazetesi, @zonguldakhaberleri, @afyonhabercom, @afyonkenthaber, @afyonhabermerkezi, @afyongzt, @afyonajanshaber03, @gunisigigazetesi, @elazigsonhaber, @elazigwebhaber, @elazignethaber, @haberinolsunelazig, @edirnehabergazetesi, @edirnegazetesi, @edirnehabercom, @edirneolay.gazetesi, @edirnetelgraf, @batiekspresedirne, @duzcesondakikahaber, @burasiduzce, @duzcehurhaber, @duzcenethaber, @boluhaberler
+
+## 2026-12-13 — bugünkü planlı paylaşımlar YAYINLANMADI
+Oğuzhan'ın son mesajı "Don't use a connector" olduğu için 09:00, 09:40 hikâyeleri, 10:15 maç kartı Reels'i ve 16:00 soru hikâyesi Windsor.ai ile yayınlanmadı; onay bekleniyor. Metricool kopyaları taslak (465700365, 465700374, 465700405, 465700392). Görseller/video repoda hazır.
