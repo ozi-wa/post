@@ -147,3 +147,10 @@ Bölünmüş ekran devamı: gece 3'te klasik panel (yataktan kalk, şifre hatas�
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-13 akşam | REEL (33,8 sn, seslendirmeli) | Gece 3, son dakika: klasik panel vs Teleks yapay zekâ | videos/teleks-gece-uc-son-dakika.mp4 (sablon/v12.html) · müzik: gizem/2/8 | 18235542286336057 |
+
+## 2026-12-13 akşam — "POV: Teleks'e geçtikten sonraki ilk gün" Reels (Oğuzhan'ın onayıyla, Windsor.ai)
+Seslendirmesiz, ekran yazısı + kartlar (07:00–23:00). Fon: Oğuzhan "hareketli türkü" istedi → music3 turku + davul + zurna (hicaz, tempo 0.13, key 2, seed 1). Yüz/kimlik gösterilmeyecek (Oğuzhan 13.12).
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-13 akşam | REEL (21,8 sn, sessiz/müzikli) | POV: Teleks'le ilk gün (SC temiz, sesle haber, manşet kilidi, maç kartı, otomatik paylaşım, Drive yedeği) | videos/teleks-pov-ilk-gun-turku.mp4 (sablon/v13.html) · müzik: turku-davul-zurna/hicaz/2/1 | 18123816701098980 |

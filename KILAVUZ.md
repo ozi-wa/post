@@ -17,6 +17,7 @@ Her görev bu dosyayı baştan sona okuyarak başlar.
   Google Drive yedeği, yapay zekâ izi göstergesi, yapay zekâ bağlayıcısı, BİK 2027 uyumu, hız iyileştirmeleri…). İçerikte özellik anlatırken
   oradaki bilgiye dayan; orada olmayan özellik/rakam uydurma. Yeni sürüm notu gelirse bu dosyayı güncelle.
 - Kampanya: **"Şimdi geç, 1 ay sonra öde"** — site taşınır, ayarlar yapılır, 1 ay kullanılır; memnun kalınmazsa ödenmez.
+- Oğuzhan'ın yüzü/kimliği hiçbir içerikte gösterilmez (13.12).
 - YAPMA: uydurma rakam/müşteri/yorum; rakip firmayı adıyla kötüleme; Google/Meta logosu taklidi; telif müzik; gerçek kişilerin fotoğrafı.
   Sonuç vaadi ("kesin 1. sıra", "garanti trafik") verme; "kaynağı çözülür", "altyapısı hazır" gibi dürüst ifadeler kullan.
 - **Taşıma dili (Oğuzhan, 13.12.2026):** "eski linkleri yönlendiriyoruz / linkler yönlendirilir" ASLA deme (yazıda, seslendirmede, açıklamada).
@@ -99,7 +100,7 @@ Yeni Reels:
    `python3 music3.py '{"dur":..,"intro":..,"out":"mNN.wav","style":"..","key":..,"seed":..,"beeps":[],"risers":[],"booms":[],"whoosh":[],"ticks":[],"pops":[]}'`
    Stiller: haber, lofi, synthwave, marimba, trap, piyano, house, gerilim, turku (bağlama+darbuka, aksak 9/8; ek alan "makam": hicaz|ussak, "tempo").
    Seslendirmeli videoda fon HİKÂYENİN HAVASINA göre seçilir (13.12: gece/gerilim girişli videoda sentez türkü beğenilmedi, "gizem" stili seçildi).
-   gizem = esrarengiz giriş (dron, saat, kalp atışı) → "lift" anında ürün görününce sıcak çözülme. Türkü sentezi şimdilik kullanma; gerçek telifsiz türkü kaydı gelirse onu kullan. Ses dosyası ses/ altına; miks: ses 300 ms gecikme, müzik volume 0.35 + sidechaincompress, loudnorm I=-14
+   gizem = esrarengiz giriş (dron, saat, kalp atışı) → "lift" anında ürün görününce sıcak çözülme. Yavaş bağlama sentezi beğenilmedi; hareketli türkü isteyince turku + "perc":"davul", "zurna":true, tempo ~0.13 kullan (13.12 POV videosu). Ses dosyası ses/ altına; miks: ses 300 ms gecikme, müzik volume 0.35 + sidechaincompress, loudnorm I=-14
    (örnek komut: plan/gecmis.md 13.12 kaydı / sablon/v10.html). Sessizlik analizi (ffmpeg silencedetect -30dB d=0.12) ile cümle zamanlarını çıkar, sahneleri sese oturt.
    ElevenLabs sesi kullanılan paylaşımlarda instagramData.isAiGenerated = true. `key` -6..+6 (ton), `seed` 1..99 (melodi/ritim varyasyonu).
    Kural: plan/gecmis.md'deki son 4 videonun stilini KULLANMA; key ve seed'i de değiştir. Konuya uygun seç (spor/hız → trap/house,
