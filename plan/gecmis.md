@@ -140,3 +140,10 @@ Etkileşim listesi (2026-12-13, tekrar etme): @bizimsivascomtr, @sivashabermerke
 
 ## 2026-12-13 — bugünkü planlı paylaşımlar YAYINLANMADI
 Oğuzhan'ın son mesajı "Don't use a connector" olduğu için 09:00, 09:40 hikâyeleri, 10:15 maç kartı Reels'i ve 16:00 soru hikâyesi Windsor.ai ile yayınlanmadı; onay bekleniyor. Metricool kopyaları taslak (465700365, 465700374, 465700405, 465700392). Görseller/video repoda hazır.
+
+## 2026-12-13 akşam — "Gece 3, son dakika" Reels (Oğuzhan'ın onayıyla, Windsor.ai)
+Bölünmüş ekran devamı: gece 3'te klasik panel (yataktan kalk, şifre hatası, yavaş panel) vs Teleks yapay zekâ (yataktan sesli komut, anında yayın). Ses: ses/gece-uc-son-dakika.mp3 (31,6 sn, hızlandırılmadı). Fon: gizem/2/8 (lift 18.16).
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-13 akşam | REEL (33,8 sn, seslendirmeli) | Gece 3, son dakika: klasik panel vs Teleks yapay zekâ | videos/teleks-gece-uc-son-dakika.mp4 (sablon/v12.html) · müzik: gizem/2/8 | 18235542286336057 |
