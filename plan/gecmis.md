@@ -124,3 +124,16 @@ Kurgu: üst yarı klasik panel (elle başlık, görsel hatası, tek tek sosyal p
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-13 ~02:00 | REEL (37,8 sn, seslendirmeli) | Aynı haber, iki site: klasik panel vs Teleks yapay zekâ | videos/teleks-ayni-haber-iki-site.mp4 (sablon/v11.html) · müzik: house/-1/12 | 18084876305754562 (Windsor.ai) |
+
+## 2026-12-13 (öğle görevi, Windsor.ai ile anında yayın)
+Pazar olduğu için karusel üretilmedi (görev kuralı: Pazar hariç her gün karusel).
+Konu: fikir #6 **"WhatsApp'ta haber görseliniz çıkmıyor mu?"** (hikâye ipucu; og:image, 1200 px yatay, hafif JPEG, https — genel bilgi, rakam uydurma yok; Teleks: 1200 px hafif paylaşım kopyası, plan/ozellikler.md v1.0.19).
+Kampanya hikâyesi: "Yazılım değiştirmeyi hep erteliyor musunuz? Riski biz alıyoruz" — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp.
+20:00 yayını için send_later hatırlatması kuruldu (trigger trig_012yVy6J1PonE34rFFqYfmKp). Üretim: sablon/gorsel_2026_12_13_ogle.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-13 12:45 | STORY | Haberciye ipucu: Haberiniz WhatsApp'ta görselsiz mi gidiyor? | gorseller/2026-12-13/hikaye-ipucu-whatsapp-gorsel.jpg | 17971265997236288 (Windsor.ai) |
+| 2026-12-13 20:00 | STORY | Kampanya: 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-13/hikaye-kampanya-1-ay.jpg | (20:00'de send_later ile yayınlanacak) |
+
+Etkileşim listesi (2026-12-13, tekrar etme): @bizimsivascomtr, @sivashabermerkezi, @buyuksivashaber, @mysivascom, @gundemsivas, @zonguldakhaberajansi, @tempogazetesi67, @kanal67gazetesi, @zonguldakhaberleri, @afyonhabercom, @afyonkenthaber, @afyonhabermerkezi, @afyongzt, @afyonajanshaber03, @gunisigigazetesi, @elazigsonhaber, @elazigwebhaber, @elazignethaber, @haberinolsunelazig, @edirnehabergazetesi, @edirnegazetesi, @edirnehabercom, @edirneolay.gazetesi, @edirnetelgraf, @batiekspresedirne, @duzcesondakikahaber, @burasiduzce, @duzcehurhaber, @duzcenethaber, @boluhaberler
