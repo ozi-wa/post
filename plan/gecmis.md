@@ -134,7 +134,7 @@ Kampanya hikâyesi: "Yazılım değiştirmeyi hep erteliyor musunuz? Riski biz a
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-13 12:45 | STORY | Haberciye ipucu: Haberiniz WhatsApp'ta görselsiz mi gidiyor? | gorseller/2026-12-13/hikaye-ipucu-whatsapp-gorsel.jpg | 17971265997236288 (Windsor.ai) |
-| 2026-12-13 20:00 | STORY | Kampanya: 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-13/hikaye-kampanya-1-ay.jpg | (20:00'de send_later ile yayınlanacak) |
+| 2026-12-13 20:00 | STORY | Kampanya: 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-13/hikaye-kampanya-1-ay.jpg | 18086838362346839 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-13, tekrar etme): @bizimsivascomtr, @sivashabermerkezi, @buyuksivashaber, @mysivascom, @gundemsivas, @zonguldakhaberajansi, @tempogazetesi67, @kanal67gazetesi, @zonguldakhaberleri, @afyonhabercom, @afyonkenthaber, @afyonhabermerkezi, @afyongzt, @afyonajanshaber03, @gunisigigazetesi, @elazigsonhaber, @elazigwebhaber, @elazignethaber, @haberinolsunelazig, @edirnehabergazetesi, @edirnegazetesi, @edirnehabercom, @edirneolay.gazetesi, @edirnetelgraf, @batiekspresedirne, @duzcesondakikahaber, @burasiduzce, @duzcehurhaber, @duzcenethaber, @boluhaberler
 
