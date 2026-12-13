@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+body,#stage{background:#050a18}
+.lbl{position:absolute;left:60px;font-weight:900;font-size:44px;letter-spacing:4px;display:flex;align-items:center;gap:18px}
+.lbl i{font-style:normal;font-size:26px;letter-spacing:2px;padding:8px 16px;border-radius:10px}
+.clock{position:absolute;right:60px;font-weight:900;font-size:56px;font-variant-numeric:tabular-nums}
+#roomT{position:absolute;left:50px;right:50px;top:180px;height:620px;border-radius:26px;background:#0a1124;overflow:hidden;border:3px solid #1c2640}
+#lamp{position:absolute;inset:0;background:radial-gradient(circle at 20% 10%,rgba(255,214,120,.55),transparent 60%);opacity:0}
+#bedT{position:absolute;left:40px;bottom:30px;font-size:120px}
+#walk{position:absolute;left:200px;bottom:40px;font-size:110px;opacity:0}
+#mon{position:absolute;left:330px;right:40px;top:40px;height:500px;border-radius:18px;background:#111827;border:6px solid #2a3447;color:#e5e7eb;padding:30px;overflow:hidden}
+.st{font-weight:800;font-size:34px}
+.pb{height:18px;border-radius:9px;background:#273248;margin-top:22px;overflow:hidden}.pb div{height:100%;width:0;background:#3b82f6}
+#login{margin-top:30px;display:none}
+#pw{background:#fff;color:#111;border-radius:10px;padding:12px 16px;font-weight:800;font-size:34px;letter-spacing:6px;margin-top:10px}
+#pwerr{margin-top:16px;background:#e11d2e;color:#fff;border-radius:10px;padding:10px 16px;font-weight:900;font-size:32px;opacity:0}
+#form{display:none;margin-top:20px}
+.fl{font-weight:800;font-size:22px;color:#9aa3b8;letter-spacing:1px}
+.inp{background:#fff;color:#111;border-radius:10px;padding:12px 16px;font-weight:700;font-size:30px;min-height:56px;margin-top:8px;white-space:nowrap;overflow:hidden}
+.caret{display:inline-block;width:3px;height:1em;background:#111;vertical-align:-3px;margin-left:2px}
+#think{position:absolute;right:70px;top:70px;font-size:80px;opacity:0}
+#vs{position:absolute;left:50%;top:812px;width:110px;height:110px;margin-left:-55px;border-radius:50%;background:#050a18;border:5px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:40px;z-index:5}
+#div{position:absolute;left:0;right:0;top:864px;height:6px;background:linear-gradient(90deg,#e11d2e,#fff,#2ee57a)}
+#roomB{position:absolute;left:50px;right:50px;top:990px;height:640px;border-radius:26px;background:#070d1d;overflow:hidden;border:3px solid #1c2640}
+#blanket{position:absolute;left:0;right:0;bottom:0;height:200px;background:linear-gradient(180deg,#1e3a8a,#172554);border-radius:60px 60px 0 0}
+#glow{position:absolute;left:80px;top:150px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(96,165,250,.45),transparent 65%);opacity:0}
+#phone{position:absolute;left:60px;top:40px;width:400px;height:560px;border-radius:40px;background:#111827;border:6px solid #2a3447;padding:24px 18px;overflow:hidden}
+#phone .hd{font-weight:800;font-size:22px;opacity:.6;text-align:center;letter-spacing:1px}
+.bb{position:absolute;left:18px;right:18px;border-radius:22px;padding:14px 18px;font-weight:700;font-size:26px;line-height:1.3}
+.bu{background:#2563eb;margin-left:40px}.ba{background:#e8edf7;color:#0b1530;margin-right:40px}
+.mic{display:inline-block;width:30px;height:30px;border-radius:50%;background:#fff;color:#2563eb;font-size:18px;text-align:center;line-height:30px;margin-right:8px;vertical-align:2px}
+#site{position:absolute;left:490px;right:30px;top:40px;height:560px;border-radius:22px;background:#fff;color:#0b1530;overflow:hidden}
+#sbar{background:#0b1530;color:#fff;font-weight:900;font-size:22px;letter-spacing:3px;padding:12px 18px}
+#img{position:relative;height:250px;background:linear-gradient(180deg,#0f172a,#1e293b 60%,#334155);overflow:hidden}
+#img .e{position:absolute;right:30px;top:30px;font-size:120px}
+#img .sd{position:absolute;left:16px;top:16px;background:#e11d2e;color:#fff;font-weight:900;font-size:22px;letter-spacing:2px;padding:6px 12px;border-radius:8px}
+#hl{position:absolute;left:16px;right:16px;bottom:14px;color:#fff;font-weight:900;font-size:32px;line-height:1.12}
+#chips{padding:14px;display:flex;flex-wrap:wrap;gap:10px}
+.ch{display:inline-flex;align-items:center;background:#dcfce7;color:#14532d;border-radius:30px;padding:8px 14px;font-weight:800;font-size:24px}
+#stamp{position:absolute;left:540px;top:1210px;border:8px solid #2ee57a;color:#2ee57a;border-radius:20px;padding:10px 26px;font-weight:900;font-size:66px;letter-spacing:3px;background:rgba(5,10,24,.85);z-index:6}
+#zzz{position:absolute;left:330px;top:1010px;font-weight:900;font-size:90px;color:#93c5fd;z-index:6}
+.full{position:absolute;inset:0;background:rgba(5,10,24,.94)}
+#h1{position:absolute;left:0;right:0;top:560px;text-align:center;font-weight:900;font-size:230px;letter-spacing:-6px;line-height:1}
+#ntf{position:absolute;left:90px;right:90px;top:880px;border-radius:34px;background:rgba(255,255,255,.95);color:#0b1530;padding:30px 36px;display:flex;gap:26px;align-items:center}
+#ntf .ic{flex:none;width:92px;height:92px;border-radius:22px;background:#e11d2e;color:#fff;font-weight:900;font-size:30px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1}
+#ntf .t1{font-weight:900;font-size:36px;color:#e11d2e;letter-spacing:2px}#ntf .t2{font-weight:700;font-size:34px;margin-top:4px}
+#f1{position:absolute;left:80px;right:80px;top:640px;text-align:center;font-weight:900;font-size:108px;line-height:1.05;letter-spacing:-3px}
+#f2{position:absolute;left:80px;right:80px;top:920px;text-align:center;font-weight:900;font-size:96px;line-height:1.05;letter-spacing:-3px}
+#sub{position:absolute;left:0;right:0;top:300px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+#g1{position:absolute;left:0;right:0;top:500px;text-align:center;font-weight:900;font-size:104px;line-height:1.04;letter-spacing:-3px}
+#note{position:absolute;left:60px;right:60px;top:1660px;text-align:center;font-weight:600;font-size:26px;opacity:.55}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div class="layer" id="race">
+  <div class="lbl" style="top:110px">KLASİK PANEL <i style="background:#e11d2e">ELLE</i></div>
+  <div class="clock red" id="c1" style="top:100px">03:00</div>
+  <div id="roomT"><div id="lamp"></div><div id="bedT">🛏️</div><div id="walk">🚶</div>
+    <div id="mon"><div class="st" id="mst">Ekran kapalı</div><div class="pb"><div id="mpb"></div></div>
+      <div id="login"><div class="fl">PANEL GİRİŞİ · ŞİFRE</div><div id="pw"></div><div id="pwerr">Şifre hatalı ✕</div></div>
+      <div id="form"><div class="fl">BAŞLIK</div><div class="inp" id="tTitle"></div><div class="fl" style="margin-top:16px">GÖRSEL</div><div class="inp" style="color:#888">Görsel seçilmedi</div></div>
+    </div><div id="think">🤔</div></div>
+  <div id="div"></div><div id="vs">VS</div>
+  <div class="lbl" style="top:900px">TELEKS <i style="background:#22c55e;color:#0b1530">YAPAY ZEKÂ</i></div>
+  <div class="clock green" id="c2" style="top:890px">03:00</div>
+  <div id="roomB"><div id="glow"></div><div id="blanket"></div>
+    <div id="phone"><div class="hd">ChatGPT · Teleks bağlı</div>
+      <div class="bb bu" id="u1" style="top:70px"><span class="mic">🎙</span></div>
+      <div class="bb ba" id="a1" style="top:290px"></div></div>
+    <div id="site"><div id="sbar">SİZİN SİTENİZ</div>
+      <div id="img"><div class="e">⚡</div><div class="sd">SON DAKİKA</div><div id="hl">Şehir merkezinde gece yarısı elektrik kesintisi</div></div>
+      <div id="chips"><span class="ch" id="k1">Manşette ✓</span><span class="ch" id="k2">Facebook ✓</span><span class="ch" id="k3">Instagram ✓</span><span class="ch" id="k4">Threads ✓</span></div></div>
+  </div>
+  <div id="stamp">YAYINDA ✓</div><div id="zzz">z z z</div>
+</div>
+<div class="layer" id="hook"><div class="full"></div><div id="h1">03:00</div>
+  <div id="ntf"><div class="ic">SON<br>DK</div><div><div class="t1">SON DAKİKA</div><div class="t2">Şehir merkezinde kesinti</div></div></div></div>
+<div class="layer" id="fin"><div class="full"></div><div id="f1">Son dakika<br><span class="red">beklemez.</span></div><div id="f2">Siz de<br><span class="green">beklemeyin.</span></div></div>
+<div class="layer" id="cta">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div id="g1">Haberi söyle,<br><span class="green">yayına girsin.</span></div>
+  <div class="ctr" id="wal" style="top:1000px;font-weight:700;font-size:40px">1 ay kullanın, memnun kalmazsanız ödemeyin</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="url" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div id="note">Görüntüler ve haber temsilidir. Yapay zekâ bağlayıcısı (ChatGPT, Claude) yeni özelliktir.</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+function typed(s,t,a,cps){const n=Math.floor(cl((t-a)*cps,0,s.length));return s.slice(0,n)}
+const CARET='<span class="caret"></span>';
+function clk(id,m){const mm=Math.floor(m);$(id).textContent='03:'+String(mm).padStart(2,'0')}
+const OFF=0.3, TR=2.4, TF=26.0, TT=28.85;
+window.render=function(tt){
+  bg(tt*.3);
+  const t=Math.max(0,tt-OFF);
+  vis('hook',t<TR+.05);vis('race',t>=TR-.3&&t<TF+.4);vis('fin',t>=TF&&t<TT+.05);vis('cta',t>=TT);
+  $('note').style.opacity=(t>=TR&&t<TT)?.55:0;
+  if(t<TR+.05){const p=eob(seg(t,0,.4));set('h1',seg(t,0,.1),0,0,1.2-.2*p);const n=eob(seg(t,1.0,1.35));set('ntf',seg(t,1.0,1.1),0,(1-n)*-200);
+    $('hook').style.opacity=1-eio(seg(t,TR-.3,TR));}
+  if(t>=TR-.3&&t<TF+.4){
+    const l=t;
+    const top=(l<10.3)||(l>=21.35&&l<23.75);
+    const fT=top?1:.4,fB=top?.4:1;
+    $('roomT').style.opacity=fT;$('c1').style.opacity=fT;$('roomB').style.filter=`brightness(${fB})`;$('c2').style.opacity=fB;
+    clk('c1',cl((l-TR)/(TF-TR))*24);
+    // ÜST
+    $('lamp').style.opacity=seg(l,2.5,3.0);
+    const wk=seg(l,3.2,4.6); set('walk',l>3.2&&l<4.9?1:0,wk*80,0); $('bedT').style.opacity=1-.5*seg(l,3.2,3.6);
+    let st='Ekran kapalı',pw=0;
+    if(l>=4.8){st='Bilgisayar açılıyor…';pw=seg(l,4.8,6.0)*100}
+    $('login').style.display=(l>=6.0&&l<8.2)?'block':'none';
+    if(l>=6.0&&l<8.2){st='Panele giriş';pw=100}
+    $('pw').textContent='●'.repeat(Math.floor(cl((l-6.1)*8,0,8)));
+    const er=l>=7.3&&l<8.2; $('pwerr').style.opacity=er?1:0; $('pwerr').style.transform=er?`translateX(${Math.sin(l*50)*8}px)`:'none';
+    if(l>=8.2&&l<21.35){st='Panel yükleniyor…';pw=Math.min(37,seg(l,8.2,9.4)*37)+seg(l,10,21.3)*30}
+    $('form').style.display=l>=21.35?'block':'none';
+    if(l>=21.35){st='Yeni haber';pw=100}
+    $('mst').textContent=st+(l>=9.39&&l<21.35&&Math.floor(l*2)%2?' (yavaş…)':'');$('mpb').style.width=pw+'%';
+    let ti='';if(l>=21.6){ if(l<22.6)ti=typed('Son dakika: Şehir',l,21.6,10); else if(l<23.0)ti='Son dakika: Şehir'.slice(0,17-Math.floor((l-22.6)*25)); else ti=typed('Son dakika',l,23.0,6);}
+    $('tTitle').innerHTML=ti+CARET;
+    $('think').style.opacity=(l>22.0)?1:0;
+    // ALT
+    clk('c2',l>=17.86?1:0);
+    $('glow').style.opacity=seg(l,11.0,11.5);
+    const u1=eo(seg(l,12.95,13.25)); set('u1',u1,0,(1-u1)*30);
+    $('u1').innerHTML='<span class="mic">🎙</span>'+typed('Son dakikayı gir, manşete koy, yayınla.',l,14.2,16);
+    const a1=eo(seg(l,16.9,17.2)); set('a1',a1,0,(1-a1)*30); $('a1').innerHTML=l<17.86?'• • •':'Yayında ✓ Başlık, spot ve manşet görseli hazır.';
+    const sp=eo(seg(l,17.6,18.1)); set('site',sp,(1-sp)*300,0);
+    [['k1',17.9],['k2',18.6],['k3',19.55],['k4',20.57]].forEach(([id,a])=>{const p=eob(seg(l,a,a+.3));set(id,seg(l,a,a+.1),0,0,.5+.5*p)});
+    const stp=eob(seg(l,17.86,18.16)); set('stamp',seg(l,17.86,17.9)*(1-seg(l,20.9,21.3)),0,0,1.8-.8*stp,-8);
+    const sl=seg(l,24.4,25.8); $('roomB').style.filter=`brightness(${fB*(1-sl*.65)})`;
+    set('zzz',(l>24.5?seg(l,24.5,24.8):0)*(1-seg(l,25.9,26.3)),0,-seg(l,24.5,26)*60,1);
+    $('race').style.opacity=1-eio(seg(t,TF,TF+.4))*.7;
+  }
+  flash(t,17.86,.2,.15);
+  if(t>=TF&&t<TT+.05){$('fin').style.opacity=eo(seg(t,TF,TF+.25))*(1-eio(seg(t,TT-.25,TT)));
+    const a=eob(seg(t,26.11,26.45)),b=eo5(seg(t,27.71,28.05));
+    set('f1',seg(t,26.11,26.2),0,0,1.25-.25*a); set('f2',b,0,(1-b)*40,1,0,(1-b)*10);}
+  if(t>=TT){const l=t-TT;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const gp=eo5(seg(l,.7,1.1)); set('g1',gp,0,(1-gp)*60,1,0,(1-gp)*12);
+    const wl=eo(seg(l,1.6,1.9)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.8,2.2)); const pulse=l>2.6?1+Math.max(0,Math.sin((l-2.6)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.8,1.9),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,2.0,2.3)); set('url',up,0,(1-up)*20);}
+};
+window.render(0);
+</script></body></html>
