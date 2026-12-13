@@ -142,6 +142,18 @@ def ney(f,d):
     br=lp(rng.standard_normal(len(t)),6)*0.12
     env=np.minimum(1,t/0.12)*np.minimum(1,(d-t)/0.25)
     return (tone+br)*np.clip(env,0,1)*0.5
+def zurna(f,d):
+    t=T(d); vib=1+0.012*np.sin(2*np.pi*6.2*t)*np.minimum(1,t/0.15)
+    scoop=1-0.03*np.exp(-t*25)
+    ph=2*np.pi*np.cumsum(f*vib*scoop)/SR
+    amps=[.5,.7,1.0,.9,.75,.55,.4,.3,.2]
+    x=sum(a*np.sin((k+1)*ph) for k,a in enumerate(amps))/3
+    env=np.minimum(1,t/0.02)*np.clip((d-t)/0.05,0,1)
+    return np.tanh(1.5*x)*env*0.45
+def davul():
+    t=T(.5); f=55+70*np.exp(-t*22)
+    return np.tanh(2.5*np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-t*6))+hp(rng.standard_normal(len(t)))*np.exp(-t*60)*.25
+def cubuk(): t=T(.07); return (hp(rng.standard_normal(len(t)))*.7+np.sin(2*np.pi*1300*t)*.5)*np.exp(-t*70)
 def dum(): t=T(.4); f=70+60*np.exp(-t*30); return np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-t*9)*1.0
 def tek(): t=T(.12); return (np.sin(2*np.pi*720*t)*.5+hp(rng.standard_normal(len(t)))*.6)*np.exp(-t*45)
 def ka():  t=T(.08); return hp(rng.standard_normal(len(t)))*np.exp(-t*70)*.5
@@ -169,7 +181,7 @@ if STYLE=='turku':
         for pos,kind in pat:
             if sparse=='yok': break
             if (intro or sparse=='hafif') and kind=='k': continue
-            fn={'D':dum,'T':tek,'k':ka}[kind]; add(fn(),t0+pos*E,(.45 if kind=='D' else .22 if kind=='T' else .1)*(0.7 if intro else 1),(-.2 if kind=='T' else .1))
+            fn=({'D':davul,'T':cubuk,'k':cubuk} if sparse=='davul' else {'D':dum,'T':tek,'k':ka})[kind]; add(fn(),t0+pos*E,(.45 if kind=='D' else .22 if kind=='T' else .1)*(0.7 if intro else 1),(-.2 if kind=='T' else .1))
         # bağlama ritmi: aksak gruplar 2+2+2+3 → her grubun başında nota, son grupta uzun (tremolo)
         groups=[(0,2),(2,2),(4,2),(6,3)]
         phrase_end=(b%4==3)
@@ -177,6 +189,9 @@ if STYLE=='turku':
             deg=MEL[wi%len(MEL)]; wi+=1
             long=(gi==3)
             if NEY and long: add(ney(nf(deg,1),gl*E+.5),t0+gs*E,.32,0)
+            if CFG.get('zurna') and not intro:
+                add(zurna(nf(deg,1),gl*E*.95),t0+gs*E,.30,.05)
+                if not long and gi%2==0: add(zurna(nf(deg+1,1),E*.45),t0+(gs+1)*E,.18,.05)
             add(baglama(nf(deg),gl*E+(.25 if long else .1),trem=long and not NEY),t0+gs*E,(.5 if not intro else .4)*(.7 if NEY else 1),(-.15 if gi%2 else .15))
             if not long and gi==1 and b%2==1:  # süsleme: ara nota (ölççü aşırı)
                 add(baglama(nf(deg+1),E*.9),t0+(gs+1)*E,.3,.1)
