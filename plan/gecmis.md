@@ -154,3 +154,14 @@ Seslendirmesiz, ekran yazısı + kartlar (07:00–23:00). Fon: Oğuzhan "hareket
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-13 akşam | REEL (21,8 sn, sessiz/müzikli) | POV: Teleks'le ilk gün (SC temiz, sesle haber, manşet kilidi, maç kartı, otomatik paylaşım, Drive yedeği) | videos/teleks-pov-ilk-gun-turku.mp4 (sablon/v13.html) · müzik: turku-davul-zurna/hicaz/2/1 | 18123816701098980 |
+
+## 2026-12-13 akşam görevi → 14 Aralık içerikleri
+Format: **haber bülteni parodisi** (son formatlar bölünmüş ekran ×2 ve POV idi). Konu: havuz #7 **"Arşiviniz kimde?"** → her gün kendi Google Drive'ınıza otomatik yedek (plan/ozellikler.md v1.0.23). "Temsili canlandırma" etiketi ekranda; rakam/müşteri yok.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v14.html, sahne zamanları TB..TH tahmini). Fon önerisi: gizem değil (son 4: house, gizem, gizem, turku) → **haber** bülteni jeneriği havası / piyano, lift'te sıcak çözülme.
+Hikâye 14.12 16:00 için send_later hatırlatması kuruldu (trig_01FkS1sq9wjVNnVQ28pbkU6p). Üretim: sablon/gorsel_2026_12_14_aksam.py.
+Analitik (Metricool 06–13.12): Reels izlenme 306 (09.12) + 81 (11.12); Reels etkileşim 4 + 3; toplam içerik 5 (09.12), 2 (11.12), 1 (10.12); 13.12 kazanılan takipçi 0. Windsor (media): en iyi giden **09.12 Reels 18173438065465240 — 112 izlenme / 98 erişim**, ardından Gerçek Taraf Reels 83/73 ve 09.12 diğer Reels 83/81. 12–13.12 seslendirmeli Reels'ler henüz 0–7 izlenmede (veri yeni / erişim düşük).
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-14 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Akşam bülteni parodisi: "Arşiviniz kimde?" — Drive yedeği | sablon/v14.html → videos/teleks-arsiv-kimde.mp4 | — |
+| 2026-12-14 16:00 | STORY | Soru: "Sitenizin yedeği şu an kimde?" (A–D) | gorseller/2026-12-14/hikaye-soru-arsiv-yedek.jpg | (16:00'da yazılacak) |
