@@ -64,9 +64,9 @@ Seriler (dönüşümlü kullan):
 **Öncelikli (rakip raporu 2026-12-14, plan/raporlar/2026-12-14-rakip-performans.md) — ÖNCE BUNLAR:**
 A. Reels "Hesabını yap": "5 yılda yazılıma ne ödediniz?" — ilk karede boş hesap makinesi, izleyici kendi yıllık ücretini ×5 yapar; sonda tek seferlik lisans + 1 ay sonra öde. (Yeni içerikler içinde en iyi giden lisans Reels'iydi: 55 izlenme.)
 B. Reels "Şehrin diğer sitesi": "Aynı haberi aynı dakikada girdiniz. Google onunkini gösterdi." — site haritası, yapılandırılmış veri, hız; firma adı ve sonuç vaadi yok.
-C. Karusel "2027'ye girmeden haber sitenizde 7 kontrol" (Search Console, Google Haberler site haritası, yedek kimde, mobil hız, BİK, ads.txt, SSL) — "kaydet" çağrısı, satış yalnızca son karede. (Henüz hiçbir içerik kaydedilmedi.)
+C. ✅ (15.12 karusel) Karusel "2027'ye girmeden haber sitenizde 7 kontrol" (Search Console, Google Haberler site haritası, yedek kimde, mobil hız, BİK, ads.txt, SSL) — "kaydet" çağrısı, satış yalnızca son karede. (Henüz hiçbir içerik kaydedilmedi.)
 D. Reels "Demo panelde her yazılım güzel görünür." — kendi haberlerinizle, kendi trafiğinizle 1 ay gerçek kullanım; "1 ay kullanın, memnun kalmazsanız ödemeyin" + WhatsApp. Firma adı yok.
-E. Karusel/hikâye "ChatGPT'ye haber girdirirken 5 kural" (teyit editörde, isim/rakam kontrolü, abartısız başlık, yapay zekâ izi göstergesi, son onay insanda) — rakiplerin AI söylemine pratik cevap; Teleks bağlayıcısı sonda tek cümle.
+E. ✅ (15.12 hikâye) Karusel/hikâye "ChatGPT'ye haber girdirirken 5 kural" (teyit editörde, isim/rakam kontrolü, abartısız başlık, yapay zekâ izi göstergesi, son onay insanda) — rakiplerin AI söylemine pratik cevap; Teleks bağlayıcısı sonda tek cümle.
 Yayın notu (14.12 veri): gece 00–03 arası yayın yapma, iki Reels arasında en az 4–5 saat bırak (13.12'de gece ve 15 dk arayla atılan Reels'ler 1–2 hesaba ulaştı).
 Yayınlanmamış hazır içerikler (Metricool bildirimli kaldı, Instagram'da YOK): mobil uygulama Reels'i (v7), 7 soru karuseli, Core Web Vitals karuseli, yapay zekâ Trial Reels'i (v8), maç kartı Reels'i (v9) → Oğuzhan onaylarsa Windsor ile yayınlanabilir; izleyici hiç görmedi.
 

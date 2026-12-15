@@ -165,3 +165,16 @@ Analitik (Metricool 06–13.12): Reels izlenme 306 (09.12) + 81 (11.12); Reels e
 |---|---|---|---|---|
 | 2026-12-14 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Akşam bülteni parodisi: "Arşiviniz kimde?" — Drive yedeği | sablon/v14.html → videos/teleks-arsiv-kimde.mp4 | — |
 | 2026-12-14 16:00 | STORY | Soru: "Sitenizin yedeği şu an kimde?" (A–D) | gorseller/2026-12-14/hikaye-soru-arsiv-yedek.jpg | (16:00'da yazılacak) |
+
+## 2026-12-15 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: öncelikli fikir **C** — karusel "2027'ye girmeden haber sitenizde 7 kontrol" (Haberciye ipucu; Search Console, Google Haberler site haritası [Google kuralı: son 2 gün, en fazla 1.000 URL], yedek, Core Web Vitals eşikleri, SSL, ads.txt, BİK 1 Ocak 2027 — satış yalnızca son karede) ve öncelikli fikir **E** — hikâye "ChatGPT'ye haber yazdırırken 5 kural" (Teleks: yapay zekâ izi göstergesi tek cümle; paket/fiyat iddiası yok).
+Kampanya hikâyesi öncelikli fikir **D** açısıyla: "Demo panelde her yazılım güzel görünür" → kendi haberlerinizle 1 ay deneyin, link kaybı asla yaşamıyorsunuz, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01YVxMeSFpkcmbrGLbvSvpyU.
+Üretim: sablon/gorsel_2026_12_15_ogle.py. İlk yorum id: 18132569303483766.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-15 12:45 | POST (karusel 7 kare) | Haberciye ipucu: 2027'ye girmeden haber sitenizde 7 kontrol | gorseller/2026-12-15/karusel-2027-kontrol-1..7.jpg | 17888110608524369 |
+| 2026-12-15 12:45 | STORY | Haberciye ipucu: ChatGPT'ye haber yazdırırken 5 kural | gorseller/2026-12-15/hikaye-ipucu-chatgpt-5-kural.jpg | 18043109348912934 |
+| 2026-12-15 20:00 | STORY | Kampanya: Demo panelde her yazılım güzel görünür — 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-15/hikaye-kampanya-demo.jpg | (20:00'de yazılacak) |
+
+Etkileşim listesi (2026-12-15, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-15.md): @gazete46com, @marasmanset, @marasgunebakis, @marasanahaber, @maras.haber, @vanhabergzt, @wangazetesi, @tv65tr, @vanbolgehaber, @bolgeninsesigazete, @cagrihabercom, @urfadahabernet, @gundemurfanet, @urfamilat, @urfa.degisim, @gazete53, @olay53com, @rizedeyizcom, @cayhabernet, @2mart.com.tr, @kastamonugundemgazetesi, @kastamonuistiklall, @kastamonuaciksoz, @kastamonuhabermerkezi, @kastamonubugun, @ispartahaber.com.tr, @uyan32haber, @ispartabaski, @fark32haber, @isparta.gundem
