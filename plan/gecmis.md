@@ -182,7 +182,7 @@ Etkileşim listesi (2026-12-15, tekrar etme; ayrıntı ve yorum önerileri: plan
 ## 2026-12-15 akşam görevi → 16 Aralık içerikleri
 Format: **"Google'ın gözünden"** (son formatlar: bölünmüş ekran ×2, POV, bülten parodisi). Konu: öncelikli fikir **B** "Şehrin diğer sitesi" — aynı haber aynı dakikada iki sitede; arama motoru diğer siteyi temiz (hızlı, yazarı belli, tek sayfa), sizi dağınık (404, kopya eczane sayfaları, aynı haberden 3 sayfa, yazar belirsiz) buluyor → "Onunkini gösterdi." Teleks: kopya servis sayfaları kapalı, benzer haber uyarısı, yazar profili Google'a bildirilir (plan/ozellikler.md). "Temsili canlandırma" etiketi; sonuç vaadi/rakam yok, Google logosu yok.
 Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v15.html, TB..TH tahmini). Fon önerisi: **synthwave** (son 4: house, gizem, gizem, turku), key -3, seed 37; lift = "Teleks'te" sahnesi.
-Hikâye 16.12 16:00 için send_later hatırlatması kuruldu. Üretim: sablon/gorsel_2026_12_15_aksam.py.
+Hikâye 16.12 16:00 için send_later hatırlatması kuruldu (trig_018YdgoqgE1XUWZMwnZjGydG). Üretim: sablon/gorsel_2026_12_15_aksam.py.
 14.12 "Arşiviniz kimde?" Reels'i (v14) için MP3 hâlâ gelmedi → yayınlanmadı.
 Analitik (Metricool 08–15.12): Reels izlenme 307 (09.12), 82 (11.12), 13 (12.12), 114 (13.12); toplam içerik 5/2/2/2. Windsor: en iyi giden yeni içerik **13.12 POV "Teleks'le ilk gün" Reels 18123816701098980 — 112 izlenme / 97 erişim** (seslendirmesiz, hareketli türkü), 09.12 Reels 18173438065465240 112/98 ile başa baş. Aynı akşam 15 dk önce atılan "Gece 3" Reels'i 2 izlenmede kaldı (arka arkaya Reels atma kuralını doğruluyor). 15.12 karusel henüz 3 izlenme; hiçbir içerik kaydedilmedi/paylaşılmadı.
 
