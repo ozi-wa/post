@@ -175,6 +175,6 @@ Kampanya hikâyesi öncelikli fikir **D** açısıyla: "Demo panelde her yazıl�
 |---|---|---|---|---|
 | 2026-12-15 12:45 | POST (karusel 7 kare) | Haberciye ipucu: 2027'ye girmeden haber sitenizde 7 kontrol | gorseller/2026-12-15/karusel-2027-kontrol-1..7.jpg | 17888110608524369 |
 | 2026-12-15 12:45 | STORY | Haberciye ipucu: ChatGPT'ye haber yazdırırken 5 kural | gorseller/2026-12-15/hikaye-ipucu-chatgpt-5-kural.jpg | 18043109348912934 |
-| 2026-12-15 20:00 | STORY | Kampanya: Demo panelde her yazılım güzel görünür — 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-15/hikaye-kampanya-demo.jpg | (20:00'de yazılacak) |
+| 2026-12-15 20:00 | STORY | Kampanya: Demo panelde her yazılım güzel görünür — 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-15/hikaye-kampanya-demo.jpg | 17976862281188473 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-15, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-15.md): @gazete46com, @marasmanset, @marasgunebakis, @marasanahaber, @maras.haber, @vanhabergzt, @wangazetesi, @tv65tr, @vanbolgehaber, @bolgeninsesigazete, @cagrihabercom, @urfadahabernet, @gundemurfanet, @urfamilat, @urfa.degisim, @gazete53, @olay53com, @rizedeyizcom, @cayhabernet, @2mart.com.tr, @kastamonugundemgazetesi, @kastamonuistiklall, @kastamonuaciksoz, @kastamonuhabermerkezi, @kastamonubugun, @ispartahaber.com.tr, @uyan32haber, @ispartabaski, @fark32haber, @isparta.gundem
