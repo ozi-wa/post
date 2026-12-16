@@ -190,3 +190,16 @@ Analitik (Metricool 08–15.12): Reels izlenme 307 (09.12), 82 (11.12), 13 (12.1
 |---|---|---|---|---|
 | 2026-12-16 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Google'ın gözünden: aynı haber, aynı dakika — "Onunkini gösterdi" | sablon/v15.html → videos/teleks-onunkini-gosterdi.mp4 · müzik önerisi: synthwave/-3/37 | — |
 | 2026-12-16 16:00 | STORY | Soru: "Aynı haberi aynı anda girdiniz, aramada kim önce çıkıyor?" (A–D) | gorseller/2026-12-16/hikaye-soru-aramada-kim-once.jpg | (16:00'da yazılacak) |
+
+## 2026-12-16 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: öncelikli fikir **H** — karusel "Haber yazılımı teklifi geldi mi? Tik hangi sütunda?" (Haberciye ipucu; 6 soru + "5 yıllık toplamı kendiniz yazın" boş tablo; firma adı yok, rakam uydurma yok; Teleks yalnızca son karede: tikler tek sütunda + 1 ay kullanın) ve hikâye ipucu **"Keşfedildi – şu anda dizine eklenmedi" ne demek?** (genel Search Console bilgisi; Teleks: servis sayfaları dizine kapalı, Haberler site haritası kendiliğinden).
+Kampanya hikâyesi karuselle aynı açıdan: "Teklif tablosuna bakarak karar vermeyin" — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01CbK4VqioS3J5zJd7MJHb2V.
+Üretim: sablon/gorsel_2026_12_16_ogle.py. İlk yorum id: 18080699798477518. Not: bugün yine Reels yok (v15 MP3 bekleniyor) → erişim düşük kalabilir.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-16 12:45 | POST (karusel 7 kare) | Haberciye ipucu: Haber yazılımı teklifinde tik hangi sütunda? | gorseller/2026-12-16/karusel-teklif-tik-1..7.jpg | 18129272533715071 |
+| 2026-12-16 12:45 | STORY | Haberciye ipucu: "Keşfedildi – şu anda dizine eklenmedi" ne demek? | gorseller/2026-12-16/hikaye-ipucu-kesfedildi.jpg | 17970610574982258 |
+| 2026-12-16 20:00 | STORY | Kampanya: Teklif tablosuna bakarak karar vermeyin — 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-16/hikaye-kampanya-teklif.jpg | (20:00'de yazılacak) |
+
+Etkileşim listesi (2026-12-16, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-16.md): @tokathabergazetesi, @tokathabermerkezi, @tokatgazetesicom, @tokathursoz, @haberextra, @yaylahaber, @corumumuthaber, @corumdetayhaber, @hakimiyet19, @corumdengehaber, @kutahyahaber, @kutahyaajansi, @dumlupinargazete, @gazetekirkuc, @kutahyahabernet, @usak_haber_gazetesi, @usakhaber, @usaksonhaber, @usakyesilsivasligazetesi, @usakolaycom, @yozgathabergazetesi, @yozgathakimiyet, @yozgat_gazetesi, @merhabayozgat, @sorgunhabercom, @medyaamasya, @amasyagazetesi, @haberci_gazetesi_amasya, @amasyahaberajansi, @amasyaninsesi
