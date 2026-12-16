@@ -200,6 +200,6 @@ Kampanya hikâyesi karuselle aynı açıdan: "Teklif tablosuna bakarak karar ver
 |---|---|---|---|---|
 | 2026-12-16 12:45 | POST (karusel 7 kare) | Haberciye ipucu: Haber yazılımı teklifinde tik hangi sütunda? | gorseller/2026-12-16/karusel-teklif-tik-1..7.jpg | 18129272533715071 |
 | 2026-12-16 12:45 | STORY | Haberciye ipucu: "Keşfedildi – şu anda dizine eklenmedi" ne demek? | gorseller/2026-12-16/hikaye-ipucu-kesfedildi.jpg | 17970610574982258 |
-| 2026-12-16 20:00 | STORY | Kampanya: Teklif tablosuna bakarak karar vermeyin — 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-16/hikaye-kampanya-teklif.jpg | (20:00'de yazılacak) |
+| 2026-12-16 20:00 | STORY | Kampanya: Teklif tablosuna bakarak karar vermeyin — 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-16/hikaye-kampanya-teklif.jpg | 18120284126016376 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-16, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-16.md): @tokathabergazetesi, @tokathabermerkezi, @tokatgazetesicom, @tokathursoz, @haberextra, @yaylahaber, @corumumuthaber, @corumdetayhaber, @hakimiyet19, @corumdengehaber, @kutahyahaber, @kutahyaajansi, @dumlupinargazete, @gazetekirkuc, @kutahyahabernet, @usak_haber_gazetesi, @usakhaber, @usaksonhaber, @usakyesilsivasligazetesi, @usakolaycom, @yozgathabergazetesi, @yozgathakimiyet, @yozgat_gazetesi, @merhabayozgat, @sorgunhabercom, @medyaamasya, @amasyagazetesi, @haberci_gazetesi_amasya, @amasyahaberajansi, @amasyaninsesi
