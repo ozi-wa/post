@@ -61,6 +61,15 @@ Seriler (dönüşümlü kullan):
 - Haftada 2 müşteri/örnek içeriği, haftada 1 "tek seferlik lisans vs yıllık ücret" kıyası (firma adı vermeden).
 
 ## Konu havuzu (sırayla dön, plan/gecmis.md'de kullanılanları işaretle)
+**EN ÖNCELİKLİ (rakip raporu 2026-12-16, plan/raporlar/2026-12-16-rakip-performans.md) — ÖNCE BUNLAR:**
+Veri notu (16.12): En iyi giden format **POV** (seslendirmesiz, kartlar + hareketli türkü): 112 izlenme / 97 erişim. Seslendirmeli bölünmüş ekran Reels'leri 1–2 erişimde kaldı. Reels'siz gün ≈ sıfır erişim (15.12: 3 görüntülenme) → MP3 beklenirken POV Reels üret. Kayıt/paylaşım hâlâ 0.
+F. Reels (POV, seslendirmesiz): "POV: 1 Ocak 2027 sabahı, haber siteniz hazır." Saatli kartlar: BİK teknik kuralları yürürlükte, Search Console temiz, resmi ilan sayfası yerinde, yedek kendi Drive'ınızda. Kapanış "1 ay kullanın, memnun kalmazsanız ödemeyin" + WhatsApp, "Görüntüler temsilidir".
+G. Reels "Hesabını yap": "İlk yıl bedava olanın ikinci yıl faturası ne?" (rakip kampanyaları: ilk yıl ücretsiz sunucu / yıllıkta 2 ay hediye). İzleyici 5 yıllık toplamı yazar: lisans/yenileme + sunucu + mobil uygulama + yedek + ek modül. Firma adı yok. Teleks: tek seferlik 30.000 ₺ + KDV, tüm modüller, hosting ayrı (dürüst söyle).
+H. Karusel "Haber yazılımı teklifinde tikin hangi sütunda olduğuna bakın": yapay zekâ hangi pakette, BİK resmi ilan hangi pakette, mobil uygulama dahil mi, günlük yedek ayrı ücretli mi, otomatik sosyal paylaşım var mı, deneme mi demo mu? "Kaydedin, teklif gelince açın" çağrısı. Teleks yalnızca son karede (tek lisans, tüm modüller). Rakipler kritik özellikleri üst pakete bölüyor; firma adı verme.
+I. Reels "Yapay zekâ haberinizdeki ismi değiştirirse kim sorumlu?": rakiplerin "çok sağlayıcılı yapay zekâ" söylemine pratik cevap. Yapay zekâ önerir, editör karar verir; Teleks'te yapay zekâ izi göstergesi, son onay editörde. POV ya da kısa sahne formatı.
+J. Reels "Gerçek Taraf: Teleks'e geçtikten sonra" (POV formatı; 17.12 sonrası haftalık müşteri içeriği). Yalnızca sitedeki ifadeler: yıllık haber sayısında %300+, trafikte %100+. Somut sonuçlu içerik 2. sırada gidiyor (84/73).
+Rakip mesaj notu: "ücretsiz taşıma" artık herkeste var. Bakılan sitelerde ücretsiz deneme yok, yalnızca demo var → kampanyada asıl farkı öne çıkar: "1 ay kullanın, memnun kalmazsanız ödemeyin".
+
 **Öncelikli (rakip raporu 2026-12-14, plan/raporlar/2026-12-14-rakip-performans.md) — ÖNCE BUNLAR:**
 A. Reels "Hesabını yap": "5 yılda yazılıma ne ödediniz?" — ilk karede boş hesap makinesi, izleyici kendi yıllık ücretini ×5 yapar; sonda tek seferlik lisans + 1 ay sonra öde. (Yeni içerikler içinde en iyi giden lisans Reels'iydi: 55 izlenme.)
 B. Reels "Şehrin diğer sitesi": "Aynı haberi aynı dakikada girdiniz. Google onunkini gösterdi." — site haritası, yapılandırılmış veri, hız; firma adı ve sonuç vaadi yok.
