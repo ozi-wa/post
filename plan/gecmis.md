@@ -203,3 +203,15 @@ Kampanya hikâyesi karuselle aynı açıdan: "Teklif tablosuna bakarak karar ver
 | 2026-12-16 20:00 | STORY | Kampanya: Teklif tablosuna bakarak karar vermeyin — 1 ay kullanın, memnun kalmazsanız ödemeyin | gorseller/2026-12-16/hikaye-kampanya-teklif.jpg | 18120284126016376 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-16, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-16.md): @tokathabergazetesi, @tokathabermerkezi, @tokatgazetesicom, @tokathursoz, @haberextra, @yaylahaber, @corumumuthaber, @corumdetayhaber, @hakimiyet19, @corumdengehaber, @kutahyahaber, @kutahyaajansi, @dumlupinargazete, @gazetekirkuc, @kutahyahabernet, @usak_haber_gazetesi, @usakhaber, @usaksonhaber, @usakyesilsivasligazetesi, @usakolaycom, @yozgathabergazetesi, @yozgathakimiyet, @yozgat_gazetesi, @merhabayozgat, @sorgunhabercom, @medyaamasya, @amasyagazetesi, @haberci_gazetesi_amasya, @amasyahaberajansi, @amasyaninsesi
+
+## 2026-12-16 akşam görevi → 17 Aralık içerikleri
+Format: **"Rakibiniz izlemesin"** (son formatlar: bölünmüş ekran ×2, POV, bülten parodisi, Google'ın gözünden). Konu: **BİK 1 Ocak 2027 teknik kuralları** (havuz #4/#5, fikir F'nin seslendirmeli hâli) — "15 gün kaldı", yazılım firmasından dönüş beklemek, "beklemek de bir karar"; Teleks: reklam alanları, künye, video/galeri türü, İLANBİS site haritası panelde hazır (plan/ozellikler.md v1.0.10). Rakam/müşteri uydurma yok; "15 gün" yalnızca 17.12 yayını için doğru.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v16.html, TB..TJ tahmini). Fon önerisi: **gerilim → lift'te piyano/sıcak çözülme**, key 4, seed 58 (son 4: gizem, turku, [v14/v15 MP3 gelmedi], house) — gizem/synthwave tekrar etme.
+Hikâye 17.12 16:00 için send_later: trig_01MFt1DrD4HKn1CwjVZyN7AM. Üretim: sablon/gorsel_2026_12_17_aksam.py.
+v14 (Arşiviniz kimde?) ve v15 (Onunkini gösterdi) için MP3 hâlâ gelmedi → yayınlanmadı.
+Analitik (Metricool 09–16.12): Reels izlenme 307 (09.12), 82 (11.12), 13 (12.12), 114 (13.12); 14–16.12 Reels yok → izlenme verisi yok; toplam içerik 15.12: 1. Windsor: en iyi giden hâlâ **13.12 POV Reels 18123816701098980 (112 izlenme / 97 erişim)** ve 09.12 Reels 18173438065465240 (112/98). 15.12 karusel 3 izlenme, 16.12 karusel 0 erişim; kayıt/paylaşım hep 0. Reels'siz 3 gün → erişim neredeyse sıfır.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-17 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Rakibiniz izlemesin: BİK 1 Ocak 2027, 15 gün kaldı | sablon/v16.html → videos/teleks-rakibiniz-izlemesin-bik.mp4 · müzik önerisi: gerilim→piyano/4/58 | — |
+| 2026-12-17 16:00 | STORY | Soru: "1 Ocak 2027'de BİK teknik kuralları değişiyor. Siteniz hazır mı?" (A–D) | gorseller/2026-12-17/hikaye-soru-bik-2027.jpg | (16:00'da yazılacak) |
