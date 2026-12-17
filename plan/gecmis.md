@@ -228,3 +228,15 @@ Kampanya hikâyesi: "Kararı bugün değil, 1 ay sonra verin" — taşınır/aya
 | 2026-12-17 20:00 | STORY | Kampanya: Kararı bugün değil, 1 ay sonra verin | gorseller/2026-12-17/hikaye-kampanya-karar.jpg | 18021262862957513 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-17, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-17.md): @nevsehirguncelhaber, @nevsehirkenthabergazetesi, @nevsehirolay, @nevsehirdesondakika, @haber50com, @haberaksaray, @yenigun.gazetesi, @anadolu.ekspres.gazetesi, @aksaraygazete68, @aksaray.olay.haber, @kirsehirhaberturk, @kirsehirhaberhakimiyet, @kirsehircigdemgazetesi40, @kirsehirhabernet, @mucurgazetesi, @nigdehabergazetesi, @hamlegazetesi, @ellibir.haber, @nigdetv51, @nigdehaberajansi, @karabuknethaber, @karabukhaberajansi, @gazetekarabuk, @bsgkarabuk, @karabukozgurhaber, @basakgazetesi, @osmaniyedenhaberler, @8gunhaber, @osmaniyetv, @sabirgazetesi80
+
+## 2026-12-17 akşam görevi → 18 Aralık içerikleri
+Format: **önce/sonra** (son formatlar: bölünmüş ekran ×2, POV, bülten parodisi, Google'ın gözünden, rakibiniz izlemesin). Konu: havuz #9 / ozellikler #4 **"Manşetiniz kendi kendine kayıyor mu?"** — sabah 09:00 özel dosya haberi manşette 1. sırada → ajans haberleri akıyor → 10:00'da 7. sırada, kaynak arıyor "Haber nerede?" → her sabah elle geri çekmek, "alıştınız, olmak zorunda değil" → SONRA: Teleks'te manşet kilitleme (v1.0.24), ajans gelse de yerinden oynamaz → 1 ay kullanın, memnun kalmazsanız ödemeyin. "Temsili" etiketi; ajans başlıkları jenerik, rakam/müşteri yok.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v17.html, TB..TH tahmini). Fon önerisi: **piyano** girişi (sakin sabah) → kayışta gerilim tıkırtısı → lift'te (SONRA) sıcak house çözülme; key -2, seed 71 (son 4 kullanılan: house, gizem, gizem, turku + bekleyen öneriler synthwave/gerilim).
+Hikâye 18.12 16:00 için send_later: trig_014TLhFx4tbvAMb9dEcbmZve. Üretim: sablon/gorsel_2026_12_18_aksam.py.
+v14, v15, v16 için MP3 hâlâ gelmedi → yayınlanmadı (4 Reels sırada bekliyor).
+Analitik (Metricool 10–17.12): Reels izlenme 82 (11.12), 13 (12.12), 114 (13.12); 14–17.12 Reels yok; toplam içerik günde 1–2; 17.12 takipçi artışı 0. Windsor: en iyi giden hâlâ **13.12 POV Reels 18123816701098980 — 113 izlenme / 97 erişim** (seslendirmesiz, hareketli türkü), ardından 09.12 Reels 18173438065465240 (112/98). 15–17.12 karuseller 1 erişimde (2–8 görüntülenme); kayıt/paylaşım hep 0. Reels'siz 4 gün → erişim neredeyse sıfır.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-18 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Önce/sonra: Manşetiniz kendi kendine kayıyor mu? — manşet kilitleme | sablon/v17.html → videos/teleks-manset-kayiyor.mp4 · müzik önerisi: piyano→house/-2/71 | — |
+| 2026-12-18 16:00 | STORY | Soru: "Sabah manşete koyduğunuz özel haber öğlen kaçıncı sırada?" (A–D) | gorseller/2026-12-18/hikaye-soru-manset-kayiyor.jpg | (16:00'da yazılacak) |
