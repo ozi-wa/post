@@ -214,7 +214,7 @@ Analitik (Metricool 09–16.12): Reels izlenme 307 (09.12), 82 (11.12), 13 (12.1
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-17 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Rakibiniz izlemesin: BİK 1 Ocak 2027, 15 gün kaldı | sablon/v16.html → videos/teleks-rakibiniz-izlemesin-bik.mp4 · müzik önerisi: gerilim→piyano/4/58 | — |
-| 2026-12-17 16:00 | STORY | Soru: "1 Ocak 2027'de BİK teknik kuralları değişiyor. Siteniz hazır mı?" (A–D) | gorseller/2026-12-17/hikaye-soru-bik-2027.jpg | (16:00'da yazılacak) |
+| 2026-12-17 16:00 | STORY | Soru: "1 Ocak 2027'de BİK teknik kuralları değişiyor. Siteniz hazır mı?" (A–D) | gorseller/2026-12-17/hikaye-soru-bik-2027.jpg | YAYINLANMADI — 16:00 yayını otomatik onayda engellendi, Oğuzhan onayı bekleniyor |
 
 ## 2026-12-17 (öğle görevi, Windsor.ai ile anında yayın)
 Konular: havuz #8 / ozellikler #3 — karusel **"Haberiniz yapay zekâ kokuyor mu?"** (Haberciye ipucu; 6 işaret + çözüm, yayın öncesi kontrol listesi; örnek cümleler temsili; Teleks yalnızca son karede: yapay zekâ izi göstergesi, "gösterge temsilidir", paket/fiyat iddiası yok) ve ozellikler #7 — hikâye ipucu **"Google soruyor: Bu haberi kim yazdı?"** (yazar profil sayfası, künye/yayın ilkeleri/düzeltme politikası; Teleks: editör profil sayfası, yazar gerçek kişi olarak Google'a bildirilir).
