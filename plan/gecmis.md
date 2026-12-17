@@ -215,3 +215,16 @@ Analitik (Metricool 09–16.12): Reels izlenme 307 (09.12), 82 (11.12), 13 (12.1
 |---|---|---|---|---|
 | 2026-12-17 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Rakibiniz izlemesin: BİK 1 Ocak 2027, 15 gün kaldı | sablon/v16.html → videos/teleks-rakibiniz-izlemesin-bik.mp4 · müzik önerisi: gerilim→piyano/4/58 | — |
 | 2026-12-17 16:00 | STORY | Soru: "1 Ocak 2027'de BİK teknik kuralları değişiyor. Siteniz hazır mı?" (A–D) | gorseller/2026-12-17/hikaye-soru-bik-2027.jpg | (16:00'da yazılacak) |
+
+## 2026-12-17 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: havuz #8 / ozellikler #3 — karusel **"Haberiniz yapay zekâ kokuyor mu?"** (Haberciye ipucu; 6 işaret + çözüm, yayın öncesi kontrol listesi; örnek cümleler temsili; Teleks yalnızca son karede: yapay zekâ izi göstergesi, "gösterge temsilidir", paket/fiyat iddiası yok) ve ozellikler #7 — hikâye ipucu **"Google soruyor: Bu haberi kim yazdı?"** (yazar profil sayfası, künye/yayın ilkeleri/düzeltme politikası; Teleks: editör profil sayfası, yazar gerçek kişi olarak Google'a bildirilir).
+Kampanya hikâyesi: "Kararı bugün değil, 1 ay sonra verin" — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01DLj2uoPNx9enifcPFKct73.
+Üretim: sablon/gorsel_2026_12_17_ogle.py. İlk yorum id: 17997147813079479.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-17 12:45 | POST (karusel 7 kare) | Haberciye ipucu: Haberiniz yapay zekâ kokuyor mu? 6 işaret, 6 çözüm | gorseller/2026-12-17/karusel-ai-kokusu-1..7.jpg | 17933665191430070 |
+| 2026-12-17 12:45 | STORY | Haberciye ipucu: Google soruyor — "Bu haberi kim yazdı?" | gorseller/2026-12-17/hikaye-ipucu-yazar-sayfasi.jpg | 17928647898450460 |
+| 2026-12-17 20:00 | STORY | Kampanya: Kararı bugün değil, 1 ay sonra verin | gorseller/2026-12-17/hikaye-kampanya-karar.jpg | (20:00'da yazılacak) |
+
+Etkileşim listesi (2026-12-17, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-17.md): @nevsehirguncelhaber, @nevsehirkenthabergazetesi, @nevsehirolay, @nevsehirdesondakika, @haber50com, @haberaksaray, @yenigun.gazetesi, @anadolu.ekspres.gazetesi, @aksaraygazete68, @aksaray.olay.haber, @kirsehirhaberturk, @kirsehirhaberhakimiyet, @kirsehircigdemgazetesi40, @kirsehirhabernet, @mucurgazetesi, @nigdehabergazetesi, @hamlegazetesi, @ellibir.haber, @nigdetv51, @nigdehaberajansi, @karabuknethaber, @karabukhaberajansi, @gazetekarabuk, @bsgkarabuk, @karabukozgurhaber, @basakgazetesi, @osmaniyedenhaberler, @8gunhaber, @osmaniyetv, @sabirgazetesi80
