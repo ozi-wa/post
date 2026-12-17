@@ -225,6 +225,6 @@ Kampanya hikâyesi: "Kararı bugün değil, 1 ay sonra verin" — taşınır/aya
 |---|---|---|---|---|
 | 2026-12-17 12:45 | POST (karusel 7 kare) | Haberciye ipucu: Haberiniz yapay zekâ kokuyor mu? 6 işaret, 6 çözüm | gorseller/2026-12-17/karusel-ai-kokusu-1..7.jpg | 17933665191430070 |
 | 2026-12-17 12:45 | STORY | Haberciye ipucu: Google soruyor — "Bu haberi kim yazdı?" | gorseller/2026-12-17/hikaye-ipucu-yazar-sayfasi.jpg | 17928647898450460 |
-| 2026-12-17 20:00 | STORY | Kampanya: Kararı bugün değil, 1 ay sonra verin | gorseller/2026-12-17/hikaye-kampanya-karar.jpg | (20:00'da yazılacak) |
+| 2026-12-17 20:00 | STORY | Kampanya: Kararı bugün değil, 1 ay sonra verin | gorseller/2026-12-17/hikaye-kampanya-karar.jpg | 18021262862957513 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-17, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-17.md): @nevsehirguncelhaber, @nevsehirkenthabergazetesi, @nevsehirolay, @nevsehirdesondakika, @haber50com, @haberaksaray, @yenigun.gazetesi, @anadolu.ekspres.gazetesi, @aksaraygazete68, @aksaray.olay.haber, @kirsehirhaberturk, @kirsehirhaberhakimiyet, @kirsehircigdemgazetesi40, @kirsehirhabernet, @mucurgazetesi, @nigdehabergazetesi, @hamlegazetesi, @ellibir.haber, @nigdetv51, @nigdehaberajansi, @karabuknethaber, @karabukhaberajansi, @gazetekarabuk, @bsgkarabuk, @karabukozgurhaber, @basakgazetesi, @osmaniyedenhaberler, @8gunhaber, @osmaniyetv, @sabirgazetesi80
