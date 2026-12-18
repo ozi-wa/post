@@ -239,7 +239,7 @@ Analitik (Metricool 10–17.12): Reels izlenme 82 (11.12), 13 (12.12), 114 (13.1
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-18 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Önce/sonra: Manşetiniz kendi kendine kayıyor mu? — manşet kilitleme | sablon/v17.html → videos/teleks-manset-kayiyor.mp4 · müzik önerisi: piyano→house/-2/71 | — |
-| 2026-12-18 16:00 | STORY | Soru: "Sabah manşete koyduğunuz özel haber öğlen kaçıncı sırada?" (A–D) | gorseller/2026-12-18/hikaye-soru-manset-kayiyor.jpg | (16:00'da yazılacak) |
+| 2026-12-18 16:00 | STORY | Soru: "Sabah manşete koyduğunuz özel haber öğlen kaçıncı sırada?" (A–D) | gorseller/2026-12-18/hikaye-soru-manset-kayiyor.jpg | YAYINLANMADI — 16:00 yayını otomatik onayda engellendi, Oğuzhan onayı bekleniyor |
 
 ## 2026-12-18 (öğle görevi, Windsor.ai ile anında yayın)
 Konular: karusel **"Haberi önce siz girdiniz, tıklanan onunki oldu" — haber başlığında 6 kural** (Haberciye ipucu; asıl bilgi başta, yer adı, tık tuzağı yok [Google Discover yanıltıcı/abartılı başlık uyarısı], başlık tek olsun [Google: her sayfaya özgün başlık], büyük harf/ünlem yok, sesli okuma testi; örnek başlıklar temsili; Teleks yalnızca son karede: yapay zekâ başlık/spot önerisi, karar editörde) ve hikâye ipucu **"Haber görselini IMG_4521.jpg diye mi yüklüyorsunuz?"** (açıklayıcı dosya adı, alt metin; Teleks: görsel dosya adı başlıktan üretilir, ozellikler).
