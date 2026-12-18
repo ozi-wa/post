@@ -61,6 +61,14 @@ Seriler (dönüşümlü kullan):
 - Haftada 2 müşteri/örnek içeriği, haftada 1 "tek seferlik lisans vs yıllık ücret" kıyası (firma adı vermeden).
 
 ## Konu havuzu (sırayla dön, plan/gecmis.md'de kullanılanları işaretle)
+**EN ÖNCELİKLİ (rakip raporu 2026-12-18, plan/raporlar/2026-12-18-rakip-performans.md) — ÖNCE BUNLAR:**
+Veri notu (18.12): 14.12'den beri Reels yok, 15–17.12 günlük erişim 1. Takipçi 1 olduğu için karusel ve hikâye neredeyse kimseye gitmiyor, **keşfin tek yolu Reels.** En iyi giden hâlâ seslendirmesiz POV (113/97). MP3 bekleyen konuları POV kart versiyonuyla üret. Kayıt/paylaşım hâlâ 0.
+K. Reels POV (seslendirmesiz): "POV: Manşetiniz artık kaymıyor." v17'nin MP3'süz hâli. Saatli kartlar: 09:00 özel haber 1. sırada, ajans akıyor, haber yerinde (manşet kilitleme v1.0.24). Kapanış "1 ay kullanın, memnun kalmazsanız ödemeyin" + WhatsApp. v14 (Drive yedeği) ve v15 (Onunkini gösterdi) için de aynı POV kart yaklaşımı.
+L. Reels "Hesabını yap": "Ocak'ta yazılım yenileme faturası geldi mi?" İzleyici kendi yıllık ücretini ×5 + sunucu + ek modül olarak yazar. Firma adı yok. Teleks: tek seferlik 30.000 ₺ + KDV tüm modüller, hosting ayrı (dürüst).
+M. Reels/ipucu: "1 Ocak 2027'den itibaren BİK'te 3 değişiklik" (genel bilgi, kaynak: BİK Teknik Kurallar Tebliği haberleri). Bildirimler İLANBİS üzerinden; site haritaları günlük, haftalık ya da aylık bölünebilir; reklam işaretleme ve BİK Analitik kodu kuralları yenilendi (ayrıntı tebliğde). Teleks yalnızca sonda: İLANBİS site haritası, künye, reklam alanları panelde hazır (ozellikler v1.0.10). Sonuç vaadi yok.
+N. Reels POV: "POV: 2027'de BİK denetimi elektronik." Elektronik Denetim Tebliği 1 Ocak 2027, resmî ilan yayımlayan siteler; belge ve kayıt dijital, fiziki denetim kalkmıyor. Kartlar: künye güncel mi, site haritası bildirildi mi, reklamlar işaretli mi, BİK Analitik kodu yerinde mi. "Temsili" etiketi; denetim sonucu vaadi yok.
+O. Karuseli Reels'e çevir: "2027'ye girmeden 7 kontrol" 15 sn Reels. Her kontrol 2 sn'lik büyük kart, "Kaydedin" çağrısı. Karusel 1 erişimde kaldı. 1 Ocak'tan sonra "Ocak kontrolü" diye güncelle.
+
 **EN ÖNCELİKLİ (rakip raporu 2026-12-16, plan/raporlar/2026-12-16-rakip-performans.md) — ÖNCE BUNLAR:**
 Veri notu (16.12): En iyi giden format **POV** (seslendirmesiz, kartlar + hareketli türkü): 112 izlenme / 97 erişim. Seslendirmeli bölünmüş ekran Reels'leri 1–2 erişimde kaldı. Reels'siz gün ≈ sıfır erişim (15.12: 3 görüntülenme) → MP3 beklenirken POV Reels üret. Kayıt/paylaşım hâlâ 0.
 F. Reels (POV, seslendirmesiz): "POV: 1 Ocak 2027 sabahı, haber siteniz hazır." Saatli kartlar: BİK teknik kuralları yürürlükte, Search Console temiz, resmi ilan sayfası yerinde, yedek kendi Drive'ınızda. Kapanış "1 ay kullanın, memnun kalmazsanız ödemeyin" + WhatsApp, "Görüntüler temsilidir".
