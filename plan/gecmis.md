@@ -257,7 +257,7 @@ Etkileşim listesi (2026-12-18, tekrar etme; ayrıntı ve yorum önerileri: plan
 ## 2026-12-18 akşam görevi → 19 Aralık içerikleri
 Format: **"3 soru"** (son formatlar: bölünmüş ekran ×2, POV, bülten parodisi, Google'ın gözünden, rakibiniz izlemesin, önce/sonra). Konu: SEO — "Siteniz Google'a ne kadar temiz?" 1) Search Console'u en son ne zaman açtınız, kaç kırmızı uyarı vardı? 2) Eczane/hava durumu sayfaları kopya mı sayılıyor? 3) Başlığı değişen haber 404 mü veriyor? → "Birine bile bilmiyorum dediyseniz, şehrin diğer sitesi sizi bu yüzden geçiyor olabilir." Teleks: servis sayfaları dizine kendiliğinden kapalı, link değişse de link kaybı yaşamıyorsunuz, 404 listesi panelde tek tıkla temizlenir (plan/ozellikler.md). "Temsili" etiketi; ekrandaki 137 sayısı temsilî panel görüntüsü, seslendirmede rakam yok.
 Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v18.html, TB..TH tahmini). Fon önerisi: **lofi → lift'te marimba/sıcak çözülme**, key 5, seed 23 (son kullanılan/önerilen: turku, house, gizem, synthwave, gerilim, piyano).
-Hikâye 19.12 16:00 için send_later (aşağıda). Üretim: sablon/gorsel_2026_12_19_aksam.py.
+Hikâye 19.12 16:00 için send_later: trig_01Bqd6pjDsKGo9mShnMvsEU9. Üretim: sablon/gorsel_2026_12_19_aksam.py.
 v14–v17 için MP3 hâlâ gelmedi → yayınlanmadı (5 Reels sırada bekliyor). 16–18.12 16:00 hikâyeleri otomatik onayda engellendi.
 Analitik (Metricool 11–18.12): Reels izlenme 82 (11.12), 13 (12.12), 116 (13.12); 14–18.12 Reels yok; toplam içerik günde 1–2; takipçi değişimi yok. Windsor: en iyi giden hâlâ **13.12 POV Reels 18123816701098980 — 113 izlenme / 97 erişim**, ardından 09.12 Reels 18173438065465240 (112/98). 15–18.12 karuseller 0–1 erişim (2–8 görüntülenme); kayıt/paylaşım hep 0.
 
