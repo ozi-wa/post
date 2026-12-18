@@ -250,6 +250,6 @@ Kampanya hikâyesi: "2027'yi yine aynı panelle mi açacaksınız?" — taşın�
 |---|---|---|---|---|
 | 2026-12-18 12:44 | POST (karusel 7 kare) | Haberciye ipucu: Haber başlığında 6 kural | gorseller/2026-12-18/karusel-baslik-1..7.jpg | 18109423160022661 |
 | 2026-12-18 12:44 | STORY | Haberciye ipucu: Haber görselini "IMG_4521.jpg" diye mi yüklüyorsunuz? | gorseller/2026-12-18/hikaye-ipucu-gorsel-adi.jpg | 18028816085720227 |
-| 2026-12-18 20:00 | STORY | Kampanya: 2027'yi yine aynı panelle mi açacaksınız? (hikaye-kampanya-2027-panel) | gorseller/2026-12-18/hikaye-kampanya-2027-panel.jpg | (20:00'da yazılacak) |
+| 2026-12-18 20:00 | STORY | Kampanya: 2027'yi yine aynı panelle mi açacaksınız? (hikaye-kampanya-2027-panel) | gorseller/2026-12-18/hikaye-kampanya-2027-panel.jpg | 18107016569545441 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-18, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-18.md): @karsgazetesi, @karsmansetcom, @kars_olay, @karsmedyasi, @erzincangazetesi, @yenierzincan, @erzincanhaber24, @erzincan_habersitesi, @sondakikaerzincan, @haberci24erzincan, @vitrinhaber, @ajanssinop, @sarayduzugazetesi, @ayancikgazetesi, @boyabatgazetesii, @kirklarelihaberi, @kirklarelihaberleri, @kirklarelialternatifgazetesi, @kirklareligundemi, @gazetekale, @kirklareli39tv, @batmangazetesi, @batmantarafsizgazetesi, @batmanrehbergazetesi, @batmanburadagazete, @batmanmedyagazetesi, @batmansonsozgazetesi, @burdurgazetesi, @haberburdurtr, @gazetebu
