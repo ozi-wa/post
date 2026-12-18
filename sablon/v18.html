@@ -1,0 +1,194 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+/* v18 — "3 soru": Siteniz Google'a ne kadar temiz? (Search Console uyarıları, kopya servis sayfaları, 404) */
+#tems{position:absolute;right:60px;top:70px;font-weight:700;font-size:26px;letter-spacing:4px;opacity:.55}
+#qn{position:absolute;left:60px;top:56px;padding:14px 34px;border-radius:40px;font-weight:900;font-size:40px;letter-spacing:6px;background:#e11d2e}
+#dots{position:absolute;left:0;right:0;top:1720px}#dw{display:flex;justify-content:center;gap:26px}
+#dots i{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.22);display:block}
+#dots i.on{background:#ff2d3f}
+/* A */
+#a0{position:absolute;left:0;right:0;top:330px;text-align:center;font-weight:900;font-size:96px;line-height:1.04;letter-spacing:-3px}
+#a1{position:absolute;left:0;right:0;top:700px;text-align:center;font-weight:900;font-size:330px;line-height:1;letter-spacing:-10px;color:#ff2d3f}
+#a2{position:absolute;left:0;right:0;top:1060px;text-align:center;font-weight:900;font-size:120px;letter-spacing:6px}
+#a3{position:absolute;left:0;right:0;top:1260px;text-align:center;font-weight:700;font-size:54px;opacity:.85}
+/* ortak soru başlığı */
+.qt{position:absolute;left:70px;right:70px;top:200px;font-weight:900;font-size:78px;line-height:1.08;letter-spacing:-2px}
+/* B panel */
+#pb{position:absolute;left:70px;right:70px;top:620px;height:820px;border-radius:34px;background:#f4f6fb;color:#0b1530;overflow:hidden}
+#pb .hd{height:110px;display:flex;align-items:center;padding:0 44px;font-weight:900;font-size:44px;border-bottom:4px solid #dfe4ee}
+#pb .lb{position:absolute;left:44px;top:160px;font-weight:800;font-size:38px;opacity:.6}
+#pb .big{position:absolute;left:44px;top:220px;font-weight:900;font-size:200px;color:#e11d2e;line-height:1;font-variant-numeric:tabular-nums}
+#pb .bars{position:absolute;left:44px;right:44px;bottom:60px;height:300px;display:flex;align-items:flex-end;gap:16px}
+#pb .bars i{flex:1;background:#e11d2e;border-radius:10px 10px 0 0;display:block}
+#pb .last{position:absolute;right:44px;top:170px;text-align:right;font-weight:800;font-size:36px;opacity:.7;line-height:1.3}
+/* C kopya */
+.cp{position:absolute;left:90px;right:90px;height:200px;border-radius:28px;background:#1c2a52;border:4px solid rgba(255,255,255,.18);padding:34px 40px}
+.cp .t{font-weight:900;font-size:52px}
+.cp .u{font-weight:700;font-size:32px;opacity:.6;margin-top:14px}
+#stamp{position:absolute;left:0;right:0;top:1330px;text-align:center}
+#stamp span{display:inline-block;border:10px solid #ff2d3f;color:#ff2d3f;font-weight:900;font-size:140px;letter-spacing:10px;padding:10px 50px;border-radius:24px;transform:rotate(-8deg)}
+/* D 404 */
+#br{position:absolute;left:70px;right:70px;top:620px;height:820px;border-radius:34px;background:#f4f6fb;color:#0b1530;overflow:hidden}
+#br .bar{height:120px;background:#dfe4ee;display:flex;align-items:center;padding:0 34px}
+#br .url{flex:1;height:76px;border-radius:40px;background:#fff;display:flex;align-items:center;padding:0 30px;font-weight:700;font-size:32px;white-space:nowrap;overflow:hidden}
+#br .e{position:absolute;left:0;right:0;top:250px;text-align:center;font-weight:900;font-size:260px;color:#e11d2e;line-height:1}
+#br .m{position:absolute;left:0;right:0;top:540px;text-align:center;font-weight:900;font-size:60px}
+/* E */
+#e1{position:absolute;left:70px;right:70px;top:300px;font-weight:900;font-size:92px;line-height:1.06;letter-spacing:-3px}
+#eq{position:absolute;left:70px;right:70px;top:700px}
+.eqr{display:flex;align-items:center;gap:30px;font-weight:800;font-size:52px;margin-bottom:40px}
+.eqr b{width:90px;height:90px;border-radius:20px;border:6px solid #ff2d3f;color:#ff2d3f;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:64px;flex:none}
+#e2{position:absolute;left:70px;right:70px;top:1180px;font-weight:900;font-size:80px;line-height:1.08;letter-spacing:-2px}
+/* F */
+#f0{position:absolute;left:0;right:0;top:300px;text-align:center;font-weight:900;font-size:130px;letter-spacing:-3px;color:#2ee57a}
+#fl{position:absolute;left:90px;right:90px;top:620px}
+.fr{display:flex;align-items:center;gap:30px;background:rgba(34,197,94,.14);border:4px solid #22c55e;border-radius:30px;padding:36px 40px;font-weight:900;font-size:46px;line-height:1.12;margin-bottom:40px}
+.fr .ck{width:80px;height:80px}
+/* G */
+#g1{position:absolute;left:0;right:0;top:600px;text-align:center;font-weight:900;font-size:124px;letter-spacing:-4px;line-height:1}
+#g2{position:absolute;left:80px;right:80px;top:840px;text-align:center;font-weight:900;font-size:86px;letter-spacing:-2px;line-height:1.1}
+/* H */
+#sub{position:absolute;left:0;right:0;top:290px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+#h1{position:absolute;left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:100px;line-height:1.04;letter-spacing:-3px}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div id="tems">TEMSİLİ</div>
+<div id="qn">SORU 1/3</div>
+<div class="layer" id="sA">
+  <div id="a0">Siteniz Google'a<br><span class="red">ne kadar temiz?</span></div>
+  <div id="a1">3</div>
+  <div id="a2">SORU</div>
+  <div id="a3">Dürüst cevap verin.</div>
+</div>
+<div class="layer" id="sB">
+  <div class="qt" id="bq" style="font-size:72px">Search Console'u<br>en son ne zaman açtınız?<br><span class="red">Kaç kırmızı uyarı vardı?</span></div>
+  <div id="pb"><div class="hd">Sayfa dizine ekleme</div>
+    <div class="lb">Dizine eklenmeyen sayfa</div><div class="big" id="bn">0</div>
+    <div class="last">Son bakış:<br><span style="color:#e11d2e;font-weight:900">hatırlamıyorum</span></div>
+    <div class="bars" id="bars"></div></div>
+</div>
+<div class="layer" id="sC">
+  <div class="qt" id="cq">Eczane, hava durumu<br>sayfalarınız Google'da<br><span class="red">kopya mı sayılıyor?</span></div>
+  <div class="cp" id="c0" style="top:640px"><div class="t">Nöbetçi eczaneler</div><div class="u">/nobetci-eczane</div></div>
+  <div class="cp" id="c1" style="top:870px"><div class="t">Nöbetçi eczaneler</div><div class="u">/eczane?gun=2</div></div>
+  <div class="cp" id="c2" style="top:1100px"><div class="t">Nöbetçi eczaneler</div><div class="u">/eczane?gun=3</div></div>
+  <div id="stamp"><span>KOPYA?</span></div>
+</div>
+<div class="layer" id="sD">
+  <div class="qt" id="dq">Başlığını değiştirdiğiniz<br>haber şu an<br><span class="red">404 mü veriyor?</span></div>
+  <div id="br"><div class="bar"><div class="url" id="url">siteniz.com/eski-baslik-haberi</div></div>
+    <div class="e" id="e404">404</div><div class="m" id="m404">Sayfa bulunamadı</div></div>
+</div>
+<div class="layer" id="sE">
+  <div id="e1">Birine bile<br><span class="red">“bilmiyorum”</span><br>dediyseniz…</div>
+  <div id="eq">
+    <div class="eqr" id="q1"><b>?</b>Kırmızı uyarılar</div>
+    <div class="eqr" id="q2"><b>?</b>Kopya sayfalar</div>
+    <div class="eqr" id="q3"><b>?</b>404 veren haberler</div>
+  </div>
+  <div id="e2">Şehrin diğer sitesi<br>sizi <span class="red">bu yüzden</span><br>geçiyor olabilir.</div>
+</div>
+<div class="layer" id="sF">
+  <div id="f0">Teleks'te</div>
+  <div id="fl">
+    <div class="fr" id="r1"><div class="ck"></div>Servis sayfaları<br>dizine kendiliğinden kapalı</div>
+    <div class="fr" id="r2"><div class="ck"></div>Link değişse de<br>link kaybı yaşamıyorsunuz</div>
+    <div class="fr" id="r3"><div class="ck"></div>404 listesi panelde,<br>tek tıkla temizlenir</div>
+  </div>
+</div>
+<div class="layer" id="sG">
+  <div id="g1">1 ay <span class="green">kullanın.</span></div>
+  <div id="g2">Memnun kalmazsanız<br><span class="green">ödemeyin.</span></div>
+</div>
+<div class="layer" id="sH">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div id="h1">Google'a<br><span class="green">temiz görünün.</span></div>
+  <div class="ctr" id="wal" style="top:1000px;font-weight:700;font-size:40px">Şimdi geç, 1 ay sonra öde</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="wurl" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div id="dots"><div id="dw"><i id="d1"></i><i id="d2"></i><i id="d3"></i></div></div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+document.querySelectorAll('.ck').forEach(e=>e.innerHTML=CK_SVG.replace(/28/g,'44'));
+const BH=[.35,.42,.5,.55,.63,.7,.78,.86,.93,1];
+$('bars').innerHTML=BH.map(()=>'<i></i>').join('');
+// sahne zamanları (seslendirmeye oturtulacak)
+let TB=3.6,TC=8.4,TD=13.2,TE=17.4,TF=22.6,TG=27.4,TH=30.2;
+const S=[['sA',0,TB],['sB',TB,TC],['sC',TC,TD],['sD',TD,TE],['sE',TE,TF],['sF',TF,TG],['sG',TG,TH],['sH',TH,999]];
+window.render=function(t){
+  bg(t);
+  for(const[id,a,b] of S) vis(id,t>=a&&t<b+.05);
+  const out=(id,b)=>{$(id).style.opacity=1-eio(seg(t,b-.25,b))};
+  vis('tems',t<TF); $('tems').style.opacity=.55*seg(t,0,.3);
+  const q=t>=TB&&t<TE; vis('qn',q); vis('dots',t>=TB&&t<TF);
+  const qi=t<TC?1:(t<TD?2:3); $('qn').textContent='SORU '+qi+'/3';
+  for(let i=1;i<=3;i++) $('d'+i).className=(t>=TE||i<=qi)?'on':'';
+  if(t<TB+.05){
+    const a=eo(seg(t,0,.35)); set('a0',a,0,(1-a)*-40);
+    const b=eob(seg(t,.6,1.0)); set('a1',seg(t,.6,.7),0,0,1.6-.6*b);
+    const c=eo(seg(t,1.0,1.3)); set('a2',c,0,(1-c)*30);
+    const d=eo(seg(t,1.8,2.1)); set('a3',d*.85,0,(1-d)*20);
+    out('sA',TB);
+  }
+  flash(t,TB,.2,.5);
+  const qin=(id,l)=>{const p=eo5(seg(l,0,.4)); set(id,p,(1-p)*-80,0)};
+  if(t>=TB&&t<TC+.05){
+    const l=t-TB; qin('bq',l);
+    const p=eob(seg(l,.5,1.0)); set('pb',seg(l,.5,.6),0,(1-p)*160);
+    const n=Math.round(eo(seg(l,1.0,3.2))*137); $('bn').textContent=n;
+    document.querySelectorAll('#bars i').forEach((e,i)=>{e.style.height=(BH[i]*100*eo(seg(l,1.0+i*.12,1.6+i*.12)))+'%'});
+    out('sB',TC);
+  }
+  if(t>=TC&&t<TD+.05){
+    const l=t-TC; qin('cq',l);
+    for(let i=0;i<3;i++){const p=eob(seg(l,.6+i*.45,1.0+i*.45)); set('c'+i,seg(l,.6+i*.45,.7+i*.45),0,(1-p)*120)}
+    const s=eob(seg(l,2.6,2.95)); set('stamp',seg(l,2.6,2.65),0,0,2.2-1.2*s);
+    out('sC',TD);
+  }
+  if(t>=TD&&t<TE+.05){
+    const l=t-TD; qin('dq',l);
+    const p=eob(seg(l,.5,1.0)); set('br',seg(l,.5,.6),0,(1-p)*160);
+    const e=eob(seg(l,1.5,1.85)); const sh=l>1.85&&l<2.3?Math.sin(l*70)*10:0;
+    set('e404',seg(l,1.5,1.55),sh,0,1.5-.5*e);
+    const m=eo(seg(l,1.9,2.2)); set('m404',m,0,(1-m)*20);
+    out('sD',TE);
+  }
+  if(t>=TE&&t<TF+.05){
+    const l=t-TE;
+    const a=eo(seg(l,0,.4)); set('e1',a,0,(1-a)*-30);
+    for(let i=1;i<=3;i++){const p=eob(seg(l,.6+i*.25,.9+i*.25)); set('q'+i,seg(l,.6+i*.25,.7+i*.25),(1-p)*-100,0)}
+    const b=eo5(seg(l,2.4,2.8)); set('e2',b,0,(1-b)*50,1,0,(1-b)*10);
+    out('sE',TF);
+  }
+  flash(t,TF,.3,.7);
+  if(t>=TF&&t<TG+.05){
+    const l=t-TF;
+    const a=eob(seg(l,0,.4)); set('f0',seg(l,0,.08),0,0,1.3-.3*a);
+    const T=[.6,1.8,3.0];
+    for(let i=1;i<=3;i++){const p=eob(seg(l,T[i-1],T[i-1]+.4)); set('r'+i,seg(l,T[i-1],T[i-1]+.1),0,(1-p)*80,.9+.1*p)}
+    out('sF',TG);
+  }
+  if(t>=TG&&t<TH+.05){
+    const l=t-TG;
+    const f1=eob(seg(l,0,.35)); set('g1',seg(l,0,.08),0,0,1.3-.3*f1);
+    const f2=eo5(seg(l,1.0,1.4)); set('g2',f2,0,(1-f2)*50,1,0,(1-f2)*10);
+    out('sG',TH);
+  }
+  if(t>=TH){
+    const l=t-TH;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const gp=eo5(seg(l,.3,.7)); set('h1',gp,0,(1-gp)*60,1,0,(1-gp)*12);
+    const wl=eo(seg(l,.9,1.2)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.0,1.4)); const pulse=l>1.7?1+Math.max(0,Math.sin((l-1.7)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.0,1.1),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.2,1.5)); set('wurl',up,0,(1-up)*20);
+  }
+};
+window.render(0);
+</script></body></html>
