@@ -240,3 +240,16 @@ Analitik (Metricool 10–17.12): Reels izlenme 82 (11.12), 13 (12.12), 114 (13.1
 |---|---|---|---|---|
 | 2026-12-18 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Önce/sonra: Manşetiniz kendi kendine kayıyor mu? — manşet kilitleme | sablon/v17.html → videos/teleks-manset-kayiyor.mp4 · müzik önerisi: piyano→house/-2/71 | — |
 | 2026-12-18 16:00 | STORY | Soru: "Sabah manşete koyduğunuz özel haber öğlen kaçıncı sırada?" (A–D) | gorseller/2026-12-18/hikaye-soru-manset-kayiyor.jpg | (16:00'da yazılacak) |
+
+## 2026-12-18 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: karusel **"Haberi önce siz girdiniz, tıklanan onunki oldu" — haber başlığında 6 kural** (Haberciye ipucu; asıl bilgi başta, yer adı, tık tuzağı yok [Google Discover yanıltıcı/abartılı başlık uyarısı], başlık tek olsun [Google: her sayfaya özgün başlık], büyük harf/ünlem yok, sesli okuma testi; örnek başlıklar temsili; Teleks yalnızca son karede: yapay zekâ başlık/spot önerisi, karar editörde) ve hikâye ipucu **"Haber görselini IMG_4521.jpg diye mi yüklüyorsunuz?"** (açıklayıcı dosya adı, alt metin; Teleks: görsel dosya adı başlıktan üretilir, ozellikler).
+Kampanya hikâyesi: "2027'yi yine aynı panelle mi açacaksınız?" — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01MoxUzk8aNraLYkgTCHDBPG.
+Üretim: sablon/gorsel_2026_12_18_ogle.py. İlk yorum id: 17932925022439100. Not: bugün de Reels yok (v14–v17 MP3 bekliyor); erişim için Reels şart (KILAVUZ 18.12 veri notu).
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-18 12:44 | POST (karusel 7 kare) | Haberciye ipucu: Haber başlığında 6 kural | gorseller/2026-12-18/karusel-baslik-1..7.jpg | 18109423160022661 |
+| 2026-12-18 12:44 | STORY | Haberciye ipucu: Haber görselini "IMG_4521.jpg" diye mi yüklüyorsunuz? | gorseller/2026-12-18/hikaye-ipucu-gorsel-adi.jpg | 18028816085720227 |
+| 2026-12-18 20:00 | STORY | Kampanya: 2027'yi yine aynı panelle mi açacaksınız? (hikaye-kampanya-2027-panel) | gorseller/2026-12-18/hikaye-kampanya-2027-panel.jpg | (20:00'da yazılacak) |
+
+Etkileşim listesi (2026-12-18, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-18.md): @karsgazetesi, @karsmansetcom, @kars_olay, @karsmedyasi, @erzincangazetesi, @yenierzincan, @erzincanhaber24, @erzincan_habersitesi, @sondakikaerzincan, @haberci24erzincan, @vitrinhaber, @ajanssinop, @sarayduzugazetesi, @ayancikgazetesi, @boyabatgazetesii, @kirklarelihaberi, @kirklarelihaberleri, @kirklarelialternatifgazetesi, @kirklareligundemi, @gazetekale, @kirklareli39tv, @batmangazetesi, @batmantarafsizgazetesi, @batmanrehbergazetesi, @batmanburadagazete, @batmanmedyagazetesi, @batmansonsozgazetesi, @burdurgazetesi, @haberburdurtr, @gazetebu
