@@ -264,7 +264,7 @@ Analitik (Metricool 11–18.12): Reels izlenme 82 (11.12), 13 (12.12), 116 (13.1
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-19 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | 3 soru: Siteniz Google'a ne kadar temiz? (Search Console, kopya servis sayfaları, 404) | sablon/v18.html → videos/teleks-3-soru-google-temiz.mp4 · müzik önerisi: lofi→marimba/5/23 | — |
-| 2026-12-19 16:00 | STORY | Soru: "Search Console'da şu an kaç kırmızı uyarı var?" (A–D) | gorseller/2026-12-19/hikaye-soru-search-console.jpg | (16:00'da yazılacak) |
+| 2026-12-19 16:00 | STORY | Soru: "Search Console'da şu an kaç kırmızı uyarı var?" (A–D) | gorseller/2026-12-19/hikaye-soru-search-console.jpg | YAYINLANMADI — 16:00 yayını otomatik onayda engellendi, Oğuzhan onayı bekleniyor |
 
 ## 2026-12-19 (öğle görevi, Windsor.ai ile anında yayın)
 Konular: karusel **"AdSense yine 'hayır' dedi — başvurudan önce 6 kontrol"** (Haberciye ipucu; kopya/ajans metni, boş kategoriler, gezinme, gizlilik/çerez/iletişim/künye, inceleme sırasında site erişimi, ads.txt ve yanıltıcı yerleşim — genel AdSense politika bilgisi, onay vaadi yok; Teleks yalnızca son karede: 12 reklam alanı, reklam kodları ilk etkileşimde, "onay kararı Google'ındır") ve hikâye ipucu **"Haberi güncellediniz. Okura da söylediniz mi?"** (yayın/güncelleme tarihi ayrı, saat, yapay tazeleme yok, değişikliği metinde belirt; Teleks: künye şeridi yayınlanma/güncellenme).
