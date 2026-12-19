@@ -275,6 +275,6 @@ Kampanya hikâyesi: "2027'ye 13 gün var" — taşınır/ayarlar, link kaybı as
 |---|---|---|---|---|
 | 2026-12-19 12:45 | POST (karusel 7 kare) | Haberciye ipucu: AdSense başvurusundan önce 6 kontrol | gorseller/2026-12-19/karusel-adsense-1..7.jpg | 18057820670813318 |
 | 2026-12-19 12:45 | STORY | Haberciye ipucu: Haberi güncellediniz, okura da söylediniz mi? | gorseller/2026-12-19/hikaye-ipucu-guncelleme-tarihi.jpg | 18032615360864680 |
-| 2026-12-19 20:00 | STORY | Kampanya: 2027'ye 13 gün var | gorseller/2026-12-19/hikaye-kampanya-2027-13-gun.jpg | (20:00'da yazılacak) |
+| 2026-12-19 20:00 | STORY | Kampanya: 2027'ye 13 gün var | gorseller/2026-12-19/hikaye-kampanya-2027-13-gun.jpg | 18665373490047221 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-19, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-19.md): @canakkalehabercom, @ckale.gundem17, @caninsesi, @gztbogaz, @kaleninsesigazetesi, @kanal17haber, @bartinhabercom, @bartin.haberleri, @bartinolayhaber, @bartinhalkgazetesi, @ajans_bartin, @tekirdagbakis, @suleymanpasahbr, @tdagcanlihaber, @telgrafhaberr, @tekirdaghaber.com.tr, @artvinhaberajansi, @artvindehaber, @artvinhabercomtr, @gundemartvin, @hopadanhaber, @mugla.haber.ajansi, @muglasende, @muglaflash, @haberfethiye, @elazighakimiyet23, @detayhaber23, @kebangazetesi, @sondakika.23, @elaziggucluhaber
