@@ -278,3 +278,15 @@ Kampanya hikâyesi: "2027'ye 13 gün var" — taşınır/ayarlar, link kaybı as
 | 2026-12-19 20:00 | STORY | Kampanya: 2027'ye 13 gün var | gorseller/2026-12-19/hikaye-kampanya-2027-13-gun.jpg | 18665373490047221 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-19, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-19.md): @canakkalehabercom, @ckale.gundem17, @caninsesi, @gztbogaz, @kaleninsesigazetesi, @kanal17haber, @bartinhabercom, @bartin.haberleri, @bartinolayhaber, @bartinhalkgazetesi, @ajans_bartin, @tekirdagbakis, @suleymanpasahbr, @tdagcanlihaber, @telgrafhaberr, @tekirdaghaber.com.tr, @artvinhaberajansi, @artvindehaber, @artvinhabercomtr, @gundemartvin, @hopadanhaber, @mugla.haber.ajansi, @muglasende, @muglaflash, @haberfethiye, @elazighakimiyet23, @detayhaber23, @kebangazetesi, @sondakika.23, @elaziggucluhaber
+
+## 2026-12-19 akşam görevi → 20 Aralık içerikleri
+Format: **bölünmüş ekran yarışı** (son formatlar: POV, bülten parodisi, Google'ın gözünden, rakibiniz izlemesin, önce/sonra, 3 soru). Konu: SEO / **benzer haber uyarısı** (ozellikler "Benzer haber" uyarısı; daha önce işlenmedi) — "Aynı olay, iki site": sizin siteniz aynı kaza için 09:12, 13:40, 19:05'te 3 ayrı haber açıyor; şehrin diğer sitesi tek haberi gün boyu güncelliyor → "Üçü aynı sıra için birbiriyle yarışıyor", "Farkında olmadan kendi sitenizle yarışıyorsunuz" → Teleks'te başlık yazarken "Benzer haber var · Haberi güncelle" uyarısı → 1 ay kullanın, memnun kalmazsanız ödemeyin. "Temsili" etiketi; haber başlıkları jenerik, rakam/sıralama vaadi yok, arama kutusu jenerik (logo yok).
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v19.html: A2, A3, TB..TH tahmini). Fon önerisi: **gerilim tıkırtısı (saat) → lift'te (Teleks'te) house çözülme**, key 3, seed 44.
+Hikâye 20.12 16:00 için send_later: trig_01T8XcgFetxGYeuFjB6cTBg2. Üretim: sablon/gorsel_2026_12_20_aksam.py.
+v14–v18 için MP3 hâlâ gelmedi → yayınlanmadı (6 Reels sırada bekliyor).
+Analitik (Metricool 12–19.12): Reels izlenme 13 (12.12), 116 (13.12); 14–19.12 Reels yok; toplam içerik günde 1–2; takipçi değişimi yok. Windsor (son 14 gün): en iyi giden **13.12 POV Reels 18123816701098980 — 116 izlenme / 98 erişim**, 09.12 Reels 18173438065465240 (115/99), Gerçek Taraf Reels 18118017089127831 (88/74). Karuseller 1–3 erişim; kayıt/paylaşım hep 0. Seslendirmeli bölünmüş ekran Reels'leri 2–3 erişimde.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-20 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Bölünmüş ekran: Aynı olay, iki site — kendi sitenizle yarışıyorsunuz (benzer haber uyarısı) | sablon/v19.html → videos/teleks-kendi-sitenizle-yarisiyorsunuz.mp4 · müzik önerisi: gerilim→house/3/44 | — |
+| 2026-12-20 16:00 | STORY | Soru: "Gün içinde gelişen bir olayda ne yapıyorsunuz?" (A–D) | gorseller/2026-12-20/hikaye-soru-benzer-haber.jpg | (16:00'da yayınlanacak) |
