@@ -265,3 +265,16 @@ Analitik (Metricool 11–18.12): Reels izlenme 82 (11.12), 13 (12.12), 116 (13.1
 |---|---|---|---|---|
 | 2026-12-19 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | 3 soru: Siteniz Google'a ne kadar temiz? (Search Console, kopya servis sayfaları, 404) | sablon/v18.html → videos/teleks-3-soru-google-temiz.mp4 · müzik önerisi: lofi→marimba/5/23 | — |
 | 2026-12-19 16:00 | STORY | Soru: "Search Console'da şu an kaç kırmızı uyarı var?" (A–D) | gorseller/2026-12-19/hikaye-soru-search-console.jpg | (16:00'da yazılacak) |
+
+## 2026-12-19 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: karusel **"AdSense yine 'hayır' dedi — başvurudan önce 6 kontrol"** (Haberciye ipucu; kopya/ajans metni, boş kategoriler, gezinme, gizlilik/çerez/iletişim/künye, inceleme sırasında site erişimi, ads.txt ve yanıltıcı yerleşim — genel AdSense politika bilgisi, onay vaadi yok; Teleks yalnızca son karede: 12 reklam alanı, reklam kodları ilk etkileşimde, "onay kararı Google'ındır") ve hikâye ipucu **"Haberi güncellediniz. Okura da söylediniz mi?"** (yayın/güncelleme tarihi ayrı, saat, yapay tazeleme yok, değişikliği metinde belirt; Teleks: künye şeridi yayınlanma/güncellenme).
+Kampanya hikâyesi: "2027'ye 13 gün var" — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01Mp54ACMuXzCKWABGupu38e.
+Üretim: sablon/gorsel_2026_12_19_ogle.py. İlk yorum id: 18031430906927342.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-19 12:45 | POST (karusel 7 kare) | Haberciye ipucu: AdSense başvurusundan önce 6 kontrol | gorseller/2026-12-19/karusel-adsense-1..7.jpg | 18057820670813318 |
+| 2026-12-19 12:45 | STORY | Haberciye ipucu: Haberi güncellediniz, okura da söylediniz mi? | gorseller/2026-12-19/hikaye-ipucu-guncelleme-tarihi.jpg | 18032615360864680 |
+| 2026-12-19 20:00 | STORY | Kampanya: 2027'ye 13 gün var | gorseller/2026-12-19/hikaye-kampanya-2027-13-gun.jpg | (20:00'da yazılacak) |
+
+Etkileşim listesi (2026-12-19, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-19.md): @canakkalehabercom, @ckale.gundem17, @caninsesi, @gztbogaz, @kaleninsesigazetesi, @kanal17haber, @bartinhabercom, @bartin.haberleri, @bartinolayhaber, @bartinhalkgazetesi, @ajans_bartin, @tekirdagbakis, @suleymanpasahbr, @tdagcanlihaber, @telgrafhaberr, @tekirdaghaber.com.tr, @artvinhaberajansi, @artvindehaber, @artvinhabercomtr, @gundemartvin, @hopadanhaber, @mugla.haber.ajansi, @muglasende, @muglaflash, @haberfethiye, @elazighakimiyet23, @detayhaber23, @kebangazetesi, @sondakika.23, @elaziggucluhaber
