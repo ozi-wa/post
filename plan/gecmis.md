@@ -302,3 +302,15 @@ Kampanya hikâyesi: "Yarın sabah yine aynı panele mi açılacaksınız?" (paza
 | 2026-12-20 20:00 | STORY | Kampanya: Yarın sabah yine aynı panele mi açılacaksınız? | gorseller/2026-12-20/hikaye-kampanya-pazartesi.jpg | 18127703026819658 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-20, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-20.md): @adiyamanisikhaber, @adiyamanhaber, @haberadiyaman.com.tr, @adiyamanguncelhaber, @isikgazetesi02, @bilecik_haber, @bilecikhaberleri11, @gazetesiyarin, @bilecikanlikhaber, @bilecikolayhaber, @karaman.haberleri, @kgrthabercom, @karamanajans, @karamanolay, @larendehaber, @kirikkalehaber, @kalehaber, @kirikkale24haber, @gundem71com, @kirikkaleajans, @yalovahaberi, @yalova_gazetesi, @yalovagunceltv, @yalova_hayat, @yalovaserit, @cankirihabernet, @cankiri_haber18, @cankiripostasi, @cankiriyenigun, @cankiri_duysun
+
+## 2026-12-20 akşam görevi → 21 Aralık içerikleri
+Format: **haber bülteni parodisi** (son formatlar: bölünmüş ekran, 3 soru, önce/sonra, rakibiniz izlemesin, Google'ın gözünden, POV). Konu: SEO / **yazar ve Google güven sinyalleri** (ozellikler: editör profil sayfası /ad-soyad-kimdir, yazar gerçek kişi olarak Google'a bildirilir, künye/yayın ilkeleri/düzeltme politikası; Reels olarak ilk kez) — "Bu haberi kim yazdı?" haberler "admin" imzasıyla → arama motoru soruyor: yazar sayfası yok, künye güncel değil, düzeltme politikası yok → "Peki sizin haberlerinizi kim yazıyor, Google bunu biliyor mu?" → Teleks profil kartı → 1 ay kullanın, memnun kalmazsanız ödemeyin. "Temsili canlandırma"; haber başlıkları jenerik, "Ad Soyad" yer tutucu, rakam/logo yok.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v20.html, TB..TH tahmini). Fon önerisi: **haber jeneriği → lift'te piyano**, key 1, seed 62.
+Hikâye 21.12 16:00 için send_later: trig_01796iGLD2bQciDn7wGxqfHp. Üretim: sablon/gorsel_2026_12_21_aksam.py.
+v14–v19 için MP3 hâlâ gelmedi → yayınlanmadı (7 Reels sırada, v20 dahil). Oğuzhan'a bekleyenlerin seslendirmesiz POV versiyonu önerildi.
+Analitik (Metricool 13–20.12): Reels izlenme 122 (13.12), sonrasında Reels yok; toplam içerik günde 1–2; takipçi değişimi yok. Windsor (son 14 gün): en iyi giden **13.12 POV Reels 18123816701098980 — 116 izlenme / 98 erişim**, 09.12 Reels 18173438065465240 (115/99), Gerçek Taraf 18118017089127831 (88/74). 15–19.12 karuseller 1–2 erişim; kayıt/paylaşım hep 0.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-21 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~29 sn) | Akşam bülteni parodisi: Bu haberi kim yazdı? — yazar profil sayfası / Google güven sinyalleri | sablon/v20.html → videos/teleks-bu-haberi-kim-yazdi.mp4 · müzik önerisi: haber→piyano/1/62 | — |
+| 2026-12-21 16:00 | STORY | Soru: "Sitenizde haberler kimin imzasıyla yayınlanıyor?" (A–D) | gorseller/2026-12-21/hikaye-soru-yazar-imzasi.jpg | (16:00'da send_later ile yayınlanacak) |
