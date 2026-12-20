@@ -299,6 +299,6 @@ Kampanya hikâyesi: "Yarın sabah yine aynı panele mi açılacaksınız?" (paza
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-20 12:44 | STORY | Haberciye ipucu: Tanıtım yazısını haber gibi mi yayınlıyorsunuz? | gorseller/2026-12-20/hikaye-ipucu-sponsorlu-haber.jpg | 18479375548184892 |
-| 2026-12-20 20:00 | STORY | Kampanya: Yarın sabah yine aynı panele mi açılacaksınız? | gorseller/2026-12-20/hikaye-kampanya-pazartesi.jpg | (20:00'de Windsor.ai ile yayınlanacak) |
+| 2026-12-20 20:00 | STORY | Kampanya: Yarın sabah yine aynı panele mi açılacaksınız? | gorseller/2026-12-20/hikaye-kampanya-pazartesi.jpg | 18127703026819658 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-20, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-20.md): @adiyamanisikhaber, @adiyamanhaber, @haberadiyaman.com.tr, @adiyamanguncelhaber, @isikgazetesi02, @bilecik_haber, @bilecikhaberleri11, @gazetesiyarin, @bilecikanlikhaber, @bilecikolayhaber, @karaman.haberleri, @kgrthabercom, @karamanajans, @karamanolay, @larendehaber, @kirikkalehaber, @kalehaber, @kirikkale24haber, @gundem71com, @kirikkaleajans, @yalovahaberi, @yalova_gazetesi, @yalovagunceltv, @yalova_hayat, @yalovaserit, @cankirihabernet, @cankiri_haber18, @cankiripostasi, @cankiriyenigun, @cankiri_duysun
