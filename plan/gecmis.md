@@ -290,3 +290,15 @@ Analitik (Metricool 12–19.12): Reels izlenme 13 (12.12), 116 (13.12); 14–19.
 |---|---|---|---|---|
 | 2026-12-20 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Bölünmüş ekran: Aynı olay, iki site — kendi sitenizle yarışıyorsunuz (benzer haber uyarısı) | sablon/v19.html → videos/teleks-kendi-sitenizle-yarisiyorsunuz.mp4 · müzik önerisi: gerilim→house/3/44 | — |
 | 2026-12-20 16:00 | STORY | Soru: "Gün içinde gelişen bir olayda ne yapıyorsunuz?" (A–D) | gorseller/2026-12-20/hikaye-soru-benzer-haber.jpg | (16:00'da yayınlanacak) |
+
+## 2026-12-20 (öğle görevi, pazar — karusel yok, Windsor.ai ile anında yayın)
+Konular: hikâye ipucu **"Tanıtım yazısını haber gibi mi yayınlıyorsunuz?"** (başlık üstünde TANITIM etiketi, firma linkine rel="sponsored" [Google ücretli link işaretleme], haber akışında haber kılığında durmasın, BİK teknik kurallarında reklam işaretleme — ayrıntı tebliğde; Teleks: "Tanıtım" kategorisi okura etiket gösterir, Google'a sponsorlu bildirir, Haberler site haritasına girmez — plan/ozellikler.md).
+Kampanya hikâyesi: "Yarın sabah yine aynı panele mi açılacaksınız?" (pazar akşamı / yeni hafta açısı) — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01KrhRf3nRoKS4UBBpF7CtYv.
+Üretim: sablon/gorsel_2026_12_20_ogle.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-20 12:44 | STORY | Haberciye ipucu: Tanıtım yazısını haber gibi mi yayınlıyorsunuz? | gorseller/2026-12-20/hikaye-ipucu-sponsorlu-haber.jpg | 18479375548184892 |
+| 2026-12-20 20:00 | STORY | Kampanya: Yarın sabah yine aynı panele mi açılacaksınız? | gorseller/2026-12-20/hikaye-kampanya-pazartesi.jpg | (20:00'de Windsor.ai ile yayınlanacak) |
+
+Etkileşim listesi (2026-12-20, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-20.md): @adiyamanisikhaber, @adiyamanhaber, @haberadiyaman.com.tr, @adiyamanguncelhaber, @isikgazetesi02, @bilecik_haber, @bilecikhaberleri11, @gazetesiyarin, @bilecikanlikhaber, @bilecikolayhaber, @karaman.haberleri, @kgrthabercom, @karamanajans, @karamanolay, @larendehaber, @kirikkalehaber, @kalehaber, @kirikkale24haber, @gundem71com, @kirikkaleajans, @yalovahaberi, @yalova_gazetesi, @yalovagunceltv, @yalova_hayat, @yalovaserit, @cankirihabernet, @cankiri_haber18, @cankiripostasi, @cankiriyenigun, @cankiri_duysun
