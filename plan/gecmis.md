@@ -289,7 +289,7 @@ Analitik (Metricool 12–19.12): Reels izlenme 13 (12.12), 116 (13.12); 14–19.
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-20 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Bölünmüş ekran: Aynı olay, iki site — kendi sitenizle yarışıyorsunuz (benzer haber uyarısı) | sablon/v19.html → videos/teleks-kendi-sitenizle-yarisiyorsunuz.mp4 · müzik önerisi: gerilim→house/3/44 | — |
-| 2026-12-20 16:00 | STORY | Soru: "Gün içinde gelişen bir olayda ne yapıyorsunuz?" (A–D) | gorseller/2026-12-20/hikaye-soru-benzer-haber.jpg | (16:00'da yayınlanacak) |
+| 2026-12-20 16:00 | STORY | Soru: "Gün içinde gelişen bir olayda ne yapıyorsunuz?" (A–D) | gorseller/2026-12-20/hikaye-soru-benzer-haber.jpg | YAYINLANMADI — 16:00 yayını otomatik onayda engellendi, Oğuzhan onayı bekleniyor |
 
 ## 2026-12-20 (öğle görevi, pazar — karusel yok, Windsor.ai ile anında yayın)
 Konular: hikâye ipucu **"Tanıtım yazısını haber gibi mi yayınlıyorsunuz?"** (başlık üstünde TANITIM etiketi, firma linkine rel="sponsored" [Google ücretli link işaretleme], haber akışında haber kılığında durmasın, BİK teknik kurallarında reklam işaretleme — ayrıntı tebliğde; Teleks: "Tanıtım" kategorisi okura etiket gösterir, Google'a sponsorlu bildirir, Haberler site haritasına girmez — plan/ozellikler.md).
