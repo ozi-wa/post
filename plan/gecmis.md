@@ -313,7 +313,7 @@ Analitik (Metricool 13–20.12): Reels izlenme 122 (13.12), sonrasında Reels yo
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-21 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~29 sn) | Akşam bülteni parodisi: Bu haberi kim yazdı? — yazar profil sayfası / Google güven sinyalleri | sablon/v20.html → videos/teleks-bu-haberi-kim-yazdi.mp4 · müzik önerisi: haber→piyano/1/62 | — |
-| 2026-12-21 16:00 | STORY | Soru: "Sitenizde haberler kimin imzasıyla yayınlanıyor?" (A–D) | gorseller/2026-12-21/hikaye-soru-yazar-imzasi.jpg | (16:00'da send_later ile yayınlanacak) |
+| 2026-12-21 16:00 | STORY | Soru: "Sitenizde haberler kimin imzasıyla yayınlanıyor?" (A–D) | gorseller/2026-12-21/hikaye-soru-yazar-imzasi.jpg | YAYINLANMADI — 16:00 yayını otomatik onayda engellendi, Oğuzhan onayı bekleniyor |
 
 ## 2026-12-21 (öğle görevi, Windsor.ai ile anında yayın)
 Konular: konu havuzu Q / #4 — karusel **"1 Ocak'tan itibaren BİK sitenize farklı bakacak — 6 madde"** (Haberciye ipucu; yalnızca rapordaki kaynaklar: yenibakishaber.com 9.11.2026 kılavuzları [data-bik-reklam, "mahreç" yerine "kaynak", articleAuthor/articleSection, kategori adresleri + site haritası İLANBİS'e] ve 24saatgazetesi.com 27.11.2026 [okur bazlı trafik 20/40 sn, otomatik içerik özgün sayılmaz — yürürlük Resmî Gazete'ye bağlı]; Teleks yalnızca son karede: BİK 2027 için reklam alanları, künye, site haritası ve kategori adresleri panelde hazır — ozellikler v1.0.10) ve hikâye ipucu **"Okur habere tıkladı: Sayfa bulunamadı"** (404'ün 4 kaynağı, Search Console → Sayfalar → Bulunamadı (404); Teleks: link değişse de link kaybı yaşamıyorsunuz, 404 listesi panelde tek tıkla temizlenir).
