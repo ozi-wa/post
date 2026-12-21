@@ -314,3 +314,16 @@ Analitik (Metricool 13–20.12): Reels izlenme 122 (13.12), sonrasında Reels yo
 |---|---|---|---|---|
 | 2026-12-21 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~29 sn) | Akşam bülteni parodisi: Bu haberi kim yazdı? — yazar profil sayfası / Google güven sinyalleri | sablon/v20.html → videos/teleks-bu-haberi-kim-yazdi.mp4 · müzik önerisi: haber→piyano/1/62 | — |
 | 2026-12-21 16:00 | STORY | Soru: "Sitenizde haberler kimin imzasıyla yayınlanıyor?" (A–D) | gorseller/2026-12-21/hikaye-soru-yazar-imzasi.jpg | (16:00'da send_later ile yayınlanacak) |
+
+## 2026-12-21 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: konu havuzu Q / #4 — karusel **"1 Ocak'tan itibaren BİK sitenize farklı bakacak — 6 madde"** (Haberciye ipucu; yalnızca rapordaki kaynaklar: yenibakishaber.com 9.11.2026 kılavuzları [data-bik-reklam, "mahreç" yerine "kaynak", articleAuthor/articleSection, kategori adresleri + site haritası İLANBİS'e] ve 24saatgazetesi.com 27.11.2026 [okur bazlı trafik 20/40 sn, otomatik içerik özgün sayılmaz — yürürlük Resmî Gazete'ye bağlı]; Teleks yalnızca son karede: BİK 2027 için reklam alanları, künye, site haritası ve kategori adresleri panelde hazır — ozellikler v1.0.10) ve hikâye ipucu **"Okur habere tıkladı: Sayfa bulunamadı"** (404'ün 4 kaynağı, Search Console → Sayfalar → Bulunamadı (404); Teleks: link değişse de link kaybı yaşamıyorsunuz, 404 listesi panelde tek tıkla temizlenir).
+Kampanya hikâyesi: "Riski biz alıyoruz." — demo değil, kendi haberlerinizle; taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01P8nugKx8DfTYzsXSe2QMbx.
+Üretim: sablon/gorsel_2026_12_21_ogle.py. İlk yorum id: 18115366423906559.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-21 12:44 | POST (karusel 7 kare) | Haberciye ipucu: 1 Ocak'tan itibaren BİK'te 6 madde | gorseller/2026-12-21/karusel-bik-2027-1..7.jpg | 18136207495844011 |
+| 2026-12-21 12:44 | STORY | Haberciye ipucu: Okur habere tıkladı, "Sayfa bulunamadı" (404) | gorseller/2026-12-21/hikaye-ipucu-404.jpg | 18066866372565186 |
+| 2026-12-21 20:00 | STORY | Kampanya: Riski biz alıyoruz (hikaye-kampanya-risk) | gorseller/2026-12-21/hikaye-kampanya-risk.jpg | (20:00'de send_later ile yayınlanacak) |
+
+Etkileşim listesi (2026-12-21, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-21.md): @igdirhabernet, @igdir_sondakika, @guvengazete, @igdir_havadis, @igdirdogusgazetesi, @tatvanhaber, @bitlistatvandh, @sehrisiirt, @siirthabergunlugu, @siirtpusulahaber, @medyasiirt, @siirtduysun, @bingolgazetesi, @bingolsonhaber, @capakcurgazetesi, @bingolhaber, @bingolaktuel, @haber29com, @gumushaneolay, @kiratimhabergazetesi, @mardinlifegazetesi, @mazidaghbr, @bayburthabercom, @bayburt_gazetesi, @bayburtmanset, @kilisgazetesi79, @serhatkilisgazetesi, @kilisgundemhaber, @ardahanhabergazetesi, @ardahanhaberleri
