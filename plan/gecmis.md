@@ -327,3 +327,16 @@ Kampanya hikâyesi: "Riski biz alıyoruz." — demo değil, kendi haberlerinizle
 | 2026-12-21 20:00 | STORY | Kampanya: Riski biz alıyoruz (hikaye-kampanya-risk) | gorseller/2026-12-21/hikaye-kampanya-risk.jpg | (20:00'de send_later ile yayınlanacak) |
 
 Etkileşim listesi (2026-12-21, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-21.md): @igdirhabernet, @igdir_sondakika, @guvengazete, @igdir_havadis, @igdirdogusgazetesi, @tatvanhaber, @bitlistatvandh, @sehrisiirt, @siirthabergunlugu, @siirtpusulahaber, @medyasiirt, @siirtduysun, @bingolgazetesi, @bingolsonhaber, @capakcurgazetesi, @bingolhaber, @bingolaktuel, @haber29com, @gumushaneolay, @kiratimhabergazetesi, @mardinlifegazetesi, @mazidaghbr, @bayburthabercom, @bayburt_gazetesi, @bayburtmanset, @kilisgazetesi79, @serhatkilisgazetesi, @kilisgundemhaber, @ardahanhabergazetesi, @ardahanhaberleri
+
+## 2026-12-22 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: konu havuzu #7 / ozellikler #2 — karusel **"Yılların arşivi bu gece nerede duruyor? — yedekte 6 soru"** (Haberciye ipucu; yedek kimin hesabında, siteden ayrı yerde mi, günlük mü, görseller dahil mi, geri yükleme denendi mi, başarısızlıkta uyarı var mı + alan adı/şifreler bonus; rakam yok; Teleks yalnızca son karede: her gün kendi Google Drive'ınıza ay ay zip, yedek alınamazsa panelde uyarı + e-posta — ozellikler v1.0.23) ve hikâye ipucu **"Spotunuz başlığı tekrar mı ediyor?"** (4 kural + "başlığı kapatın" testi; Teleks: yapay zekâ başlık/spot önerir, karar editörde).
+Kampanya hikâyesi: "Siz haber yazın, taşımayı biz yapalım." — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01FuSJ2eBPE9H1VCzStta5zw.
+Üretim: sablon/gorsel_2026_12_22_ogle.py. İlk yorum id: 18152163364573036.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-22 12:45 | POST (karusel 7 kare) | Haberciye ipucu: Yılların arşivi bu gece nerede duruyor? Yedekte 6 soru | gorseller/2026-12-22/karusel-arsiv-1..7.jpg | 18030342398931879 |
+| 2026-12-22 12:45 | STORY | Haberciye ipucu: Spotunuz başlığı tekrar mı ediyor? | gorseller/2026-12-22/hikaye-ipucu-spot.jpg | 18110224555992447 |
+| 2026-12-22 20:00 | STORY | Kampanya: Siz haber yazın, taşımayı biz yapalım (hikaye-kampanya-tasima) | gorseller/2026-12-22/hikaye-kampanya-tasima.jpg | (20:00'de send_later ile yayınlanacak) |
+
+Etkileşim listesi (2026-12-22, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-22.md): @kasthaber, @kastamonuhaberr37, @37haberler, @haberrizee, @rizetv.haber, @gazeterize, @muskenthaber, @mussonhaber, @mus.haber, @mus_gundem_gazetesi, @tv04net, @agridahaber, @agribasin, @karakosehaber, @agrihaber04, @tutak.haber, @yuksekovahaber, @haberhakkaricom, @yuksekovahalkinsesi, @tunceligundem, @ozgurdersim.gazetesi, @ozgurbolugazete, @boluanahaber, @bolubakishaber, @boluhedef, @boluhavadisgzt, @duzcesonhabergazetesi, @damlagazetesi, @gazeteduzce, @duzcelifegazetesi
