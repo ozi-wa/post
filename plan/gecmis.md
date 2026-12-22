@@ -340,3 +340,15 @@ Kampanya hikâyesi: "Siz haber yazın, taşımayı biz yapalım." — taşınır
 | 2026-12-22 20:00 | STORY | Kampanya: Siz haber yazın, taşımayı biz yapalım (hikaye-kampanya-tasima) | gorseller/2026-12-22/hikaye-kampanya-tasima.jpg | 18118924496125823 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-22, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-22.md): @kasthaber, @kastamonuhaberr37, @37haberler, @haberrizee, @rizetv.haber, @gazeterize, @muskenthaber, @mussonhaber, @mus.haber, @mus_gundem_gazetesi, @tv04net, @agridahaber, @agribasin, @karakosehaber, @agrihaber04, @tutak.haber, @yuksekovahaber, @haberhakkaricom, @yuksekovahalkinsesi, @tunceligundem, @ozgurdersim.gazetesi, @ozgurbolugazete, @boluanahaber, @bolubakishaber, @boluhedef, @boluhavadisgzt, @duzcesonhabergazetesi, @damlagazetesi, @gazeteduzce, @duzcelifegazetesi
+
+## 2026-12-22 akşam görevi → 23 Aralık içerikleri
+Format: **"Rakibiniz izlemesin"** (son formatlar: bülten parodisi, bölünmüş ekran, 3 soru, önce/sonra, Google'ın gözünden). Konu: havuz **P** — BİK yönetmelik değişikliği: yazılım/yapay zekâ ile otomatik üretilen içerik özgün sayılmayacak, zorunlu haber sayısına girmeyebilir (kaynak: 24saatgazetesi.com / politikam.com 27.11.2026; ekranda "Yürürlük Resmî Gazete yayımına bağlı") → "Çözüm yapay zekâyı bırakmak değil: yapay zekâ önersin, editör yazsın" → Teleks: başlık/spot önerisi, yapay zekâ izi göstergesi (AI %20 · İnsan %80 temsilî), son onay editörde → 1 ay kullanın, memnun kalmazsanız ödemeyin. "Temsili" etiketi; rakam/müşteri yok.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v21.html, TB..TI tahmini). Fon önerisi: **gerilim (saat tıkırtısı) → lift'te (Teleks paneli) synthwave çözülme**, key -4, seed 83.
+Hikâye 23.12 16:00 için send_later: trig_017zp6fGUoC8UbRQW4FjY28h. Üretim: sablon/gorsel_2026_12_22_aksam.py.
+v14–v20 için MP3 hâlâ gelmedi → 8 Reels sırada (v21 dahil). 
+Analitik (Metricool 15–22.12): IGEV37 toplam içerik günde 1; Reels yok; takipçi değişimi 0. Windsor (8–22.12): en iyi giden hâlâ **13.12 POV Reels 18123816701098980 — 116 izlenme / 98 erişim**, 09.12 Reels 18173438065465240 (115/99), 17998731624111407 (86/82), Gerçek Taraf 18118017089127831 (88/74). 15–22.12 karuseller 1–2 erişim, 2–11 görüntülenme; kayıt/paylaşım hep 0. Reels'siz 9. gün.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-23 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Rakibiniz izlemesin: 2027'de yapay zekânın yazdığı haber sayılmıyor — yapay zekâ önersin, editör yazsın | sablon/v21.html → videos/teleks-yapay-zeka-sayilmiyor.mp4 · müzik önerisi: gerilim→synthwave/-4/83 | — |
+| 2026-12-23 16:00 | STORY | Soru: "Yapay zekâyı haberde nasıl kullanıyorsunuz?" (A–D) | gorseller/2026-12-23/hikaye-soru-yapay-zeka.jpg | (16:00'da send_later ile yayınlanacak) |
