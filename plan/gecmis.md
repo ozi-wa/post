@@ -337,6 +337,6 @@ Kampanya hikâyesi: "Siz haber yazın, taşımayı biz yapalım." — taşınır
 |---|---|---|---|---|
 | 2026-12-22 12:45 | POST (karusel 7 kare) | Haberciye ipucu: Yılların arşivi bu gece nerede duruyor? Yedekte 6 soru | gorseller/2026-12-22/karusel-arsiv-1..7.jpg | 18030342398931879 |
 | 2026-12-22 12:45 | STORY | Haberciye ipucu: Spotunuz başlığı tekrar mı ediyor? | gorseller/2026-12-22/hikaye-ipucu-spot.jpg | 18110224555992447 |
-| 2026-12-22 20:00 | STORY | Kampanya: Siz haber yazın, taşımayı biz yapalım (hikaye-kampanya-tasima) | gorseller/2026-12-22/hikaye-kampanya-tasima.jpg | (20:00'de send_later ile yayınlanacak) |
+| 2026-12-22 20:00 | STORY | Kampanya: Siz haber yazın, taşımayı biz yapalım (hikaye-kampanya-tasima) | gorseller/2026-12-22/hikaye-kampanya-tasima.jpg | 18118924496125823 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-22, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-22.md): @kasthaber, @kastamonuhaberr37, @37haberler, @haberrizee, @rizetv.haber, @gazeterize, @muskenthaber, @mussonhaber, @mus.haber, @mus_gundem_gazetesi, @tv04net, @agridahaber, @agribasin, @karakosehaber, @agrihaber04, @tutak.haber, @yuksekovahaber, @haberhakkaricom, @yuksekovahalkinsesi, @tunceligundem, @ozgurdersim.gazetesi, @ozgurbolugazete, @boluanahaber, @bolubakishaber, @boluhedef, @boluhavadisgzt, @duzcesonhabergazetesi, @damlagazetesi, @gazeteduzce, @duzcelifegazetesi
