@@ -365,3 +365,15 @@ Kampanya hikâyesi: "Yeni yıla 9 gün. Panel yine aynı mı?" — taşınır/ay
 | 2026-12-23 20:00 | STORY | Kampanya: Yeni yıla 9 gün, panel yine aynı mı? (hikaye-kampanya-9-gun) | gorseller/2026-12-23/hikaye-kampanya-9-gun.jpg | 17929147617451811 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-23, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-23.md): @bizimsivascomtr, @anliksivas, @sivashaberim, @sivasekspres, @sivaspost, @sivasiradegazetesi, @sondakikasivas, @giresun.haberleri, @giresungazete, @giresunileri, @giresun_haberci_gazete, @giresun724haber, @orduhaber, @orduyenidonem, @orduhaber.52, @bolgeson.haber, @zonguldakhaberajansi, @demirmedyailesi, @tempogazetesi67, @pusulagazetesicom, @zonguldakpresscom, @eregli_haber_merkezi, @ereglihaberajansi, @afyonhabercom, @afyonkenthaber, @03haber, @sandikliulakhaber, @edirnehabergazetesi, @edirnegazetesi, @edirnehabercom
+
+## 2026-12-23 akşam görevi → 24 Aralık içerikleri
+Format: **"Arama motorunun gözünden"** (son formatlar: rakibiniz izlemesin, bülten parodisi, bölünmüş ekran, 3 soru, önce/sonra; Google'ın gözünden en son 16.12). Konu: **ajans haberini olduğu gibi basmak** — arama motoru aynı ajans metnini onlarca sitede okuyor, hepsini göstermiyor, birini seçiyor; sizinki: yeni bilgi yok, yerel ayrıntı yok, yazar "admin" → BİK de aktarmayı sınırlıyor (RG 19.12.2026, oran yazılmadı, "BİK duyurusuna bakın") → şehrin diğer sitesi kendi fotoğrafı + yetkilinin sözünü ekledi, "onunkini gösterdim" → Teleks: Haberlerin konumu (şehrinizde geçen haber) + yazar gerçek kişi olarak bildirilir (ozellikler.md, Google/SEO; Reels'te ilk kez) → 1 ay kullanın, memnun kalmazsanız ödemeyin. "Temsili" etiketi; Google adı/logosu ekranda yok ("arama motoru"), rakam/sıralama vaadi yok.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v22.html, TB..TI tahmini). Fon önerisi: **piyano (sakin, gözlemci) → lift'te (Teleks) house çözülme**, key 2, seed 71.
+Hikâye 24.12 16:00 için send_later: trig_01WiPEXwu3E6Rqfp8eeAiGWP. Üretim: sablon/gorsel_2026_12_23_aksam.py.
+v14–v21 için MP3 hâlâ gelmedi → 9 Reels sırada (v22 dahil). Reels'siz 10. gün.
+Analitik (Metricool 16–23.12): IGEV37 toplam içerik günde 1; IGEV43/23/25 23.12 için 0, diğer günler boş; takipçi (IGEV01) 1. Windsor (9–23.12): en iyi giden hâlâ **13.12 POV Reels 18123816701098980 — 116 izlenme / 98 erişim**, 09.12 Reels 18173438065465240 (115/99), 17998731624111407 (86/82), Gerçek Taraf 18118017089127831 (88/74). 15–23.12 karuseller 0–2 erişim; kayıt/paylaşım hep 0.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-24 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~31 sn) | Arama motorunun gözünden: Aynı ajans haberi, onlarca site — "Onunkini gösterdim" (yerel konum + yazar) | sablon/v22.html → videos/teleks-onunkini-gosterdim-ajans.mp4 · müzik önerisi: piyano→house/2/71 | — |
+| 2026-12-24 16:00 | STORY | Soru: "Ajans haberi geldi. Siz ne yapıyorsunuz?" (A–D) | gorseller/2026-12-24/hikaye-soru-ajans-haberi.jpg | (16:00'da send_later ile yayınlanacak) |
