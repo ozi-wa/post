@@ -362,6 +362,6 @@ Kampanya hikâyesi: "Yeni yıla 9 gün. Panel yine aynı mı?" — taşınır/ay
 |---|---|---|---|---|
 | 2026-12-23 12:45 | POST (karusel 7 kare) | Haberciye ipucu: Başka siteden haber mi alıyorsunuz? Yeni kural %10 ve %30 | gorseller/2026-12-23/karusel-aktarim-1..7.jpg | 17972478258216451 |
 | 2026-12-23 12:45 | STORY | Haberciye ipucu: Haber fotoğrafının altına ne yazıyorsunuz? | gorseller/2026-12-23/hikaye-ipucu-fotograf-alti.jpg | 18083318393762320 |
-| 2026-12-23 20:00 | STORY | Kampanya: Yeni yıla 9 gün, panel yine aynı mı? (hikaye-kampanya-9-gun) | gorseller/2026-12-23/hikaye-kampanya-9-gun.jpg | (20:00'de send_later ile yayınlanacak) |
+| 2026-12-23 20:00 | STORY | Kampanya: Yeni yıla 9 gün, panel yine aynı mı? (hikaye-kampanya-9-gun) | gorseller/2026-12-23/hikaye-kampanya-9-gun.jpg | 17929147617451811 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-23, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-23.md): @bizimsivascomtr, @anliksivas, @sivashaberim, @sivasekspres, @sivaspost, @sivasiradegazetesi, @sondakikasivas, @giresun.haberleri, @giresungazete, @giresunileri, @giresun_haberci_gazete, @giresun724haber, @orduhaber, @orduyenidonem, @orduhaber.52, @bolgeson.haber, @zonguldakhaberajansi, @demirmedyailesi, @tempogazetesi67, @pusulagazetesicom, @zonguldakpresscom, @eregli_haber_merkezi, @ereglihaberajansi, @afyonhabercom, @afyonkenthaber, @03haber, @sandikliulakhaber, @edirnehabergazetesi, @edirnegazetesi, @edirnehabercom
