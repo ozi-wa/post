@@ -352,3 +352,16 @@ Analitik (Metricool 15–22.12): IGEV37 toplam içerik günde 1; Reels yok; taki
 |---|---|---|---|---|
 | 2026-12-23 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Rakibiniz izlemesin: 2027'de yapay zekânın yazdığı haber sayılmıyor — yapay zekâ önersin, editör yazsın | sablon/v21.html → videos/teleks-yapay-zeka-sayilmiyor.mp4 · müzik önerisi: gerilim→synthwave/-4/83 | — |
 | 2026-12-23 16:00 | STORY | Soru: "Yapay zekâyı haberde nasıl kullanıyorsunuz?" (A–D) | gorseller/2026-12-23/hikaye-soru-yapay-zeka.jpg | (16:00'da send_later ile yayınlanacak) |
+
+## 2026-12-23 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: konu havuzu **V** — karusel **"Başka siteden haber mi alıyorsunuz? Yeni kural: %10 ve %30"** (Haberciye ipucu; Resmî İlan ve Reklam Yönetmeliği değişikliği, RG 19.12.2026: başka yayınlardan aktarılan içerik haber sayısının ya da yüzölçümünün %10'unu geçemez, aktarılan her haber/köşe yazısının en fazla %30'u, yayının adı açıkça yazılmalı, emek katılmamış aktarım/otomatik üretim özgün sayılmaz — kaynak: alomaliye.com 19.12, habergazetesi.com.tr; ajans haberlerinin %10'a dahil olup olmadığı kaynaklarda açık değil → karede "BİK'ten teyit edin" notu; kendiniz sayın şablonu, rakam yok; özgünleştirmenin 4 yolu; Teleks yalnızca son karede: yapay zekâ izi göstergesi kendi bilgi/alıntı/yerel ayrıntı eklemeyi hatırlatır, son onay editörde) ve hikâye ipucu **"Haber fotoğrafının altına ne yazıyorsunuz?"** (başlığı tekrar etme, kim/nerede/ne zaman, fotoğrafçı/ajans adı, alt metin; Teleks: görsel dosya adı başlıktan üretilir).
+Kampanya hikâyesi: "Yeni yıla 9 gün. Panel yine aynı mı?" — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01FsnJWFDHaFXtQD1EQMoDHR.
+Üretim: sablon/gorsel_2026_12_23_ogle.py. İlk yorum id: 17939560164146472.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-23 12:45 | POST (karusel 7 kare) | Haberciye ipucu: Başka siteden haber mi alıyorsunuz? Yeni kural %10 ve %30 | gorseller/2026-12-23/karusel-aktarim-1..7.jpg | 17972478258216451 |
+| 2026-12-23 12:45 | STORY | Haberciye ipucu: Haber fotoğrafının altına ne yazıyorsunuz? | gorseller/2026-12-23/hikaye-ipucu-fotograf-alti.jpg | 18083318393762320 |
+| 2026-12-23 20:00 | STORY | Kampanya: Yeni yıla 9 gün, panel yine aynı mı? (hikaye-kampanya-9-gun) | gorseller/2026-12-23/hikaye-kampanya-9-gun.jpg | (20:00'de send_later ile yayınlanacak) |
+
+Etkileşim listesi (2026-12-23, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-23.md): @bizimsivascomtr, @anliksivas, @sivashaberim, @sivasekspres, @sivaspost, @sivasiradegazetesi, @sondakikasivas, @giresun.haberleri, @giresungazete, @giresunileri, @giresun_haberci_gazete, @giresun724haber, @orduhaber, @orduyenidonem, @orduhaber.52, @bolgeson.haber, @zonguldakhaberajansi, @demirmedyailesi, @tempogazetesi67, @pusulagazetesicom, @zonguldakpresscom, @eregli_haber_merkezi, @ereglihaberajansi, @afyonhabercom, @afyonkenthaber, @03haber, @sandikliulakhaber, @edirnehabergazetesi, @edirnegazetesi, @edirnehabercom
