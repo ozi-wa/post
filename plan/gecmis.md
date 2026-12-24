@@ -388,6 +388,6 @@ Kampanya hikâyesi: "2027'nin ilk haberini yeni panelden girin. Taşımayı tati
 |---|---|---|---|---|
 | 2026-12-24 12:46 | POST (karusel 8 kare) | Haberciye ipucu: 31 Aralık gecesi siteniz kimin elinde? Yılbaşı nöbetinde 6 hazırlık | gorseller/2026-12-24/karusel-yilbasi-1..8.jpg | 18211797052373483 (kopya: 18028562762710792, 12:49 — silinmesi Oğuzhan onayında) |
 | 2026-12-24 12:47 | STORY | Haberciye ipucu: 2026'da en çok ne okundu? Veriyle yazın | gorseller/2026-12-24/hikaye-ipucu-yil-sonu.jpg | 17916431541306730 |
-| 2026-12-24 20:00 | STORY | Kampanya: 2027'nin ilk haberini yeni panelden girin (hikaye-kampanya-ocak) | gorseller/2026-12-24/hikaye-kampanya-ocak.jpg | (20:00'de send_later ile yayınlanacak) |
+| 2026-12-24 20:00 | STORY | Kampanya: 2027'nin ilk haberini yeni panelden girin (hikaye-kampanya-ocak) | gorseller/2026-12-24/hikaye-kampanya-ocak.jpg | 18082959680432263 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-24, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-24.md): @sakaryahabercom, @habersakaryacom, @sakaryahaberlericom, @yenisakaryahaber, @kocaeli.koz, @bugunkocaeli, @ilkekocaeli, @kocaelihakimiyet, @samsunhabercom, @samsunkenthaber, @haber1919com, @gaziantep27gazetesi, @ilkhabermedya, @gaziantepsabahgazetesi, @cizresondakikahaber, @cizre_haberr, @cizre_haber_ajansi, @edremitsonhaber, @bandirmacomtr, @balikesirhaberci, @eskisehirhabercom, @sonhaber_gzt, @eskisehirekspresnet, @tarsushaber, @tarsusgazetesi, @tarsusanlikhaber, @inegolyerelhaber, @inegolokurgazetesi, @bursagazetesi, @bursatarafsiz
