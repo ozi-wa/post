@@ -381,12 +381,12 @@ Analitik (Metricool 16–23.12): IGEV37 toplam içerik günde 1; IGEV43/23/25 23
 ## 2026-12-24 (öğle görevi, Windsor.ai ile anında yayın)
 Konular: yıl sonu (zamanlı, rakamsız) — karusel **"31 Aralık gecesi saat 23:50. Siteniz kimin elinde? Yılbaşı nöbetinde 6 hazırlık"** (Haberciye ipucu, 8 kare: derlemeyi bugünden yaz/planla + ay ay şablon, nöbetçiyi ismen belirle, herkes kendi hesabıyla, son dakika kalıbı, 1 Ocak manşeti, yenileme tarihleri + yedek, 5 dakikalık kontrol listesi; Teleks yalnızca son karede: planlı yayın, manşet kilitleme, her gün Drive yedeği — ozellikler) ve hikâye ipucu **"2026'da en çok ne okundu? Tahminle değil, veriyle yazın"** (Search Console → Performans → son 12 ay → Sayfalar; ay ay dağıt, bağlantı ver, 31 Aralık sabahına planla).
 Kampanya hikâyesi: "2027'nin ilk haberini yeni panelden girin. Taşımayı tatilde biz yapalım." — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_0134daJXCNMvaLhrRRiS6j2n.
-**Karusel YAYINLANAMADI (12:47 ve 12:49):** Instagram "Application request limit reached" (hikâye aynı anda yayınlandı). 16:30'da yeniden deneme için send_later: trig_01VHG5jnFawdQrYLzZpaR12Y (ilk yorum sorusu da o zaman yazılacak).
+**Karusel uyarısı:** 12:46 ve 12:49 denemelerinde Windsor "Application request limit reached" hatası döndü ama 16:30 kontrolünde (get_data) İKİ denemenin de yayınlandığı görüldü → aynı karusel iki kez yayında: 18211797052373483 (12:46, asıl) ve 18028562762710792 (12:49, kopya). Kopyanın silinmesi Oğuzhan'ın onayına bırakıldı. **Ders: Windsor hata verse bile yeniden denemeden önce get_data ile medyayı kontrol et.** İlk yorum (asıl gönderiye) id: 18653756836065291.
 Üretim: sablon/gorsel_2026_12_24_ogle.py.
 
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
-| 2026-12-24 (16:30 yeniden denenecek) | POST (karusel 8 kare) | Haberciye ipucu: 31 Aralık gecesi siteniz kimin elinde? Yılbaşı nöbetinde 6 hazırlık | gorseller/2026-12-24/karusel-yilbasi-1..8.jpg | — (istek sınırı) |
+| 2026-12-24 12:46 | POST (karusel 8 kare) | Haberciye ipucu: 31 Aralık gecesi siteniz kimin elinde? Yılbaşı nöbetinde 6 hazırlık | gorseller/2026-12-24/karusel-yilbasi-1..8.jpg | 18211797052373483 (kopya: 18028562762710792, 12:49 — silinmesi Oğuzhan onayında) |
 | 2026-12-24 12:47 | STORY | Haberciye ipucu: 2026'da en çok ne okundu? Veriyle yazın | gorseller/2026-12-24/hikaye-ipucu-yil-sonu.jpg | 17916431541306730 |
 | 2026-12-24 20:00 | STORY | Kampanya: 2027'nin ilk haberini yeni panelden girin (hikaye-kampanya-ocak) | gorseller/2026-12-24/hikaye-kampanya-ocak.jpg | (20:00'de send_later ile yayınlanacak) |
 
