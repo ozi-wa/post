@@ -376,7 +376,7 @@ Analitik (Metricool 16–23.12): IGEV37 toplam içerik günde 1; IGEV43/23/25 23
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-24 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~31 sn) | Arama motorunun gözünden: Aynı ajans haberi, onlarca site — "Onunkini gösterdim" (yerel konum + yazar) | sablon/v22.html → videos/teleks-onunkini-gosterdim-ajans.mp4 · müzik önerisi: piyano→house/2/71 | — |
-| 2026-12-24 16:00 | STORY | Soru: "Ajans haberi geldi. Siz ne yapıyorsunuz?" (A–D) | gorseller/2026-12-24/hikaye-soru-ajans-haberi.jpg | (16:00'da send_later ile yayınlanacak) |
+| 2026-12-24 16:00 | STORY | Soru: "Ajans haberi geldi. Siz ne yapıyorsunuz?" (A–D) | gorseller/2026-12-24/hikaye-soru-ajans-haberi.jpg | 18462787132120577 (Windsor.ai, 16:00) |
 
 ## 2026-12-24 (öğle görevi, Windsor.ai ile anında yayın)
 Konular: yıl sonu (zamanlı, rakamsız) — karusel **"31 Aralık gecesi saat 23:50. Siteniz kimin elinde? Yılbaşı nöbetinde 6 hazırlık"** (Haberciye ipucu, 8 kare: derlemeyi bugünden yaz/planla + ay ay şablon, nöbetçiyi ismen belirle, herkes kendi hesabıyla, son dakika kalıbı, 1 Ocak manşeti, yenileme tarihleri + yedek, 5 dakikalık kontrol listesi; Teleks yalnızca son karede: planlı yayın, manşet kilitleme, her gün Drive yedeği — ozellikler) ve hikâye ipucu **"2026'da en çok ne okundu? Tahminle değil, veriyle yazın"** (Search Console → Performans → son 12 ay → Sayfalar; ay ay dağıt, bağlantı ver, 31 Aralık sabahına planla).
