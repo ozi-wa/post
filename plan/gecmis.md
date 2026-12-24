@@ -391,3 +391,15 @@ Kampanya hikâyesi: "2027'nin ilk haberini yeni panelden girin. Taşımayı tati
 | 2026-12-24 20:00 | STORY | Kampanya: 2027'nin ilk haberini yeni panelden girin (hikaye-kampanya-ocak) | gorseller/2026-12-24/hikaye-kampanya-ocak.jpg | 18082959680432263 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-24, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-24.md): @sakaryahabercom, @habersakaryacom, @sakaryahaberlericom, @yenisakaryahaber, @kocaeli.koz, @bugunkocaeli, @ilkekocaeli, @kocaelihakimiyet, @samsunhabercom, @samsunkenthaber, @haber1919com, @gaziantep27gazetesi, @ilkhabermedya, @gaziantepsabahgazetesi, @cizresondakikahaber, @cizre_haberr, @cizre_haber_ajansi, @edremitsonhaber, @bandirmacomtr, @balikesirhaberci, @eskisehirhabercom, @sonhaber_gzt, @eskisehirekspresnet, @tarsushaber, @tarsusgazetesi, @tarsusanlikhaber, @inegolyerelhaber, @inegolokurgazetesi, @bursagazetesi, @bursatarafsiz
+
+## 2026-12-24 akşam görevi → 25 Aralık içerikleri
+Format: **önce/sonra** (son formatlar: arama motorunun gözünden, rakibiniz izlemesin, bülten parodisi, bölünmüş ekran, 3 soru; önce/sonra en son 18.12). Konu: havuz **#5 "Site taşırken link kaybı"** (Reels olarak ilk kez) — ÖNCE: yıllardır aynı panel (yavaş, yamalı, her ay bir sorun), değiştirmeniz lazım ama korku: "Taşırsam Google'daki yıllarım gider" → korkulan senaryo: eski haber 404, arşiv sıfırdan başlar → "Bu korku haklı. Ama yanlış taşımada." SONRA: Teleks'e geçerken haberler/görseller/yazarlar/kategoriler taşınır, eski link açılır → "Link kaybı asla yaşamıyorsunuz." → taşımayı biz yapıyoruz, 1 ay kullanın, memnun kalmazsanız ödemeyin. "Yönlendirme" kelimesi YOK; "Temsili" etiketi; rakam/müşteri/sıralama vaadi yok, logo yok.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v23.html, TB..TI tahmini). Fon önerisi: **gizem (dron, saat; korku kısmı) → SONRA'da (flash) marimba sıcak çözülme**, key -2, seed 47.
+Hikâye 25.12 16:00 için send_later: trig_01TWE33VAm37vYqYpNGZUyap. Üretim: sablon/gorsel_2026_12_24_aksam.py.
+v14–v22 için MP3 hâlâ gelmedi → 10 Reels sırada (v23 dahil). Reels'siz 11. gün.
+Analitik (Metricool 17–24.12): IGEV37 toplam içerik günde 1; IGEV43/23/25 24.12 için 0, diğer günler boş; takipçi (IGEV01) 1. Windsor (8–24.12): en iyi giden hâlâ **13.12 POV Reels 18123816701098980 — 116 izlenme / 98 erişim**, 09.12 Reels 18173438065465240 (115/99). 15–23.12 karuseller 1–4 izlenme, 1–2 erişim; 24.12 karusel (ikisi de) 0. Kayıt/paylaşım hep 0.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-25 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~29 sn) | Önce/sonra: "Taşırsam Google'daki yıllarım gider" — link kaybı asla yaşamıyorsunuz | sablon/v23.html → videos/teleks-tasima-korkusu.mp4 · müzik önerisi: gizem→marimba/-2/47 | — |
+| 2026-12-25 16:00 | STORY | Soru: "Paneli neden hâlâ değiştirmediniz?" (A–D) | gorseller/2026-12-25/hikaye-soru-panel-degistirme.jpg | (16:00'da send_later ile yayınlanacak) |
