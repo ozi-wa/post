@@ -417,3 +417,15 @@ Karusel: Windsor yine "Application request limit reached" döndü ama get_data k
 | 2026-12-25 20:00 | STORY | Kampanya: 2027'ye 7 gün var, paneli yine ertelemeyin (hikaye-kampanya-7-gun) | gorseller/2026-12-25/hikaye-kampanya-7-gun.jpg | 18005954798816735 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-25, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-25.md): @alanyahaber, @alanyakenthaber, @alanya_haber, @alanya_ajans, @alanyaburadayiz, @alanya.gazetesi, @alanyahabercom, @gazetealanya, @alanya.sondakika.haberleri, @manavgatsondakikahaber, @manavgathabermerkezi, @turgutlumansetgazetesi, @nazilligundem, @kusadasi_haber_ajansi, @kusadasihaber, @kusadasihaber.com.tr, @bodrumsonsoz, @bodrumhaber, @bodrumkalehaber, @marmarisgazetesi, @yerelguchaber, @haber.odemis, @gazeteulus, @gebzehaberler, @gebzesicakhaber, @gebzeilkhaber, @ayvalikburda, @ayvalk_sozcu, @habersilifke, @silifke.haber
+
+## 2026-12-25 akşam görevi → 26 Aralık içerikleri
+Format: **"3 soru"** (son formatlar: önce/sonra, arama motorunun gözünden, rakibiniz izlemesin, bülten parodisi, bölünmüş ekran; 3 soru en son 19.12). Konu: **yılbaşı gecesi son dakika** — yapay zekâ bağlayıcısı (telefondan, sohbetle haber: "Haberi yaz, bu görseli koy, yayınla"; ekranda "yeni" etiketi) + otomatik sosyal paylaşım (Instagram/Facebook/Threads; ozellikler.md). 1) 00.05'te son dakika düştü, haberi kim giriyor? 2) Bilgisayar başında değilse telefondan kaç dakikada yayında? 3) Sosyal medyaya kim atacak? → "Birine bile bilmiyorum dediyseniz, yeni yılın ilk haberi şehrin diğer sitesinden çıkar." → 1 ay kullanın, memnun kalmazsanız ödemeyin. "Temsili" etiketi; platform logosu yok (yalnızca yazı), rakam/müşteri yok.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v24.html, TB..TH tahmini). Fon önerisi: **trap (gece, hızlı) → lift'te (Teleks) lofi sıcak çözülme**, key 4, seed 36.
+Hikâye 26.12 16:00 için send_later: trig_01QbyjMCNv3WuZnhZNqH2g9g (konu havuzu Z5 anketi). Üretim: sablon/gorsel_2026_12_25_aksam.py.
+v14–v23 için MP3 hâlâ gelmedi → 11 Reels sırada (v24 dahil). Reels'siz 12. gün.
+Analitik (Metricool 18–25.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV43/23/25 25.12 için 0, diğer günler boş; takipçi (IGEV01) 1. Windsor (5–25.12): en iyi giden hâlâ **13.12 POV Reels 18123816701098980 — 116 izlenme / 98 erişim**, 09.12 Reels 18173438065465240 (115/99). 15–25.12 karuseller 1–11 izlenme, 1–2 erişim (21–25.12: 1–4 izlenme, 1 erişim). Kayıt/paylaşım hep 0.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-26 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~31 sn) | 3 soru: Yılbaşı gecesi son dakika düştü, haberi kim giriyor? (yapay zekâ bağlayıcısı + otomatik sosyal paylaşım) | sablon/v24.html → videos/teleks-yilbasi-son-dakika.mp4 · müzik önerisi: trap→lofi/4/36 | — |
+| 2026-12-26 16:00 | STORY | Anket: "2026'da sitenizi en çok ne yordu?" (A–D) | gorseller/2026-12-26/hikaye-anket-2026-ne-yordu.jpg | (16:00'da send_later ile yayınlanacak) |
