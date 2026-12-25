@@ -402,7 +402,7 @@ Analitik (Metricool 17–24.12): IGEV37 toplam içerik günde 1; IGEV43/23/25 24
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-25 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~29 sn) | Önce/sonra: "Taşırsam Google'daki yıllarım gider" — link kaybı asla yaşamıyorsunuz | sablon/v23.html → videos/teleks-tasima-korkusu.mp4 · müzik önerisi: gizem→marimba/-2/47 | — |
-| 2026-12-25 16:00 | STORY | Soru: "Paneli neden hâlâ değiştirmediniz?" (A–D) | gorseller/2026-12-25/hikaye-soru-panel-degistirme.jpg | (16:00'da send_later ile yayınlanacak) |
+| 2026-12-25 16:00 | STORY | Soru: "Paneli neden hâlâ değiştirmediniz?" (A–D) | gorseller/2026-12-25/hikaye-soru-panel-degistirme.jpg | 18106524023384004 (Windsor.ai, 16:00) |
 
 ## 2026-12-25 (öğle görevi, Windsor.ai ile anında yayın)
 Konular: konu havuzu **Z3** — karusel **"Teklifte 'BİK uyumlu' yazıyor. Peki neye uyumlu? Satıcıya sorulacak 6 soru"** (Haberciye ipucu, 7 kare: data-bik-reklam, "kaynak" alanı, articleAuthor/articleSection, İLANBİS site haritası/kategori adresleri, yapay zekâda son onay editörde [RG 19.12.2026], güncelleme pakete dahil mi [1 Ocak / 1 Temmuz 2027 hükümleri] + "Gösterdi / Söyledi / Ücretli" doldurma tablosu; firma adı/rakam yok; Teleks yalnızca son karede: BİK 2027 için reklam alanları, künye, İLANBİS site haritası ve kategori adresleri panelde hazır — ozellikler v1.0.10) ve hikâye ipucu **"Okur 3 saniyede çıktı, BİK onu saymayabilir"** (konu S'nin ipucu hâli: okur bazlı trafik 20/40 sn, 4 öneri; Teleks: ilgili haber kutuları paragraf aralarına, reklam kodları ilk etkileşimde; "süre ayrıntısı için BİK duyurusuna bakın").
