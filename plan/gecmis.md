@@ -414,6 +414,6 @@ Karusel: Windsor yine "Application request limit reached" döndü ama get_data k
 |---|---|---|---|---|
 | 2026-12-25 12:44 | POST (karusel 7 kare) | Haberciye ipucu: "BİK uyumlu" yazıyor, peki neye uyumlu? Satıcıya 6 soru | gorseller/2026-12-25/karusel-bik-uyumlu-1..7.jpg | 18006778146045545 |
 | 2026-12-25 12:45 | STORY | Haberciye ipucu: Okur 3 saniyede çıktı, BİK onu saymayabilir (20/40 sn) | gorseller/2026-12-25/hikaye-ipucu-okur-20-saniye.jpg | 18090505262563702 |
-| 2026-12-25 20:00 | STORY | Kampanya: 2027'ye 7 gün var, paneli yine ertelemeyin (hikaye-kampanya-7-gun) | gorseller/2026-12-25/hikaye-kampanya-7-gun.jpg | (20:00'de send_later ile yayınlanacak) |
+| 2026-12-25 20:00 | STORY | Kampanya: 2027'ye 7 gün var, paneli yine ertelemeyin (hikaye-kampanya-7-gun) | gorseller/2026-12-25/hikaye-kampanya-7-gun.jpg | 18005954798816735 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-25, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-25.md): @alanyahaber, @alanyakenthaber, @alanya_haber, @alanya_ajans, @alanyaburadayiz, @alanya.gazetesi, @alanyahabercom, @gazetealanya, @alanya.sondakika.haberleri, @manavgatsondakikahaber, @manavgathabermerkezi, @turgutlumansetgazetesi, @nazilligundem, @kusadasi_haber_ajansi, @kusadasihaber, @kusadasihaber.com.tr, @bodrumsonsoz, @bodrumhaber, @bodrumkalehaber, @marmarisgazetesi, @yerelguchaber, @haber.odemis, @gazeteulus, @gebzehaberler, @gebzesicakhaber, @gebzeilkhaber, @ayvalikburda, @ayvalk_sozcu, @habersilifke, @silifke.haber
