@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+/* v24 — "3 soru": Yılbaşı gecesi son dakika düştü. Haberi kim giriyor? (yapay zekâ bağlayıcısı + otomatik sosyal paylaşım) */
+#tems{position:absolute;right:60px;top:70px;font-weight:700;font-size:26px;letter-spacing:4px;opacity:.55}
+#qn{position:absolute;left:60px;top:56px;padding:14px 34px;border-radius:40px;font-weight:900;font-size:40px;letter-spacing:6px;background:#e11d2e}
+#dots{position:absolute;left:0;right:0;top:1720px}#dw{display:flex;justify-content:center;gap:26px}
+#dots i{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.22);display:block}
+#dots i.on{background:#ff2d3f}
+/* A */
+#a0{position:absolute;left:0;right:0;top:330px;text-align:center;font-weight:900;font-size:104px;line-height:1.04;letter-spacing:-3px}
+#a1{position:absolute;left:0;right:0;top:700px;text-align:center;font-weight:900;font-size:330px;line-height:1;letter-spacing:-10px;color:#ff2d3f}
+#a2{position:absolute;left:0;right:0;top:1060px;text-align:center;font-weight:900;font-size:120px;letter-spacing:6px}
+#a3{position:absolute;left:0;right:0;top:1260px;text-align:center;font-weight:700;font-size:54px;opacity:.85}
+.qt{position:absolute;left:70px;right:70px;top:200px;font-weight:900;font-size:76px;line-height:1.08;letter-spacing:-2px}
+/* B saat */
+#clk{position:absolute;left:70px;right:70px;top:640px;height:560px;border-radius:34px;background:#0f1d42;border:5px solid rgba(255,255,255,.16);overflow:hidden}
+#clk .d{position:absolute;left:0;right:0;top:50px;text-align:center;font-weight:800;font-size:44px;letter-spacing:8px;opacity:.75}
+#clk .h{position:absolute;left:0;right:0;top:120px;text-align:center;font-weight:900;font-size:250px;letter-spacing:-6px;line-height:1;font-variant-numeric:tabular-nums}
+#sd{position:absolute;left:0;right:0;bottom:0;height:120px;background:#e11d2e;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:56px;letter-spacing:8px}
+#who{position:absolute;left:0;right:0;top:1290px;text-align:center}
+#who span{display:inline-block;border:10px solid #ff2d3f;color:#ff2d3f;font-weight:900;font-size:120px;letter-spacing:8px;padding:6px 46px;border-radius:24px;transform:rotate(-6deg)}
+/* C telefon */
+#ph{position:absolute;left:250px;width:580px;top:600px;height:1000px;border-radius:70px;background:#f4f6fb;border:16px solid #1c2a52;color:#0b1530;overflow:hidden}
+#ph .tb{height:110px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:36px;border-bottom:4px solid #dfe4ee}
+.st{display:flex;align-items:center;gap:22px;padding:0 36px;height:120px;font-weight:800;font-size:36px;border-bottom:3px solid #e6eaf2}
+.st b{width:54px;height:54px;border-radius:50%;border:6px solid #c3cbdb;flex:none}
+.st.dn b{background:#e11d2e;border-color:#e11d2e}
+#tmr{position:absolute;left:0;right:0;bottom:40px;text-align:center;font-weight:900;font-size:90px;color:#e11d2e;font-variant-numeric:tabular-nums}
+/* D sosyal */
+.sc{position:absolute;left:90px;right:90px;height:190px;border-radius:28px;background:#1c2a52;border:4px solid rgba(255,255,255,.18);padding:0 40px;display:flex;align-items:center;justify-content:space-between}
+.sc .t{font-weight:900;font-size:58px}
+.sc .s{font-weight:800;font-size:38px;color:#ffb3ba}
+#kim{position:absolute;left:0;right:0;top:1330px;text-align:center}
+#kim span{display:inline-block;border:10px solid #ff2d3f;color:#ff2d3f;font-weight:900;font-size:150px;letter-spacing:10px;padding:6px 50px;border-radius:24px;transform:rotate(-8deg)}
+/* E */
+#e1{position:absolute;left:70px;right:70px;top:300px;font-weight:900;font-size:92px;line-height:1.06;letter-spacing:-3px}
+#eq{position:absolute;left:70px;right:70px;top:700px}
+.eqr{display:flex;align-items:center;gap:30px;font-weight:800;font-size:52px;margin-bottom:40px}
+.eqr b{width:90px;height:90px;border-radius:20px;border:6px solid #ff2d3f;color:#ff2d3f;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:64px;flex:none}
+#e2{position:absolute;left:70px;right:70px;top:1180px;font-weight:900;font-size:78px;line-height:1.08;letter-spacing:-2px}
+/* F sohbet */
+#f0{position:absolute;left:0;right:0;top:200px;text-align:center;font-weight:900;font-size:120px;letter-spacing:-3px;color:#2ee57a}
+#f0s{position:absolute;left:0;right:0;top:350px;text-align:center;font-weight:800;font-size:38px;letter-spacing:3px;opacity:.75}
+#ch{position:absolute;left:110px;right:110px;top:470px;height:1000px;border-radius:60px;background:#f4f6fb;border:14px solid #1c2a52;overflow:hidden;color:#0b1530}
+#ch .tb{height:100px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:34px;border-bottom:4px solid #dfe4ee}
+.bu{position:absolute;right:40px;left:150px;top:150px;background:#2962ff;color:#fff;border-radius:40px 40px 8px 40px;padding:34px 38px;font-weight:800;font-size:42px;line-height:1.22}
+.bo{position:absolute;left:40px;right:150px;background:#fff;border:4px solid #dfe4ee;border-radius:40px 40px 40px 8px;padding:30px 36px;font-weight:800;font-size:40px;line-height:1.25}
+.okr{display:flex;align-items:center;gap:16px;margin-top:10px}
+.okr .ck{width:44px;height:44px}
+#f9{position:absolute;left:0;right:0;top:1520px;text-align:center;font-weight:900;font-size:56px;line-height:1.15}
+/* G */
+#g1{position:absolute;left:0;right:0;top:600px;text-align:center;font-weight:900;font-size:124px;letter-spacing:-4px;line-height:1}
+#g2{position:absolute;left:80px;right:80px;top:840px;text-align:center;font-weight:900;font-size:86px;letter-spacing:-2px;line-height:1.1}
+/* H */
+#sub{position:absolute;left:0;right:0;top:290px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+#h1{position:absolute;left:0;right:0;top:500px;text-align:center;font-weight:900;font-size:96px;line-height:1.06;letter-spacing:-3px}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div id="tems">TEMSİLİ</div>
+<div id="qn">SORU 1/3</div>
+<div class="layer" id="sA">
+  <div id="a0">Yılbaşı gecesi<br><span class="red">son dakika</span></div>
+  <div id="a1">3</div>
+  <div id="a2">SORU</div>
+  <div id="a3">Dürüst cevap verin.</div>
+</div>
+<div class="layer" id="sB">
+  <div class="qt" id="bq">Saat 00.05'te<br>son dakika düştü.<br><span class="red">Haberi kim giriyor?</span></div>
+  <div id="clk"><div class="d">1 OCAK 2027</div><div class="h" id="hh">23:59</div><div id="sd">SON DAKİKA</div></div>
+  <div id="who"><span>KİM?</span></div>
+</div>
+<div class="layer" id="sC">
+  <div class="qt" id="cq" style="font-size:64px">Bilgisayar başında değilse<br>telefondan<br><span class="red">kaç dakikada yayında?</span></div>
+  <div id="ph"><div class="tb">Panele giriş…</div>
+    <div class="st" id="s1"><b></b>Görseli küçült</div>
+    <div class="st" id="s2"><b></b>Başlık, spot</div>
+    <div class="st" id="s3"><b></b>Kategori seç</div>
+    <div class="st" id="s4"><b></b>Yayınla</div>
+    <div id="tmr">? dk</div></div>
+</div>
+<div class="layer" id="sD">
+  <div class="qt" id="dq">Haber girildi.<br>Sosyal medyaya<br><span class="red">kim atacak?</span></div>
+  <div class="sc" id="k0" style="top:640px"><div class="t">Instagram</div><div class="s">bekliyor…</div></div>
+  <div class="sc" id="k1" style="top:870px"><div class="t">Facebook</div><div class="s">bekliyor…</div></div>
+  <div class="sc" id="k2" style="top:1100px"><div class="t">Threads</div><div class="s">bekliyor…</div></div>
+  <div id="kim"><span>KİM?</span></div>
+</div>
+<div class="layer" id="sE">
+  <div id="e1">Birine bile<br><span class="red">“bilmiyorum”</span><br>dediyseniz…</div>
+  <div id="eq">
+    <div class="eqr" id="q1"><b>?</b>Haberi kim giriyor</div>
+    <div class="eqr" id="q2"><b>?</b>Telefondan kaç dakika</div>
+    <div class="eqr" id="q3"><b>?</b>Sosyal medyaya kim atıyor</div>
+  </div>
+  <div id="e2">Yeni yılın ilk haberi<br><span class="red">şehrin diğer sitesinden</span><br>çıkar.</div>
+</div>
+<div class="layer" id="sF">
+  <div id="f0">Teleks'te</div>
+  <div id="f0s">YAPAY ZEKÂ BAĞLAYICISI · YENİ</div>
+  <div id="ch"><div class="tb">Yapay zekâ uygulamanız</div>
+    <div class="bu" id="u1">“Haberi yaz, bu görseli koy, yayınla.”</div>
+    <div class="bo" id="o1" style="top:470px">Haber yayında
+      <div class="okr" id="o2"><div class="ck"></div>Instagram</div>
+      <div class="okr" id="o3"><div class="ck"></div>Facebook</div>
+      <div class="okr" id="o4"><div class="ck"></div>Threads</div>
+    </div>
+  </div>
+  <div id="f9">Sosyal medyaya<br><span class="green">kendiliğinden gider.</span></div>
+</div>
+<div class="layer" id="sG">
+  <div id="g1">1 ay <span class="green">kullanın.</span></div>
+  <div id="g2">Memnun kalmazsanız<br><span class="green">ödemeyin.</span></div>
+</div>
+<div class="layer" id="sH">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div id="h1">Yeni yılın<br>ilk haberi<br><span class="green">sizden çıksın.</span></div>
+  <div class="ctr" id="wal" style="top:1000px;font-weight:700;font-size:40px">Şimdi geç, 1 ay sonra öde</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="wurl" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div id="dots"><div id="dw"><i id="d1"></i><i id="d2"></i><i id="d3"></i></div></div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+document.querySelectorAll('.ck').forEach(e=>e.innerHTML=CK_SVG);
+// sahne zamanları (seslendirmeye oturtulacak — MP3 gelince silencedetect ile güncelle)
+let TB=3.4,TC=8.0,TD=12.6,TE=16.8,TF=22.0,TG=29.0,TH=31.8;
+const S=[['sA',0,TB],['sB',TB,TC],['sC',TC,TD],['sD',TD,TE],['sE',TE,TF],['sF',TF,TG],['sG',TG,TH],['sH',TH,999]];
+window.render=function(t){
+  bg(t);
+  for(const[id,a,b] of S) vis(id,t>=a&&t<b+.05);
+  const out=(id,b)=>{$(id).style.opacity=1-eio(seg(t,b-.25,b))};
+  vis('tems',t<TF); $('tems').style.opacity=.55*seg(t,0,.3);
+  vis('qn',t>=TB&&t<TE); vis('dots',t>=TB&&t<TF);
+  const qi=t<TC?1:(t<TD?2:3); $('qn').textContent='SORU '+qi+'/3';
+  for(let i=1;i<=3;i++) $('d'+i).className=(t>=TE||i<=qi)?'on':'';
+  if(t<TB+.05){
+    const a=eo(seg(t,0,.35)); set('a0',a,0,(1-a)*-40);
+    const b=eob(seg(t,.6,1.0)); set('a1',seg(t,.6,.7),0,0,1.6-.6*b);
+    const c=eo(seg(t,1.0,1.3)); set('a2',c,0,(1-c)*30);
+    const d=eo(seg(t,1.8,2.1)); set('a3',d*.85,0,(1-d)*20);
+    out('sA',TB);
+  }
+  flash(t,TB,.2,.5);
+  const qin=(id,l)=>{const p=eo5(seg(l,0,.4)); set(id,p,(1-p)*-80,0)};
+  if(t>=TB&&t<TC+.05){
+    const l=t-TB; qin('bq',l);
+    const p=eob(seg(l,.4,.9)); set('clk',seg(l,.4,.5),0,(1-p)*160);
+    // 23:59 → 00:00 … 00:05
+    const m=Math.floor(seg(l,1.0,2.4)*6.99); $('hh').textContent=m<1?'23:59':'00:0'+(m-1<0?0:m-1);
+    if(l>=2.4) $('hh').textContent='00:05';
+    const sdo=l<2.4?0:(Math.sin((l-2.4)*9)>-.3?1:.35); $('sd').style.opacity=sdo;
+    const w=eob(seg(l,2.9,3.25)); set('who',seg(l,2.9,2.95),0,0,2.2-1.2*w);
+    out('sB',TC);
+  }
+  if(t>=TC&&t<TD+.05){
+    const l=t-TC; qin('cq',l);
+    const p=eob(seg(l,.4,.9)); set('ph',seg(l,.4,.5),0,(1-p)*200);
+    for(let i=1;i<=4;i++){$('s'+i).className='st'+(l>1.2+i*.55?' dn':'')}
+    const tm=$('tmr'); const k=seg(l,1.2,3.6); tm.textContent=k<=0?'? dk':(k>=1?'? dk':Math.ceil(k*9)+' dk…');
+    if(k>=1){tm.style.transform='scale('+(1+.08*Math.sin(l*8))+')'}else tm.style.transform='none';
+    out('sC',TD);
+  }
+  if(t>=TD&&t<TE+.05){
+    const l=t-TD; qin('dq',l);
+    for(let i=0;i<3;i++){const p=eob(seg(l,.5+i*.4,.9+i*.4)); set('k'+i,seg(l,.5+i*.4,.6+i*.4),0,(1-p)*120)}
+    const s=eob(seg(l,2.3,2.65)); set('kim',seg(l,2.3,2.35),0,0,2.2-1.2*s);
+    out('sD',TE);
+  }
+  if(t>=TE&&t<TF+.05){
+    const l=t-TE;
+    const a=eo(seg(l,0,.4)); set('e1',a,0,(1-a)*-30);
+    for(let i=1;i<=3;i++){const p=eob(seg(l,.6+i*.25,.9+i*.25)); set('q'+i,seg(l,.6+i*.25,.7+i*.25),(1-p)*-100,0)}
+    const b=eo5(seg(l,2.4,2.8)); set('e2',b,0,(1-b)*50,1,0,(1-b)*10);
+    out('sE',TF);
+  }
+  flash(t,TF,.3,.7);
+  if(t>=TF&&t<TG+.05){
+    const l=t-TF;
+    const a=eob(seg(l,0,.4)); set('f0',seg(l,0,.08),0,0,1.3-.3*a);
+    const a2=eo(seg(l,.3,.6)); set('f0s',a2*.75,0,(1-a2)*20);
+    const c=eob(seg(l,.5,1.0)); set('ch',seg(l,.5,.6),0,(1-c)*200);
+    const u=eob(seg(l,1.3,1.7)); set('u1',seg(l,1.3,1.4),(1-u)*120,0,.9+.1*u);
+    const o=eob(seg(l,3.0,3.4)); set('o1',seg(l,3.0,3.1),(1-o)*-120,0,.9+.1*o);
+    for(let i=2;i<=4;i++){const q=eob(seg(l,3.4+i*.35,3.7+i*.35)); set('o'+i,seg(l,3.4+i*.35,3.5+i*.35),0,0,.6+.4*q)}
+    const f=eo5(seg(l,5.0,5.4)); set('f9',f,0,(1-f)*40);
+    out('sF',TG);
+  }
+  if(t>=TG&&t<TH+.05){
+    const l=t-TG;
+    const f1=eob(seg(l,0,.35)); set('g1',seg(l,0,.08),0,0,1.3-.3*f1);
+    const f2=eo5(seg(l,1.0,1.4)); set('g2',f2,0,(1-f2)*50,1,0,(1-f2)*10);
+    out('sG',TH);
+  }
+  if(t>=TH){
+    const l=t-TH;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const gp=eo5(seg(l,.3,.7)); set('h1',gp,0,(1-gp)*60,1,0,(1-gp)*12);
+    const wl=eo(seg(l,.9,1.2)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.0,1.4)); const pulse=l>1.7?1+Math.max(0,Math.sin((l-1.7)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.0,1.1),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.2,1.5)); set('wurl',up,0,(1-up)*20);
+  }
+};
+window.render(0);
+</script></body></html>
