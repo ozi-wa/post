@@ -403,3 +403,17 @@ Analitik (Metricool 17–24.12): IGEV37 toplam içerik günde 1; IGEV43/23/25 24
 |---|---|---|---|---|
 | 2026-12-25 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~29 sn) | Önce/sonra: "Taşırsam Google'daki yıllarım gider" — link kaybı asla yaşamıyorsunuz | sablon/v23.html → videos/teleks-tasima-korkusu.mp4 · müzik önerisi: gizem→marimba/-2/47 | — |
 | 2026-12-25 16:00 | STORY | Soru: "Paneli neden hâlâ değiştirmediniz?" (A–D) | gorseller/2026-12-25/hikaye-soru-panel-degistirme.jpg | (16:00'da send_later ile yayınlanacak) |
+
+## 2026-12-25 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: konu havuzu **Z3** — karusel **"Teklifte 'BİK uyumlu' yazıyor. Peki neye uyumlu? Satıcıya sorulacak 6 soru"** (Haberciye ipucu, 7 kare: data-bik-reklam, "kaynak" alanı, articleAuthor/articleSection, İLANBİS site haritası/kategori adresleri, yapay zekâda son onay editörde [RG 19.12.2026], güncelleme pakete dahil mi [1 Ocak / 1 Temmuz 2027 hükümleri] + "Gösterdi / Söyledi / Ücretli" doldurma tablosu; firma adı/rakam yok; Teleks yalnızca son karede: BİK 2027 için reklam alanları, künye, İLANBİS site haritası ve kategori adresleri panelde hazır — ozellikler v1.0.10) ve hikâye ipucu **"Okur 3 saniyede çıktı, BİK onu saymayabilir"** (konu S'nin ipucu hâli: okur bazlı trafik 20/40 sn, 4 öneri; Teleks: ilgili haber kutuları paragraf aralarına, reklam kodları ilk etkileşimde; "süre ayrıntısı için BİK duyurusuna bakın").
+Kampanya hikâyesi: "2027'ye 7 gün var. Paneli yine ertelemeyin. Riski biz alıyoruz." — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01JakUUUUxSLQgrJxtNr1dde.
+Karusel: Windsor yine "Application request limit reached" döndü ama get_data kontrolünde gönderi yayındaydı (tek kopya) → yeniden denenmedi. İlk yorum id: 17877927339649181.
+Üretim: sablon/gorsel_2026_12_25_ogle.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-25 12:44 | POST (karusel 7 kare) | Haberciye ipucu: "BİK uyumlu" yazıyor, peki neye uyumlu? Satıcıya 6 soru | gorseller/2026-12-25/karusel-bik-uyumlu-1..7.jpg | 18006778146045545 |
+| 2026-12-25 12:45 | STORY | Haberciye ipucu: Okur 3 saniyede çıktı, BİK onu saymayabilir (20/40 sn) | gorseller/2026-12-25/hikaye-ipucu-okur-20-saniye.jpg | 18090505262563702 |
+| 2026-12-25 20:00 | STORY | Kampanya: 2027'ye 7 gün var, paneli yine ertelemeyin (hikaye-kampanya-7-gun) | gorseller/2026-12-25/hikaye-kampanya-7-gun.jpg | (20:00'de send_later ile yayınlanacak) |
+
+Etkileşim listesi (2026-12-25, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-25.md): @alanyahaber, @alanyakenthaber, @alanya_haber, @alanya_ajans, @alanyaburadayiz, @alanya.gazetesi, @alanyahabercom, @gazetealanya, @alanya.sondakika.haberleri, @manavgatsondakikahaber, @manavgathabermerkezi, @turgutlumansetgazetesi, @nazilligundem, @kusadasi_haber_ajansi, @kusadasihaber, @kusadasihaber.com.tr, @bodrumsonsoz, @bodrumhaber, @bodrumkalehaber, @marmarisgazetesi, @yerelguchaber, @haber.odemis, @gazeteulus, @gebzehaberler, @gebzesicakhaber, @gebzeilkhaber, @ayvalikburda, @ayvalk_sozcu, @habersilifke, @silifke.haber
