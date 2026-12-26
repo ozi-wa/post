@@ -440,6 +440,6 @@ Karusel: Windsor yine "Application request limit reached" döndü ama get_data k
 |---|---|---|---|---|
 | 2026-12-26 12:44 | POST (karusel 8 kare) | Haberciye ipucu: Okur ana sayfanızı açtı, manşette ne gördü? Manşet düzeninde 6 kural | gorseller/2026-12-26/karusel-manset-1..8.jpg | 18127303505471376 |
 | 2026-12-26 12:45 | STORY | Haberciye ipucu: Pazar günü siteniz sessiz mi? (planlı yayın) | gorseller/2026-12-26/hikaye-ipucu-pazar-planli.jpg | 18080822291769443 |
-| 2026-12-26 20:00 | STORY | Kampanya: Yeni yıl listenizde "siteyi düzelt" yine var mı? (hikaye-kampanya-yeni-yil-karari) | gorseller/2026-12-26/hikaye-kampanya-yeni-yil-karari.jpg | (20:00'de send_later ile yayınlanacak) |
+| 2026-12-26 20:00 | STORY | Kampanya: Yeni yıl listenizde "siteyi düzelt" yine var mı? (hikaye-kampanya-yeni-yil-karari) | gorseller/2026-12-26/hikaye-kampanya-yeni-yil-karari.jpg | 18158641318536583 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-26, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-26.md): @corluhabercomtr, @gazetecorlu, @corlu.gundem, @corlugundem, @tekirdaghaberleri_, @iskenderunhaber, @iskenderunn, @haber_iskenderun, @iskenderun_guncel, @tviskenderun, @haberunye, @unyetv, @unyedenhaber, @unyeflashaber, @unyevizyon_gazete, @fatsasondakikahaber, @fatsa.haberleri, @fatsagazetesi, @akhisarhaber, @akhisarmedya_haber, @akhisargozdehaber, @bafrahaber, @baframcom, @siverek.haber, @suk.haberr, @siverek.gundem, @elbistanolay, @elbistanhaberleri, @elbistanekspress, @elbistanmanset
