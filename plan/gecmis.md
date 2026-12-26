@@ -428,7 +428,7 @@ Analitik (Metricool 18–25.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-26 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~31 sn) | 3 soru: Yılbaşı gecesi son dakika düştü, haberi kim giriyor? (yapay zekâ bağlayıcısı + otomatik sosyal paylaşım) | sablon/v24.html → videos/teleks-yilbasi-son-dakika.mp4 · müzik önerisi: trap→lofi/4/36 | — |
-| 2026-12-26 16:00 | STORY | Anket: "2026'da sitenizi en çok ne yordu?" (A–D) | gorseller/2026-12-26/hikaye-anket-2026-ne-yordu.jpg | (16:00'da send_later ile yayınlanacak) |
+| 2026-12-26 16:00 | STORY | Anket: "2026'da sitenizi en çok ne yordu?" (A–D) | gorseller/2026-12-26/hikaye-anket-2026-ne-yordu.jpg | 18125974061006775 (Windsor.ai, 16:00) |
 
 ## 2026-12-26 (öğle görevi, cumartesi, Windsor.ai ile anında yayın)
 Konular: konu havuzu "manşet düzeni" (karusel olarak ilk kez) — karusel **"Okur ana sayfanızı açtı. Manşette ne gördü? Manşet düzeninde 6 kural"** (Haberciye ipucu, 8 kare: az manşet/tıklamaya bak, günün haberini sabitle, 1. sıra yerel, günde en az 3 kez manşet kontrolü, görsele yazı basma, telefondan mobil veriyle bak + "yarın sabah 5 dakika" kontrol listesi + "şehrin diğer sitesi" karesi; rakam/firma yok; Teleks yalnızca son karede: manşet kilitleme, planlanmış manşet saati gelince 1. sıraya geçer, görsel kırpılmaz — ozellikler) ve hikâye ipucu **"Pazar günü siteniz sessiz mi?"** (hafta içi dosya haberleri, röportaj/fotoğraf/"geçmişte bugün", cumartesiden pazar 09:00 ve 13:00'e planla, son dakika nöbetçisi; Teleks: planlı yayın + planlanmış manşet).
