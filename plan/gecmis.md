@@ -429,3 +429,17 @@ Analitik (Metricool 18–25.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV
 |---|---|---|---|---|
 | 2026-12-26 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~31 sn) | 3 soru: Yılbaşı gecesi son dakika düştü, haberi kim giriyor? (yapay zekâ bağlayıcısı + otomatik sosyal paylaşım) | sablon/v24.html → videos/teleks-yilbasi-son-dakika.mp4 · müzik önerisi: trap→lofi/4/36 | — |
 | 2026-12-26 16:00 | STORY | Anket: "2026'da sitenizi en çok ne yordu?" (A–D) | gorseller/2026-12-26/hikaye-anket-2026-ne-yordu.jpg | (16:00'da send_later ile yayınlanacak) |
+
+## 2026-12-26 (öğle görevi, cumartesi, Windsor.ai ile anında yayın)
+Konular: konu havuzu "manşet düzeni" (karusel olarak ilk kez) — karusel **"Okur ana sayfanızı açtı. Manşette ne gördü? Manşet düzeninde 6 kural"** (Haberciye ipucu, 8 kare: az manşet/tıklamaya bak, günün haberini sabitle, 1. sıra yerel, günde en az 3 kez manşet kontrolü, görsele yazı basma, telefondan mobil veriyle bak + "yarın sabah 5 dakika" kontrol listesi + "şehrin diğer sitesi" karesi; rakam/firma yok; Teleks yalnızca son karede: manşet kilitleme, planlanmış manşet saati gelince 1. sıraya geçer, görsel kırpılmaz — ozellikler) ve hikâye ipucu **"Pazar günü siteniz sessiz mi?"** (hafta içi dosya haberleri, röportaj/fotoğraf/"geçmişte bugün", cumartesiden pazar 09:00 ve 13:00'e planla, son dakika nöbetçisi; Teleks: planlı yayın + planlanmış manşet).
+Kampanya hikâyesi: "Yeni yıl listenizde 'siteyi düzelt' yine var mı? Bu kez ertelemeyin." — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01HGwm5Ti7F7jm2frQRG2zDT.
+Karusel: Windsor yine "Application request limit reached" döndü ama get_data kontrolünde gönderi yayındaydı (tek kopya) → yeniden denenmedi. İlk yorum id: 18035544560861192.
+Üretim: sablon/gorsel_2026_12_26_ogle.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-26 12:44 | POST (karusel 8 kare) | Haberciye ipucu: Okur ana sayfanızı açtı, manşette ne gördü? Manşet düzeninde 6 kural | gorseller/2026-12-26/karusel-manset-1..8.jpg | 18127303505471376 |
+| 2026-12-26 12:45 | STORY | Haberciye ipucu: Pazar günü siteniz sessiz mi? (planlı yayın) | gorseller/2026-12-26/hikaye-ipucu-pazar-planli.jpg | 18080822291769443 |
+| 2026-12-26 20:00 | STORY | Kampanya: Yeni yıl listenizde "siteyi düzelt" yine var mı? (hikaye-kampanya-yeni-yil-karari) | gorseller/2026-12-26/hikaye-kampanya-yeni-yil-karari.jpg | (20:00'de send_later ile yayınlanacak) |
+
+Etkileşim listesi (2026-12-26, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-26.md): @corluhabercomtr, @gazetecorlu, @corlu.gundem, @corlugundem, @tekirdaghaberleri_, @iskenderunhaber, @iskenderunn, @haber_iskenderun, @iskenderun_guncel, @tviskenderun, @haberunye, @unyetv, @unyedenhaber, @unyeflashaber, @unyevizyon_gazete, @fatsasondakikahaber, @fatsa.haberleri, @fatsagazetesi, @akhisarhaber, @akhisarmedya_haber, @akhisargozdehaber, @bafrahaber, @baframcom, @siverek.haber, @suk.haberr, @siverek.gundem, @elbistanolay, @elbistanhaberleri, @elbistanekspress, @elbistanmanset
