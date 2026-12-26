@@ -1,0 +1,209 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+/* v25 — Bölünmüş ekran: "Aynı haber, iki telefon" — haber önce açılır, reklam sonra gelir (hız / reklam kodları ilk etkileşimde) */
+#tems{position:absolute;right:60px;top:60px;font-weight:700;font-size:26px;letter-spacing:4px;opacity:.55;z-index:9}
+#a0{position:absolute;left:0;right:0;top:110px;text-align:center;font-weight:900;font-size:76px;letter-spacing:-2px;line-height:1}
+.lb{position:absolute;top:250px;width:460px;text-align:center;font-weight:900;font-size:30px;letter-spacing:2px;display:flex;align-items:center;justify-content:center;gap:12px}
+.lb b{width:22px;height:22px;border-radius:50%;display:block}
+.ph{position:absolute;top:310px;width:460px;height:1160px;border-radius:56px;background:#141b2b;border:6px solid #3a4560;padding:18px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.scr{position:relative;width:100%;height:100%;border-radius:40px;background:#fff;overflow:hidden;color:#0b1530}
+.url{position:absolute;left:18px;right:18px;top:20px;height:56px;border-radius:28px;background:#e7ebf3;display:flex;align-items:center;padding:0 22px;gap:12px;font-weight:700;font-size:22px;color:#6b7488}
+.url .lk{width:16px;height:20px;border:4px solid #6b7488;border-radius:4px;flex:none}
+.prog{position:absolute;left:0;top:90px;height:8px;background:#2962ff}
+.art{position:absolute;left:0;right:0;top:100px}
+.img{margin:18px;height:220px;border-radius:18px;background:linear-gradient(135deg,#1e3a8a,#0b1530 60%,#e11d2e)}
+.tt{margin:0 22px;font-weight:900;font-size:36px;line-height:1.15}
+.ln{margin:16px 22px 0;height:16px;border-radius:8px;background:#d5dbe7}
+.ad{position:absolute;left:18px;right:18px;border-radius:14px;background:#ffd23f;color:#6b4e00;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:30px;letter-spacing:3px}
+#pop{position:absolute;left:40px;right:40px;top:380px;height:430px;border-radius:22px;background:#ffd23f;color:#6b4e00;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:40px;letter-spacing:3px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+#pop small{font-size:24px;letter-spacing:1px;margin-top:14px;opacity:.8}
+.spin{position:absolute;left:50%;top:520px;width:90px;height:90px;margin-left:-45px;border-radius:50%;border:10px solid #e1e6f0;border-top-color:#2962ff}
+.tap{position:absolute;width:120px;height:120px;border-radius:50%;border:8px solid rgba(41,98,255,.95);background:rgba(41,98,255,.22)}
+#dim{position:absolute;inset:0;background:rgba(11,21,48,.78);display:flex;align-items:center;justify-content:center}
+#stamp{font-weight:900;font-size:56px;color:#fff;background:#e11d2e;padding:22px 34px;border-radius:18px;transform:rotate(-8deg);text-align:center;line-height:1.05}
+#rok{position:absolute;left:24px;right:24px;bottom:30px;height:80px;border-radius:40px;background:#22c55e;color:#fff;display:flex;align-items:center;justify-content:center;gap:14px;font-weight:900;font-size:30px}
+#cap{position:absolute;left:50px;right:50px;top:1540px;text-align:center;font-weight:900;font-size:60px;line-height:1.12}
+/* B */
+#b1{position:absolute;left:0;right:0;top:470px;text-align:center;font-weight:900;font-size:330px;letter-spacing:-12px;line-height:1;color:#ff2d3f}
+#b1 small{font-size:120px;letter-spacing:-2px}
+#b2{position:absolute;left:0;right:0;top:900px;text-align:center;font-weight:900;font-size:96px;letter-spacing:-3px;line-height:1.05}
+#b3{position:absolute;left:0;right:0;top:1180px;text-align:center;font-weight:800;font-size:46px;opacity:.85}
+/* C */
+#c0{position:absolute;left:0;right:0;top:260px;text-align:center}
+#c1{position:absolute;left:70px;right:70px;top:430px;font-weight:900;font-size:92px;line-height:1.06;letter-spacing:-3px;text-align:center}
+#crow{position:absolute;left:90px;right:90px;top:1000px;display:flex;justify-content:space-between}
+.pp{width:170px;height:240px;position:relative}
+.pp .hd{position:absolute;left:45px;top:0;width:80px;height:80px;border-radius:50%;background:#fff}
+.pp .bd{position:absolute;left:15px;top:95px;width:140px;height:130px;border-radius:70px 70px 20px 20px;background:#fff}
+.pp .x{position:absolute;left:0;right:0;top:40px;text-align:center;font-weight:900;font-size:170px;color:#ff2d3f;line-height:1}
+#c2{position:absolute;left:0;right:0;top:1330px;text-align:center;font-weight:900;font-size:62px;line-height:1.1}
+#c3{position:absolute;left:0;right:0;top:1560px;text-align:center;font-weight:700;font-size:32px;opacity:.6}
+/* D */
+#d0{position:absolute;left:0;right:0;top:150px;text-align:center;font-weight:900;font-size:110px;letter-spacing:-3px;color:#2ee57a}
+#dph{left:310px;top:330px;height:820px}
+#dph .rk{position:absolute;left:18px;right:18px;bottom:24px;height:120px}
+#steps{position:absolute;left:90px;right:90px;top:1210px}
+.st{display:flex;align-items:center;gap:26px;font-weight:900;font-size:54px;margin-bottom:28px}
+.st i{font-style:normal;width:74px;height:74px;border-radius:50%;background:#22c55e;color:#fff;display:flex;align-items:center;justify-content:center;font-size:40px;flex:none}
+.st.y i{background:#ffd23f;color:#6b4e00}
+/* G */
+#g1{position:absolute;left:0;right:0;top:600px;text-align:center;font-weight:900;font-size:124px;letter-spacing:-4px;line-height:1}
+#g2{position:absolute;left:80px;right:80px;top:840px;text-align:center;font-weight:900;font-size:86px;letter-spacing:-2px;line-height:1.1}
+/* H */
+#sub{position:absolute;left:0;right:0;top:290px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+#h1{position:absolute;left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:100px;line-height:1.04;letter-spacing:-3px}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div id="tems">TEMSİLİ</div>
+<div class="layer" id="sA">
+  <div id="a0">Aynı haber. <span class="red">İki telefon.</span></div>
+  <div class="lb" style="left:60px"><b style="background:#e11d2e"></b>SİZİN SİTENİZ</div>
+  <div class="lb" style="left:560px"><b style="background:#22c55e"></b>ŞEHRİN DİĞER SİTESİ</div>
+  <div class="ph" style="left:60px" id="pL"><div class="scr">
+    <div class="url"><div class="lk"></div>siteniz.com/haber…</div>
+    <div class="prog" id="prL"></div>
+    <div class="spin" id="spL"></div>
+    <div class="ad" id="adT" style="top:100px;height:0;overflow:hidden">REKLAM</div>
+    <div class="art" id="artL"><div class="img"></div><div class="tt">Şehir merkezinde yeni düzenleme başladı</div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="ln"></div></div>
+    <div id="pop">REKLAM<small>yükleniyor…</small></div>
+    <div class="tap" id="tL"></div>
+    <div id="dim"><div id="stamp">✕ OKUR<br>ÇIKTI</div></div>
+  </div></div>
+  <div class="ph" style="left:560px" id="pR"><div class="scr">
+    <div class="url"><div class="lk"></div>••••••.com/haber…</div>
+    <div class="prog" id="prR"></div>
+    <div class="art" id="artR"><div class="img"></div><div class="tt">Şehir merkezinde yeni düzenleme başladı</div>
+      <div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:60%"></div><div class="ln"></div><div class="ln" style="width:85%"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="ln"></div><div class="ln" style="width:90%"></div><div class="ln"></div><div class="ln" style="width:65%"></div></div>
+    <div class="tap" id="tR"></div>
+    <div id="rok"><div class="ck"></div>Okur okuyor</div>
+  </div></div>
+  <div id="cap"></div>
+</div>
+<div class="layer" id="sB">
+  <div id="b1">3<small> sn</small></div>
+  <div id="b2">O okur<br><span class="red">sizindi.</span></div>
+  <div id="b3">Şimdi diğer sitede okuyor.</div>
+</div>
+<div class="layer" id="sC">
+  <div id="c0"><span class="chip">BİK · 2027</span></div>
+  <div id="c1">Sayfada<br><span class="red">kalmayan okur</span><br>sayılmayabilir.</div>
+  <div id="crow"><div class="pp" id="p1"><div class="hd"></div><div class="bd"></div><div class="x" id="x1">✕</div></div><div class="pp" id="p2"><div class="hd"></div><div class="bd"></div><div class="x" id="x2">✕</div></div><div class="pp" id="p3"><div class="hd"></div><div class="bd"></div><div class="x" id="x3">✕</div></div><div class="pp" id="p4"><div class="hd"></div><div class="bd"></div><div class="x" id="x4">✕</div></div></div>
+  <div id="c2">Giden okur, <span class="red">sayılmayan okur.</span></div>
+  <div id="c3">Okur bazlı trafik kuralı · ayrıntı BİK duyurusunda</div>
+</div>
+<div class="layer" id="sD">
+  <div id="d0">Teleks'te</div>
+  <div class="ph" id="dph"><div class="scr">
+    <div class="url"><div class="lk"></div>siteniz.com/haber…</div>
+    <div class="art" id="artD"><div class="img"></div><div class="tt">Şehir merkezinde yeni düzenleme başladı</div><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln"></div><div class="ln" style="width:60%"></div></div>
+    <div class="ad rk" id="adD">REKLAM</div>
+  </div></div>
+  <div id="steps">
+    <div class="st" id="s1"><i>1</i>Haber açılır.</div>
+    <div class="st" id="s2"><i>2</i>Okur okumaya başlar.</div>
+    <div class="st y" id="s3"><i>3</i><span>Reklam <span class="green">sonra</span> gelir.</span></div>
+  </div>
+</div>
+<div class="layer" id="sG">
+  <div id="g1">1 ay <span class="green">kullanın.</span></div>
+  <div id="g2">Memnun kalmazsanız<br><span class="green">ödemeyin.</span></div>
+</div>
+<div class="layer" id="sH">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div id="h1">Önce haber.<br><span class="green">Sonra reklam.</span></div>
+  <div class="ctr" id="wal" style="top:1000px;font-weight:700;font-size:40px">Şimdi geç, 1 ay sonra öde</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="wurl" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+document.querySelectorAll('.ck').forEach(e=>e.innerHTML=CK_SVG);
+// sahne zamanları (seslendirmeye oturtulacak)
+let A0=.9,A1=2.6,A2=4.9,A3=6.6,A4=8.8,TB=10.6,TC=13.6,TD=18.4,TG=24.4,TH=27.4;
+const S=[['sA',0,TB],['sB',TB,TC],['sC',TC,TD],['sD',TD,TG],['sG',TG,TH],['sH',TH,999]];
+const CAP=[[0,'Okur linke dokundu.'],[A1,'Sağdaki <span class="green">açıldı.</span>'],[A2,'Soldaki… <span class="red">hâlâ beyaz.</span>'],[A3,'Reklam yükleniyor,<br><span class="red">sayfa zıplıyor.</span>'],[A4,'Okur reklama bastı…<br><span class="red">ve çıktı.</span>']];
+let lastCap=-1;
+window.render=function(t){
+  bg(t);
+  for(const[id,a,b] of S) vis(id,t>=a&&t<b+.05);
+  const out=(id,b)=>{$(id).style.opacity=1-eio(seg(t,b-.25,b))};
+  vis('tems',t<TG); $('tems').style.opacity=.55*seg(t,0,.3);
+  if(t<TB+.05){
+    const h=eob(seg(t,0,.4)); set('a0',seg(t,0,.08),0,0,1.2-.2*h);
+    for(const id of ['pL','pR']){const p=eo(seg(t,.1,.5)); set(id,p,0,(1-p)*80)}
+    // dokunma (iki telefona aynı anda)
+    const tp=seg(t,A0,A0+.5); for(const id of ['tL','tR']){set(id,(tp>0&&tp<1)?1-tp:0,0,0,.6+tp*.8); $(id).style.left='170px'; $(id).style.top='560px'}
+    // sağ: hızlı açılış
+    $('prR').style.width=(100*eo(seg(t,A0+.2,A1-.2)))+'%'; $('prR').style.opacity=t<A1?1:0;
+    const r=eo(seg(t,A1-.3,A1+.1)); set('artR',r,0,0);
+    const sc=seg(t,A1+.6,TB)*-260; $('artR').style.transform=`translateY(${sc}px)`;
+    const ok=eob(seg(t,A1+.4,A1+.8)); set('rok',seg(t,A1+.4,A1+.5),0,(1-ok)*60);
+    // sol: beyaz, spinner, sonra reklam/zıplama
+    $('prL').style.width=(100*(.85*eo(seg(t,A0+.2,A4))))+'%';
+    set('spL',t<A3+.4?1:0,0,0,1,t*400);
+    const ah=eo(seg(t,A3,A3+.4))*170; $('adT').style.height=ah+'px';
+    const al=seg(t,A3-.2,A3+.1); const jump=t>A3?Math.round(Math.sin((t-A3)*7))*60:0;
+    set('artL',al,0,ah+jump);
+    const pp=eob(seg(t,A3+1.1,A3+1.5)); set('pop',seg(t,A3+1.1,A3+1.2),0,0,.6+.4*pp);
+    if(t>A4-.4){const tl=seg(t,A4-.3,A4+.2); set('tL',(tl>0&&tl<1)?1-tl:0,0,0,.6+tl*.8);$('tL').style.left='170px';$('tL').style.top='540px'}
+    const dm=eo(seg(t,A4+.2,A4+.5)); set('dim',dm);
+    const stp=eob(seg(t,A4+.4,A4+.8)); $('stamp').style.transform=`rotate(-8deg) scale(${1.6-.6*stp})`; $('stamp').style.opacity=seg(t,A4+.4,A4+.5);
+    // alt yazı
+    let ci=0; for(let i=0;i<CAP.length;i++) if(t>=CAP[i][0]) ci=i;
+    if(ci!==lastCap){$('cap').innerHTML=CAP[ci][1]; lastCap=ci}
+    const cp=eo(seg(t,CAP[ci][0]+.05,CAP[ci][0]+.35)); set('cap',cp,0,(1-cp)*24);
+    out('sA',TB);
+  }
+  flash(t,TB,.25,.6);
+  if(t>=TB&&t<TC+.05){
+    const l=t-TB;
+    const a=eob(seg(l,0,.35)); const sh=l>.35&&l<.7?Math.sin(l*60)*10:0; set('b1',seg(l,0,.08),sh,0,1.4-.4*a);
+    const b=eo5(seg(l,.8,1.2)); set('b2',b,0,(1-b)*40,1,0,(1-b)*10);
+    const c=eo(seg(l,1.7,2.0)); set('b3',c*.85,0,(1-c)*20);
+    out('sB',TC);
+  }
+  if(t>=TC&&t<TD+.05){
+    const l=t-TC;
+    const ch=eob(seg(l,0,.35)); set('c0',seg(l,0,.08),0,0,.6+.4*ch);
+    const a=eo5(seg(l,.2,.6)); set('c1',a,0,(1-a)*40);
+    for(let i=1;i<=4;i++){const p=eob(seg(l,.8+i*.15,1.1+i*.15)); set('p'+i,seg(l,.8+i*.15,.9+i*.15),0,(1-p)*60);
+      const x=eob(seg(l,1.9+i*.3,2.2+i*.3)); set('x'+i,seg(l,1.9+i*.3,2.0+i*.3),0,0,1.8-.8*x);
+      $('p'+i).style.opacity=l>1.9+i*.3?.45:$('p'+i).style.opacity}
+    const c2=eo(seg(l,3.3,3.7)); set('c2',c2,0,(1-c2)*30);
+    const c3=eo(seg(l,3.6,3.9)); set('c3',c3*.6);
+    out('sC',TD);
+  }
+  flash(t,TD,.3,.7);
+  if(t>=TD&&t<TG+.05){
+    const l=t-TD;
+    const a=eob(seg(l,0,.4)); set('d0',seg(l,0,.08),0,0,1.3-.3*a);
+    const p=eo(seg(l,.2,.6)); set('dph',p,0,(1-p)*100);
+    const ar=eo(seg(l,.7,1.0)); set('artD',ar);
+    const ad=eob(seg(l,3.6,4.0)); set('adD',seg(l,3.6,3.7),0,(1-ad)*80);
+    const T3=[1.0,2.2,3.6];
+    for(let i=0;i<3;i++){const s=eob(seg(l,T3[i],T3[i]+.4)); set('s'+(i+1),seg(l,T3[i],T3[i]+.1),(1-s)*-80,0)}
+    out('sD',TG);
+  }
+  if(t>=TG&&t<TH+.05){
+    const l=t-TG;
+    const f1=eob(seg(l,0,.35)); set('g1',seg(l,0,.08),0,0,1.3-.3*f1);
+    const f2=eo5(seg(l,1.0,1.4)); set('g2',f2,0,(1-f2)*50,1,0,(1-f2)*10);
+    out('sG',TH);
+  }
+  if(t>=TH){
+    const l=t-TH;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const gp=eo5(seg(l,.3,.7)); set('h1',gp,0,(1-gp)*60,1,0,(1-gp)*12);
+    const wl=eo(seg(l,.9,1.2)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.0,1.4)); const pulse=l>1.7?1+Math.max(0,Math.sin((l-1.7)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.0,1.1),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.2,1.5)); set('wurl',up,0,(1-up)*20);
+  }
+};
+window.render(0);
+</script></body></html>

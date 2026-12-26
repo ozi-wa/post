@@ -443,3 +443,15 @@ Karusel: Windsor yine "Application request limit reached" döndü ama get_data k
 | 2026-12-26 20:00 | STORY | Kampanya: Yeni yıl listenizde "siteyi düzelt" yine var mı? (hikaye-kampanya-yeni-yil-karari) | gorseller/2026-12-26/hikaye-kampanya-yeni-yil-karari.jpg | 18158641318536583 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-26, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-26.md): @corluhabercomtr, @gazetecorlu, @corlu.gundem, @corlugundem, @tekirdaghaberleri_, @iskenderunhaber, @iskenderunn, @haber_iskenderun, @iskenderun_guncel, @tviskenderun, @haberunye, @unyetv, @unyedenhaber, @unyeflashaber, @unyevizyon_gazete, @fatsasondakikahaber, @fatsa.haberleri, @fatsagazetesi, @akhisarhaber, @akhisarmedya_haber, @akhisargozdehaber, @bafrahaber, @baframcom, @siverek.haber, @suk.haberr, @siverek.gundem, @elbistanolay, @elbistanhaberleri, @elbistanekspress, @elbistanmanset
+
+## 2026-12-26 akşam görevi → 27 Aralık içerikleri
+Format: **bölünmüş ekran yarışı** (son formatlar: 3 soru, önce/sonra, arama motorunun gözünden, rakibiniz izlemesin, bülten parodisi; bölünmüş ekran en son 20.12). Konu: **haber sitesi hızı / reklam kodları** (Reels olarak ilk kez; karusel 11.12) — "Aynı haber, iki telefon": okur ikisinde de linke dokunuyor; şehrin diğer sitesi hemen açılıyor, sizinki hâlâ beyaz → reklam yükleniyor, sayfa zıplıyor, okur yanlışlıkla reklama basıp çıkıyor → "3 sn. O okur sizindi." → BİK 2027: sayfada kalmayan okur sayılmayabilir (okur bazlı trafik, "ayrıntı BİK duyurusunda") → Teleks: haber önce açılır, reklam sonra gelir (reklam kodları ilk etkileşimde ya da en geç 4 sn sonra — ozellikler, Hız) → 1 ay kullanın, memnun kalmazsanız ödemeyin. "Temsili" etiketi; hız/trafik rakamı ve vaadi yok, rakip site adı yok (adres "••••••.com").
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v25.html: A0..A4, TB..TH tahmini). Fon önerisi: **house (yarış, hızlı) → TB'de kesilip gerilim vuruşu → TD'de (Teleks) piyano sıcak çözülme**, key -3, seed 58.
+Hikâye 27.12 16:00 için send_later (aşağıda). Üretim: sablon/gorsel_2026_12_26_aksam.py.
+v14–v24 için MP3 hâlâ gelmedi → 12 Reels sırada (v25 dahil). Reels'siz 13. gün.
+Analitik (Metricool 19–26.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV43/23/25 26.12 için 0, diğer günler boş; takipçi (IGEV01) 1. Windsor (son 21 gün): en iyi giden hâlâ **13.12 POV Reels 18123816701098980 — 116 izlenme / 98 erişim**, 09.12 Reels 18173438065465240 (115/99). 26.12 manşet karuseli 18127303505471376: 0 izlenme. Karuseller 0–13 izlenme, 0–3 erişim. Kayıt/paylaşım hep 0.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-27 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Bölünmüş ekran: Aynı haber, iki telefon — önce haber, sonra reklam (hız / reklam kodları) | sablon/v25.html → videos/teleks-ayni-haber-iki-telefon.mp4 · müzik önerisi: house→piyano/-3/58 | — |
+| 2026-12-27 16:00 | STORY | Soru: "Sitenizi en son ne zaman telefondan, mobil veriyle açtınız?" (A–D) | gorseller/2026-12-27/hikaye-soru-mobil-veri.jpg | (16:00'da Windsor.ai ile) |
