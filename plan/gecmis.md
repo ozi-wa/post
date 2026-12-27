@@ -467,3 +467,15 @@ Kampanya hikâyesi: "2026'nın son pazarı. Yarın sabah yine aynı panelle mi b
 | 2026-12-27 20:00 | STORY | Kampanya: 2026'nın son pazarı (hikaye-kampanya-son-pazar) | gorseller/2026-12-27/hikaye-kampanya-son-pazar.jpg | 18119084525617970 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-27, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-27.md): @salihli.tv, @salihlideanlik, @haber_soke, @yenisoke, @sokehaberr, @sokepost, @habermilascom, @milashaberleri, @milaskaryahaber, @milasdogushaber, @milassondakika, @milasonder, @merzifontv, @merzifonradar, @merzifonmedya, @luleburgazhaber, @luleburgazdanhabervar, @hurfikir, @haberluleburgazcom, @gorunumgazetesi, @kozan_haber, @kozanvizyonhaber, @kozansondakikahaberler, @fayhaberkozan, @niziphaber_, @niziphaberleri, @niziptv, @aksehirhaberpoligon, @aksehir_pervasiz, @aksehirportal
+
+## 2026-12-27 akşam görevi → 28 Aralık içerikleri
+Format: **haber bülteni parodisi** (son formatlar: bölünmüş ekran, 3 soru, önce/sonra, arama motorunun gözünden, rakibiniz izlemesin; bülten parodisi en son 21.12). Konu: **haberin WhatsApp gruplarındaki önizlemesi** (Reels olarak ilk kez; 13.12'de yalnızca hikâye ipucu) — "Akşam bülteni, 21:10: bültenin ilk haberi sizin haberiniz" → şehrin en kalabalık WhatsApp grubuna link görselsiz, başlıksız, gri kutu düştü → 1 dk sonra aynı haber şehrin diğer sitesinden fotoğraflı, başlıklı → grup ona dokundu → "Haberi siz ilk verdiniz, tıklamayı o aldı" → Teleks: haber gruba görseliyle, başlığıyla düşer (paylaşımda 1200 px hafif kopya — ozellikler v1.0.19) → 1 ay kullanın, memnun kalmazsanız ödemeyin. "Temsili canlandırma" etiketi; WhatsApp logosu/arayüz taklidi yok (nötr lacivert grup ekranı), rakip adresi "••••••.com", rakam/müşteri yok.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v26.html: TB..TG tahmini). Fon önerisi: **haber (bülten jingle'ı) → TD'de kesilip tek gerilim vuruşu → TE'de (Teleks) synthwave sıcak çözülme**, key 1, seed 72.
+Hikâye 28.12 16:00 için send_later: trig_01UkTRWZFB6bbyhBk5HDfC7z. Üretim: sablon/gorsel_2026_12_27_aksam.py.
+v14–v25 için MP3 hâlâ gelmedi → 13 Reels sırada (v26 dahil). Reels'siz 14. gün.
+Analitik (Metricool 20–27.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV43/23/25 27.12 için 0, diğer günler boş; takipçi (IGEV01) 1. Windsor (son 21 gün): en iyi giden hâlâ **13.12 POV Reels 18123816701098980 — 116 izlenme / 98 erişim**, 09.12 Reels 18173438065465240 (115/99). 21–26.12 karuseller 0–4 izlenme, 0–1 erişim. Kayıt/paylaşım hep 0.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-28 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Akşam bülteni parodisi: Haberiniz gruba görselsiz düştü — tıklamayı diğer site aldı (WhatsApp önizlemesi) | sablon/v26.html → videos/teleks-whatsapp-gorselsiz.mp4 · müzik önerisi: haber→synthwave/1/72 | — |
+| 2026-12-28 16:00 | STORY | Soru: "Haberinizin linki şehrin WhatsApp grubuna nasıl düşüyor?" (A–D) | gorseller/2026-12-28/hikaye-soru-whatsapp-onizleme.jpg | (send_later ile 16:00'da) |
