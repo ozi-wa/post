@@ -455,3 +455,15 @@ Analitik (Metricool 19–26.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV
 |---|---|---|---|---|
 | 2026-12-27 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Bölünmüş ekran: Aynı haber, iki telefon — önce haber, sonra reklam (hız / reklam kodları) | sablon/v25.html → videos/teleks-ayni-haber-iki-telefon.mp4 · müzik önerisi: house→piyano/-3/58 | — |
 | 2026-12-27 16:00 | STORY | Soru: "Sitenizi en son ne zaman telefondan, mobil veriyle açtınız?" (A–D) | gorseller/2026-12-27/hikaye-soru-mobil-veri.jpg | (16:00'da Windsor.ai ile) |
+
+## 2026-12-27 (öğle görevi, pazar — karusel yok, Windsor.ai ile anında yayın)
+Konular: hikâye ipucu **"Haberde 'bugün' yazdınız. Okur onu yarın okuyacak."** (arşivdeki haber aramadan gelen okura her gün "bugün" der; "bugün" yerine tarih, "bu yıl/geçen yıl" yerine yıl — yılbaşı öncesi zamanlı; "dün akşam" yerine tarih + saat; güncelleme saatini yazın; Teleks: haber sayfasındaki künye şeridi yayınlanma ve güncellenme saatini gösterir — ozellikler).
+Kampanya hikâyesi: "2026'nın son pazarı. Yarın sabah yine aynı panelle mi başlıyorsunuz?" — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01PEh5r15uy3y1JhQSycTD2G.
+Üretim: sablon/gorsel_2026_12_27_ogle.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-27 12:43 | STORY | Haberciye ipucu: Haberde "bugün" yazdınız, okur onu yarın okuyacak (tarih yazın) | gorseller/2026-12-27/hikaye-ipucu-bugun-dun.jpg | 18158343712471343 |
+| 2026-12-27 20:00 | STORY | Kampanya: 2026'nın son pazarı (hikaye-kampanya-son-pazar) | gorseller/2026-12-27/hikaye-kampanya-son-pazar.jpg | (20:00'de Windsor.ai ile) |
+
+Etkileşim listesi (2026-12-27, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-27.md): @salihli.tv, @salihlideanlik, @haber_soke, @yenisoke, @sokehaberr, @sokepost, @habermilascom, @milashaberleri, @milaskaryahaber, @milasdogushaber, @milassondakika, @milasonder, @merzifontv, @merzifonradar, @merzifonmedya, @luleburgazhaber, @luleburgazdanhabervar, @hurfikir, @haberluleburgazcom, @gorunumgazetesi, @kozan_haber, @kozanvizyonhaber, @kozansondakikahaberler, @fayhaberkozan, @niziphaber_, @niziphaberleri, @niziptv, @aksehirhaberpoligon, @aksehir_pervasiz, @aksehirportal
