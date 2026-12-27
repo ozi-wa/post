@@ -464,6 +464,6 @@ Kampanya hikâyesi: "2026'nın son pazarı. Yarın sabah yine aynı panelle mi b
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-27 12:43 | STORY | Haberciye ipucu: Haberde "bugün" yazdınız, okur onu yarın okuyacak (tarih yazın) | gorseller/2026-12-27/hikaye-ipucu-bugun-dun.jpg | 18158343712471343 |
-| 2026-12-27 20:00 | STORY | Kampanya: 2026'nın son pazarı (hikaye-kampanya-son-pazar) | gorseller/2026-12-27/hikaye-kampanya-son-pazar.jpg | (20:00'de Windsor.ai ile) |
+| 2026-12-27 20:00 | STORY | Kampanya: 2026'nın son pazarı (hikaye-kampanya-son-pazar) | gorseller/2026-12-27/hikaye-kampanya-son-pazar.jpg | 18119084525617970 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-27, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-27.md): @salihli.tv, @salihlideanlik, @haber_soke, @yenisoke, @sokehaberr, @sokepost, @habermilascom, @milashaberleri, @milaskaryahaber, @milasdogushaber, @milassondakika, @milasonder, @merzifontv, @merzifonradar, @merzifonmedya, @luleburgazhaber, @luleburgazdanhabervar, @hurfikir, @haberluleburgazcom, @gorunumgazetesi, @kozan_haber, @kozanvizyonhaber, @kozansondakikahaberler, @fayhaberkozan, @niziphaber_, @niziphaberleri, @niziptv, @aksehirhaberpoligon, @aksehir_pervasiz, @aksehirportal
