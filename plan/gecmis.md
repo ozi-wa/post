@@ -454,7 +454,7 @@ Analitik (Metricool 19–26.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-27 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~28 sn) | Bölünmüş ekran: Aynı haber, iki telefon — önce haber, sonra reklam (hız / reklam kodları) | sablon/v25.html → videos/teleks-ayni-haber-iki-telefon.mp4 · müzik önerisi: house→piyano/-3/58 | — |
-| 2026-12-27 16:00 | STORY | Soru: "Sitenizi en son ne zaman telefondan, mobil veriyle açtınız?" (A–D) | gorseller/2026-12-27/hikaye-soru-mobil-veri.jpg | (16:00'da Windsor.ai ile) |
+| 2026-12-27 16:00 | STORY | Soru: "Sitenizi en son ne zaman telefondan, mobil veriyle açtınız?" (A–D) | gorseller/2026-12-27/hikaye-soru-mobil-veri.jpg | 18032816930921774 (Windsor.ai, 16:00) |
 
 ## 2026-12-27 (öğle görevi, pazar — karusel yok, Windsor.ai ile anında yayın)
 Konular: hikâye ipucu **"Haberde 'bugün' yazdınız. Okur onu yarın okuyacak."** (arşivdeki haber aramadan gelen okura her gün "bugün" der; "bugün" yerine tarih, "bu yıl/geçen yıl" yerine yıl — yılbaşı öncesi zamanlı; "dün akşam" yerine tarih + saat; güncelleme saatini yazın; Teleks: haber sayfasındaki künye şeridi yayınlanma ve güncellenme saatini gösterir — ozellikler).
