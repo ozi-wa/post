@@ -479,3 +479,17 @@ Analitik (Metricool 20–27.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV
 |---|---|---|---|---|
 | 2026-12-28 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Akşam bülteni parodisi: Haberiniz gruba görselsiz düştü — tıklamayı diğer site aldı (WhatsApp önizlemesi) | sablon/v26.html → videos/teleks-whatsapp-gorselsiz.mp4 · müzik önerisi: haber→synthwave/1/72 | — |
 | 2026-12-28 16:00 | STORY | Soru: "Haberinizin linki şehrin WhatsApp grubuna nasıl düşüyor?" (A–D) | gorseller/2026-12-28/hikaye-soru-whatsapp-onizleme.jpg | (send_later ile 16:00'da) |
+
+## 2026-12-28 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: konu havuzu **AA2** — karusel **"Yapay zekâ masanıza geldi. Kuralınız hazır mı?"** (Haberciye ipucu, 7 kare: iki haber [İletişim Başkanı Duran, gazeteciler için Türkçe yapay zekâ modelini 2027'de paylaşma hedefi — haberler.com/DHA 22.12; BİK yönetmelik değişikliği, emeksiz otomatik içerik özgün sayılmaz — RG 19.12] → "yasak değil, emeksiz haber sayılmıyor" → 5 masa kuralı [yapay zekâ önerir/editör yazar, isim-rakam-tarih teyidi, sahadan yerel ayrıntı/kendi fotoğraf, gerçek isim imzası, yayın düğmesine insan basar] + "masaya asın" listesi; siyasi yorum/rakam yok; Teleks yalnızca son karede: başlık/spot önerisi, yapay zekâ izi göstergesi, son onay editörde) ve hikâye ipucu **"Son dakika bandında dünkü haber mi duruyor?"** (son dakika = yeni ve acil gelişme, durulunca işareti kaldır, gün sonu kontrol, bant boş kalabilir; Teleks: yeni haber SD işaretsiz gelir, İşaretler sütununda SD tek tıkla kapanır — ozellikler).
+Kampanya hikâyesi: "2027'ye 4 gün var. Yeni yılın ilk haberini yeni panelle girin." — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_014NzGuHMUneJ3zF3wLBw9ic.
+Karusel: Windsor yine "Application request limit reached" döndü ama get_data kontrolünde gönderi yayındaydı (tek kopya, https://www.instagram.com/p/DhfNcO6jV0u/) → yeniden denenmedi. İlk yorum id: 18134088664880995.
+Üretim: sablon/gorsel_2026_12_28_ogle.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-28 12:44 | POST (karusel 7 kare) | Haberciye ipucu: Yapay zekâ masanıza geldi, kuralınız hazır mı? 5 masa kuralı (AA2) | gorseller/2026-12-28/karusel-yapay-zeka-kurali-1..7.jpg | 18121046717171912 |
+| 2026-12-28 12:45 | STORY | Haberciye ipucu: Son dakika bandında dünkü haber mi duruyor? | gorseller/2026-12-28/hikaye-ipucu-son-dakika-bandi.jpg | 18408203890163170 |
+| 2026-12-28 20:00 | STORY | Kampanya: 2027'ye 4 gün var (hikaye-kampanya-4-gun) | gorseller/2026-12-28/hikaye-kampanya-4-gun.jpg | (send_later ile 20:00'de) |
+
+Etkileşim listesi (2026-12-28, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-28.md): @ceyhansondakika, @crttvceyhan, @ceyhangazetesi, @pohahaber, @polatlipostasigazetesi, @polatlinin_sesiistiklal, @didymahaber, @didimgnchaber, @bergamacom, @somahaberi, @somakaraelmasgazetesi, @somatvnet, @soma_gundem, @carsamba_olaylar, @erbaahaberler60, @erbaahabersayfasi, @erbaahabermerkezi, @erbaaradyotelevizyonu, @erbaakelkitgazetesi, @safranbolubirlikhaber, @safranboluhaber, @turhalsondakika, @turhalnet, @haberniksar, @niksardanismend, @yesilniksarr, @habertire, @buyuktiregazetesi, @alasehirhabercomtr, @alasehirtv
