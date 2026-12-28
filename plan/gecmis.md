@@ -490,6 +490,6 @@ Karusel: Windsor yine "Application request limit reached" döndü ama get_data k
 |---|---|---|---|---|
 | 2026-12-28 12:44 | POST (karusel 7 kare) | Haberciye ipucu: Yapay zekâ masanıza geldi, kuralınız hazır mı? 5 masa kuralı (AA2) | gorseller/2026-12-28/karusel-yapay-zeka-kurali-1..7.jpg | 18121046717171912 |
 | 2026-12-28 12:45 | STORY | Haberciye ipucu: Son dakika bandında dünkü haber mi duruyor? | gorseller/2026-12-28/hikaye-ipucu-son-dakika-bandi.jpg | 18408203890163170 |
-| 2026-12-28 20:00 | STORY | Kampanya: 2027'ye 4 gün var (hikaye-kampanya-4-gun) | gorseller/2026-12-28/hikaye-kampanya-4-gun.jpg | (send_later ile 20:00'de) |
+| 2026-12-28 20:00 | STORY | Kampanya: 2027'ye 4 gün var (hikaye-kampanya-4-gun) | gorseller/2026-12-28/hikaye-kampanya-4-gun.jpg | 18123106223005164 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-28, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-28.md): @ceyhansondakika, @crttvceyhan, @ceyhangazetesi, @pohahaber, @polatlipostasigazetesi, @polatlinin_sesiistiklal, @didymahaber, @didimgnchaber, @bergamacom, @somahaberi, @somakaraelmasgazetesi, @somatvnet, @soma_gundem, @carsamba_olaylar, @erbaahaberler60, @erbaahabersayfasi, @erbaahabermerkezi, @erbaaradyotelevizyonu, @erbaakelkitgazetesi, @safranbolubirlikhaber, @safranboluhaber, @turhalsondakika, @turhalnet, @haberniksar, @niksardanismend, @yesilniksarr, @habertire, @buyuktiregazetesi, @alasehirhabercomtr, @alasehirtv
