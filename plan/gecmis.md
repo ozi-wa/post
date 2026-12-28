@@ -493,3 +493,15 @@ Karusel: Windsor yine "Application request limit reached" döndü ama get_data k
 | 2026-12-28 20:00 | STORY | Kampanya: 2027'ye 4 gün var (hikaye-kampanya-4-gun) | gorseller/2026-12-28/hikaye-kampanya-4-gun.jpg | 18123106223005164 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-28, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-28.md): @ceyhansondakika, @crttvceyhan, @ceyhangazetesi, @pohahaber, @polatlipostasigazetesi, @polatlinin_sesiistiklal, @didymahaber, @didimgnchaber, @bergamacom, @somahaberi, @somakaraelmasgazetesi, @somatvnet, @soma_gundem, @carsamba_olaylar, @erbaahaberler60, @erbaahabersayfasi, @erbaahabermerkezi, @erbaaradyotelevizyonu, @erbaakelkitgazetesi, @safranbolubirlikhaber, @safranboluhaber, @turhalsondakika, @turhalnet, @haberniksar, @niksardanismend, @yesilniksarr, @habertire, @buyuktiregazetesi, @alasehirhabercomtr, @alasehirtv
+
+## 2026-12-28 akşam görevi → 29 Aralık içerikleri
+Format: **"Rakibiniz izlemesin"** (son formatlar: bülten parodisi, bölünmüş ekran, 3 soru, önce/sonra, arama motorunun gözünden; rakibiniz izlemesin en son 22.12). Konu: **haberin konumu + "tercih edilen kaynak" şeridi** (ozellikler Google/SEO: kategoriye "Haberlerin konumu" → yerel haber Google'a o şehirde geçen haber olarak bildirilir; haber sayfasında "Google'da tercih edilen kaynak olarak ekle" şeridi; Reels olarak ilk kez) — okur "yol kapandı" diye şehrinden haber arıyor → sizin haberiniz 35 dk önce girilmiş ama "konum: ?" → okur sizi tercih edilen kaynak yapmamış, "çünkü kimse ona sormadı" → Teleks: kategori ayarında konum + görselin altında şerit → 1 ay kullanın, memnun kalmazsanız ödemeyin. "Temsili" + "Sıralama vaadi değildir" etiketi; Google logosu yok (yalnızca yazı), rakip adresi "••••••.com", rakam/müşteri yok.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v27.html: TB..TG tahmini). Fon önerisi: **gizem (gizli dosya havası, saat tıkırtısı) → TE'de (Teleks) marimba sıcak çözülme**, key -2, seed 44.
+Hikâye 29.12 16:00 için send_later: trig_0129qsqG8iYMZdog6ySeyg5g. Üretim: sablon/gorsel_2026_12_28_aksam.py.
+v14–v26 için MP3 hâlâ gelmedi → 14 Reels sırada (v27 dahil). Reels'siz 15. gün.
+Analitik (Metricool 21–28.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV43/23/25 28.12 için 0, diğer günler boş; takipçi (IGEV01) 1. Windsor (son 21 gün): en iyi giden hâlâ **13.12 POV Reels 18123816701098980 — 116 izlenme / 98 erişim**, 09.12 Reels 18173438065465240 (115/99). 26.12 ve 28.12 karuseller 0 izlenme; 19–25.12 karuseller 1–3 izlenme, 1 erişim. Kayıt/paylaşım hep 0.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-29 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Rakibiniz izlemesin: Haberiniz hangi şehirde geçiyor? (haberlerin konumu + tercih edilen kaynak şeridi) | sablon/v27.html → videos/teleks-haberin-sehri.mp4 · müzik önerisi: gizem→marimba/-2/44 | — |
+| 2026-12-29 16:00 | STORY | Soru: "Okur şehrinden bir haber arıyor. Sizi buluyor mu?" (A–D) | gorseller/2026-12-29/hikaye-soru-haber-sehri.jpg | (16:00'da Windsor.ai ile) |
