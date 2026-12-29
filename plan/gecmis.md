@@ -505,3 +505,17 @@ Analitik (Metricool 21–28.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV
 |---|---|---|---|---|
 | 2026-12-29 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Rakibiniz izlemesin: Haberiniz hangi şehirde geçiyor? (haberlerin konumu + tercih edilen kaynak şeridi) | sablon/v27.html → videos/teleks-haberin-sehri.mp4 · müzik önerisi: gizem→marimba/-2/44 | — |
 | 2026-12-29 16:00 | STORY | Soru: "Okur şehrinden bir haber arıyor. Sizi buluyor mu?" (A–D) | gorseller/2026-12-29/hikaye-soru-haber-sehri.jpg | (16:00'da Windsor.ai ile) |
+
+## 2026-12-29 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: konu havuzunda yeni (yıl sonu zamanlı) — karusel **"'2026'da şehrimizde neler oldu?' Bu haberi herkes yazacak. Okunan yıl sonu derlemesi için 6 adım"** (Haberciye ipucu, 8 kare: arşivden başla/çok okunanlar, ay ay tek olay tek cümle, her maddeden kendi haberine link, "peki sonra ne oldu?" son durum satırı, şehrin sesi [esnaf/muhtar/öğrenci], bugün yaz/yayın saatini planla + başlık kontrol listesi + "şehrin diğer sitesi" karesi; rakam/firma yok; Teleks yalnızca son karede: Çok Okunanlar süre seçimi, planlı yayın, ilgili haber kutuları — ozellikler) ve hikâye ipucu **"1 Ocak sabahı 20 kutlama mesajı geldi. 20 haber mi?"** (tek derleme haber + şehir adı, her mesajdan tek cümle ve kimin söylediği, bülteni olduğu gibi basmayın, yeni mesajı aynı habere ekleyin; Teleks: "benzer haber" uyarısı güncellemeyi önerir — ozellikler).
+Kampanya hikâyesi: "2027'ye 3 gün var. 'Uygun zaman' bekliyorsanız, o zaman bu." — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01TpHPzaWXwrrf3kiMgXtfUF.
+Karusel: Windsor yine "Application request limit reached" döndü ama get_data kontrolünde gönderi yayındaydı (tek kopya, https://www.instagram.com/p/DhhyNDziB7Q/) → yeniden denenmedi. İlk yorum id: 18008318378804331.
+Üretim: sablon/gorsel_2026_12_29_ogle.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-29 12:44 | POST (karusel 8 kare) | Haberciye ipucu: "2026'da şehrimizde neler oldu?" Okunan yıl sonu derlemesi için 6 adım | gorseller/2026-12-29/karusel-yil-sonu-derleme-1..8.jpg | 18125828600046538 |
+| 2026-12-29 12:45 | STORY | Haberciye ipucu: 1 Ocak sabahı 20 kutlama mesajı, 20 haber mi? (tek derleme haber) | gorseller/2026-12-29/hikaye-ipucu-kutlama-mesajlari.jpg | 18121115363624472 |
+| 2026-12-29 20:00 | STORY | Kampanya: 2027'ye 3 gün var (hikaye-kampanya-3-gun) | gorseller/2026-12-29/hikaye-kampanya-3-gun.jpg | (20:00'de Windsor.ai ile) |
+
+Etkileşim listesi (2026-12-29, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-29.md): @kiziltepe__tv, @qosertv, @kosartvv, @gemlikhaberleri, @gemlikgundem, @yenigemlik, @gemlikdogruhaber, @gemlikkorfezgazetesi, @gemlik.haberci, @habergemlik, @biganinsesi, @biga.anlik, @biga_haber, @bigacarsambapostasi, @akcakocahaberlerii, @akcakocahaber93, @yeniakcakocahaber, @akcakocahavadis, @bulancakhaber, @bulancaksondakikaofficial, @vezirkopru_guncel_haber, @vezirkopruyasam, @mudanyagundem, @mudanyaduysun, @termehaberajansi, @termehaber_com, @termehabertv, @termesondakika, @terme_gundem, @karamursel.tv
