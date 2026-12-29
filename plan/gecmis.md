@@ -516,6 +516,6 @@ Karusel: Windsor yine "Application request limit reached" döndü ama get_data k
 |---|---|---|---|---|
 | 2026-12-29 12:44 | POST (karusel 8 kare) | Haberciye ipucu: "2026'da şehrimizde neler oldu?" Okunan yıl sonu derlemesi için 6 adım | gorseller/2026-12-29/karusel-yil-sonu-derleme-1..8.jpg | 18125828600046538 |
 | 2026-12-29 12:45 | STORY | Haberciye ipucu: 1 Ocak sabahı 20 kutlama mesajı, 20 haber mi? (tek derleme haber) | gorseller/2026-12-29/hikaye-ipucu-kutlama-mesajlari.jpg | 18121115363624472 |
-| 2026-12-29 20:00 | STORY | Kampanya: 2027'ye 3 gün var (hikaye-kampanya-3-gun) | gorseller/2026-12-29/hikaye-kampanya-3-gun.jpg | (20:00'de Windsor.ai ile) |
+| 2026-12-29 20:00 | STORY | Kampanya: 2027'ye 3 gün var (hikaye-kampanya-3-gun) | gorseller/2026-12-29/hikaye-kampanya-3-gun.jpg | 17974121523238383 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-29, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-29.md): @kiziltepe__tv, @qosertv, @kosartvv, @gemlikhaberleri, @gemlikgundem, @yenigemlik, @gemlikdogruhaber, @gemlikkorfezgazetesi, @gemlik.haberci, @habergemlik, @biganinsesi, @biga.anlik, @biga_haber, @bigacarsambapostasi, @akcakocahaberlerii, @akcakocahaber93, @yeniakcakocahaber, @akcakocahavadis, @bulancakhaber, @bulancaksondakikaofficial, @vezirkopru_guncel_haber, @vezirkopruyasam, @mudanyagundem, @mudanyaduysun, @termehaberajansi, @termehaber_com, @termehabertv, @termesondakika, @terme_gundem, @karamursel.tv
