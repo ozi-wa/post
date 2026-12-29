@@ -1,0 +1,196 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+/* v28 — "Arama motorunun gözünden": haber gibi girilen tanıtım yazısı, işaretsiz ücretli link → "Ben buna link satışı derim" (tanıtım/sponsorlu kategori) */
+#tems{position:absolute;right:60px;top:70px;font-weight:700;font-size:26px;letter-spacing:4px;opacity:.55}
+/* S1 göz */
+#k0{position:absolute;left:0;right:0;top:280px;text-align:center;font-weight:800;font-size:44px;letter-spacing:10px;opacity:.85}
+#eye{position:absolute;left:50%;top:420px;width:520px;height:300px;margin-left:-260px}
+#h1{position:absolute;left:70px;right:70px;top:820px;text-align:center;font-weight:900;font-size:100px;line-height:1.04;letter-spacing:-3px}
+#h2{position:absolute;left:70px;right:70px;top:1210px;text-align:center;font-weight:800;font-size:52px;line-height:1.25;opacity:.9}
+/* S2 haber kartı */
+#b0{position:absolute;left:70px;right:70px;top:170px;font-weight:900;font-size:86px;line-height:1.04;letter-spacing:-2px}
+#nc{position:absolute;left:70px;right:70px;top:400px;border-radius:32px;background:#f4f6fb;color:#0b1530;padding:36px 44px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+#nc .tg{display:inline-block;background:#0b1530;color:#fff;font-weight:900;font-size:30px;letter-spacing:3px;padding:10px 22px;border-radius:12px;margin-bottom:22px}
+#nc .hd{font-weight:900;font-size:54px;line-height:1.12;letter-spacing:-1px;margin-bottom:24px}
+#nc .ln{height:28px;border-radius:14px;background:#c9d1e3;margin-bottom:18px}
+#lk{display:inline-flex;align-items:center;gap:14px;font-weight:900;font-size:44px;color:#1d4ed8;border-bottom:6px solid #1d4ed8;padding:4px 6px;margin:4px 0 18px;border-radius:8px}
+.row{position:absolute;left:70px;right:70px;display:flex;align-items:center;gap:28px;padding:26px 34px;border-radius:24px;background:rgba(255,255,255,.08);border:4px solid rgba(255,255,255,.25);font-weight:900;font-size:56px;letter-spacing:-1px}
+.row .ic{width:76px;height:76px;border-radius:50%;background:#e11d2e;display:flex;align-items:center;justify-content:center;flex:none;font-size:50px;font-weight:900}
+.row.ok{border-color:rgba(46,229,122,.75);background:rgba(46,229,122,.12)}
+.row.ok .ic{background:#22c55e}
+#r1{top:1190px}#r2{top:1380px}
+/* S3 damga */
+#c0{position:absolute;left:70px;right:70px;top:330px;text-align:center;font-weight:900;font-size:104px;line-height:1.04;letter-spacing:-3px}
+#stamp{position:absolute;left:110px;right:110px;top:780px;border:16px solid #ff2d3f;border-radius:30px;padding:40px 10px;text-align:center;color:#ff2d3f;font-weight:900;font-size:120px;line-height:1;letter-spacing:-2px;background:rgba(11,21,48,.85)}
+#cn{position:absolute;left:80px;right:80px;top:1240px;text-align:center;font-weight:700;font-size:38px;opacity:.8;line-height:1.35}
+/* S4 güven */
+#gr{position:absolute;left:90px;right:90px;top:220px;display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.mc{height:250px;border-radius:26px;background:#f4f6fb;padding:28px 30px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.mc .tg{display:inline-block;width:150px;height:30px;border-radius:10px;background:#0b1530;margin-bottom:24px}
+.mc .ln{height:24px;border-radius:12px;background:#c9d1e3;margin-bottom:16px}
+#qm{position:absolute;left:0;right:0;top:390px;text-align:center;font-weight:900;font-size:360px;line-height:1;color:#ff2d3f;text-shadow:0 20px 60px rgba(0,0,0,.6)}
+#d0{position:absolute;left:70px;right:70px;top:1140px;text-align:center;font-weight:900;font-size:84px;line-height:1.06;letter-spacing:-2px}
+/* S5 sorun değil / saklamak */
+#e1{position:absolute;left:70px;right:70px;top:420px;text-align:center;font-weight:900;font-size:96px;line-height:1.05;letter-spacing:-3px}
+#e2{position:absolute;left:70px;right:70px;top:960px;text-align:center;font-weight:900;font-size:150px;line-height:1;letter-spacing:-4px}
+/* S6 Teleks */
+#t0{position:absolute;left:60px;right:40px;top:170px;font-weight:900;font-size:76px;line-height:1.03;letter-spacing:-3px}
+#pn{position:absolute;left:70px;right:70px;top:440px;border-radius:36px;background:#f4f6fb;color:#0b1530;padding:40px 44px 14px;box-shadow:0 40px 90px rgba(0,0,0,.5)}
+#pn .lb{font-weight:800;font-size:32px;letter-spacing:3px;opacity:.55;margin-bottom:18px}
+#pn .cat{display:inline-block;background:#f59e0b;color:#0b1530;font-weight:900;font-size:40px;letter-spacing:3px;padding:12px 26px;border-radius:14px;margin-bottom:30px}
+.fd{display:flex;align-items:center;gap:22px;border:4px solid #d5dbea;border-radius:22px;padding:22px 26px;font-weight:800;font-size:42px;margin-bottom:24px}
+.fd b{font-weight:900}
+.fd .ck{width:58px;height:58px}
+#ok{position:absolute;left:50%;top:1240px;width:940px;margin-left:-470px;height:150px;border-radius:75px;background:#22c55e;display:flex;align-items:center;justify-content:center;gap:24px;font-weight:900;font-size:50px;white-space:nowrap;box-shadow:0 20px 60px rgba(34,197,94,.4)}
+/* S7 */
+#f1{position:absolute;left:0;right:0;top:600px;text-align:center;font-weight:900;font-size:124px;letter-spacing:-4px;line-height:1}
+#f2{position:absolute;left:80px;right:80px;top:840px;text-align:center;font-weight:900;font-size:86px;letter-spacing:-2px;line-height:1.1}
+/* S8 */
+#sub{position:absolute;left:0;right:0;top:290px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+#g1{position:absolute;left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:88px;line-height:1.04;letter-spacing:-3px}
+#note{position:absolute;left:0;right:0;bottom:70px;text-align:center;font-weight:700;font-size:28px;letter-spacing:2px;opacity:.55}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div id="tems">TEMSİLİ</div>
+<div class="layer" id="sA">
+  <div id="k0">ARAMA MOTORUNUN GÖZÜNDEN</div>
+  <svg id="eye" viewBox="0 0 520 300"><path d="M20 150 Q260 -40 500 150 Q260 340 20 150Z" fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round"/>
+    <g id="iris"><circle cx="260" cy="150" r="82" fill="#2962ff"/><circle cx="260" cy="150" r="38" fill="#0b1530"/><circle cx="236" cy="124" r="14" fill="#fff"/></g>
+    <rect id="lid" x="0" y="0" width="520" height="0" fill="#0b1530"/></svg>
+  <div id="h1">Dün akşam<br><span class="red">haber gibi</span><br>bir yazı girdiniz.</div>
+  <div id="h2">Ben okudum.</div>
+</div>
+<div class="layer" id="sB">
+  <div id="b0">Başlık haber.<br><span class="red">İçi ilan.</span></div>
+  <div id="nc"><div class="tg">HABER · DÜN 21:40</div>
+    <div class="hd">Şehrin en uygun mobilya mağazası kapılarını açtı</div>
+    <div class="ln" style="width:100%"></div><div class="ln" style="width:86%"></div>
+    <div id="lk">→ magaza-ornek.com</div>
+    <div class="ln" style="width:92%"></div><div class="ln" style="width:58%"></div></div>
+  <div class="row" id="r1"><div class="ic">✕</div>“Tanıtım” etiketi yok</div>
+  <div class="row" id="r2"><div class="ic">✕</div>Ücretli link işaretsiz</div>
+</div>
+<div class="layer" id="sC">
+  <div id="c0">Ben buna<br>haber demem.</div>
+  <div id="stamp">LİNK<br>SATIŞI</div>
+  <div id="cn">Arama motoru kuralı: ücretli bağlantılar<br>işaretlenmeli (rel="sponsored").</div>
+</div>
+<div class="layer" id="sD">
+  <div id="gr">
+    <div class="mc" id="m0"><div class="tg"></div><div class="ln" style="width:100%"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div></div>
+    <div class="mc" id="m1"><div class="tg"></div><div class="ln" style="width:100%"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div></div>
+    <div class="mc" id="m2"><div class="tg"></div><div class="ln" style="width:100%"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div></div>
+    <div class="mc" id="m3"><div class="tg"></div><div class="ln" style="width:100%"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div></div>
+  </div>
+  <div id="qm">?</div>
+  <div id="d0">Sitenizin geri kalanına da<br><span class="red">daha az güvenirim.</span></div>
+</div>
+<div class="layer" id="sE">
+  <div id="e1">Tanıtım yazısı yayınlamak<br><span class="green">sorun değil.</span></div>
+  <div id="e2">Saklamak<br><span class="red">sorun.</span></div>
+</div>
+<div class="layer" id="sF">
+  <div id="t0">Teleks'te tanıtım yazısı<br><span class="green">kimliğini saklamaz.</span></div>
+  <div id="pn">
+    <div class="lb">KATEGORİ</div>
+    <div class="cat">TANITIM / SPONSORLU</div>
+    <div class="fd" id="fd0"><span class="ck">✓</span>Arama motoruna: <b>sponsorlu</b></div>
+    <div class="fd" id="fd1"><span class="ck">✓</span>Haber site haritasına: <b>girmez</b></div>
+    <div class="fd" id="fd2"><span class="ck">✓</span>Okura: <b>“Tanıtım” etiketi</b></div>
+  </div>
+  <div id="ok">HER YAZI KENDİ ADIYLA <span class="ck" style="width:70px;height:70px;background:#fff"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3.5" stroke-linecap="round"><path d="M4 12l5 5L20 6"/></svg></span></div>
+</div>
+<div class="layer" id="sG">
+  <div id="f1">1 ay <span class="green">kullanın.</span></div>
+  <div id="f2">Memnun kalmazsanız<br><span class="green">ödemeyin.</span></div>
+</div>
+<div class="layer" id="sH">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div id="g1">İlan ilan olsun.<br><span class="green">Haber haber kalsın.</span></div>
+  <div class="ctr" id="wal" style="top:1000px;font-weight:700;font-size:40px">Şimdi geç, 1 ay sonra öde</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="url" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+  <div id="note">Temsili canlandırma · Sıralama vaadi değildir</div>
+</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+document.querySelectorAll('.fd .ck').forEach(e=>e.innerHTML='<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><path d="M4 12l5 5L20 6"/></svg>');
+// sahne zamanları (seslendirmeye oturtulacak — tahmini)
+let TB=4.4,TC=8.6,TD=11.4,TE=15.0,TF=18.4,TG=25.0,TH=28.0;
+const S=[['sA',0,TB],['sB',TB,TC],['sC',TC,TD],['sD',TD,TE],['sE',TE,TF],['sF',TF,TG],['sG',TG,TH],['sH',TH,999]];
+window.render=function(t){
+  bg(t);
+  for(const[id,a,b] of S) vis(id,t>=a&&t<b+.05);
+  vis('tems',t<TF);$('tems').style.opacity=.55*seg(t,0,.3);
+  const out=(id,b)=>{$(id).style.opacity=1-eio(seg(t,b-.25,b))};
+  if(t<TB+.05){
+    const k=eo(seg(t,0,.35)); set('k0',k*.85,0,(1-k)*-30);
+    const e=eob(seg(t,.1,.5)); set('eye',seg(t,.1,.2),0,0,.6+.4*e);
+    $('iris').setAttribute('transform',`translate(${Math.sin(t*2.2)*70},0)`);
+    const bl=t>2.7&&t<3.0?Math.sin(seg(t,2.7,3.0)*Math.PI):0; $('lid').setAttribute('height',300*bl);
+    const h=eo5(seg(t,.4,.8)); set('h1',h,0,(1-h)*60,1,0,(1-h)*10);
+    const h2=eob(seg(t,2.0,2.4)); set('h2',seg(t,2.0,2.1)*.9,0,0,1.3-.3*h2);
+    out('sA',TB);
+  }
+  if(t>=TB&&t<TC+.05){
+    const l=t-TB;
+    const a=eo(seg(l,0,.35)); set('b0',a,0,(1-a)*-30);
+    const n=eo(seg(l,.25,.65)); set('nc',n,0,(1-n)*120);
+    const lk=l>1.0?1+Math.max(0,Math.sin((l-1.0)*Math.PI*2.2))*.08:1; set('lk',seg(l,.6,.7),0,0,lk);
+    for(let i=1;i<=2;i++){const p=eo5(seg(l,1.6+i*.8,1.95+i*.8));set('r'+i,p,(1-p)*-900,0)}
+    out('sB',TC);
+  }
+  if(t>=TC&&t<TD+.05){
+    const l=t-TC;
+    const a=eo(seg(l,0,.35)); set('c0',a,0,(1-a)*-30);
+    const s=eob(seg(l,.9,1.25)); const sh=l>1.25&&l<1.5?Math.sin(l*90)*7*(1-seg(l,1.25,1.5)):0;
+    set('stamp',seg(l,.9,.95),sh,0,2-1*s,-4);
+    const n=eo(seg(l,1.6,2.0)); set('cn',n*.8,0,(1-n)*20);
+    out('sC',TD);
+  }
+  if(t>=TD&&t<TE+.05){
+    const l=t-TD;
+    for(let i=0;i<4;i++){const p=eo5(seg(l,i*.15,.35+i*.15)); const g=seg(l,1.2,2.2); set('m'+i,p*(1-.55*g),0,(1-p)*80,1,0,g*3)}
+    const q=eob(seg(l,1.3,1.7)); set('qm',seg(l,1.3,1.4),0,0,.4+.6*q);
+    const d=eo5(seg(l,1.8,2.2)); set('d0',d,0,(1-d)*50);
+    out('sD',TE);
+  }
+  if(t>=TE&&t<TF+.05){
+    const l=t-TE;
+    const a=eo5(seg(l,0,.4)); set('e1',a,0,(1-a)*50);
+    const b=eob(seg(l,1.6,2.0)); set('e2',seg(l,1.6,1.7),0,0,1.5-.5*b);
+    out('sE',TF);
+  }
+  flash(t,TF,.3,.7);
+  if(t>=TF&&t<TG+.05){
+    const l=t-TF;
+    const t0=eob(seg(l,0,.4)); set('t0',seg(l,0,.08),0,0,1.2-.2*t0);
+    const pn=eo(seg(l,.3,.7)); set('pn',pn,0,(1-pn)*120);
+    for(let i=0;i<3;i++){const p=eo5(seg(l,1.2+i*1.2,1.55+i*1.2));set('fd'+i,p,(1-p)*-700,0)}
+    const o=eob(seg(l,5.0,5.4)); set('ok',seg(l,5.0,5.1),0,0,.5+.5*o);
+    out('sF',TG);
+  }
+  if(t>=TG&&t<TH+.05){
+    const l=t-TG;
+    const f1=eob(seg(l,0,.35)); set('f1',seg(l,0,.08),0,0,1.3-.3*f1);
+    const f2=eo5(seg(l,1.0,1.4)); set('f2',f2,0,(1-f2)*50,1,0,(1-f2)*10);
+    out('sG',TH);
+  }
+  if(t>=TH){
+    const l=t-TH;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const gp=eo5(seg(l,.3,.7)); set('g1',gp,0,(1-gp)*60,1,0,(1-gp)*12);
+    const wl=eo(seg(l,.9,1.2)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.0,1.4)); const pulse=l>1.7?1+Math.max(0,Math.sin((l-1.7)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.0,1.1),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.2,1.5)); set('url',up,0,(1-up)*20);
+    const nt=eo(seg(l,1.5,1.8)); set('note',nt*.55);
+  }
+};
+window.render(0);
+</script></body></html>
