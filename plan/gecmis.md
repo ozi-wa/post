@@ -504,7 +504,7 @@ Analitik (Metricool 21–28.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2026-12-29 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Rakibiniz izlemesin: Haberiniz hangi şehirde geçiyor? (haberlerin konumu + tercih edilen kaynak şeridi) | sablon/v27.html → videos/teleks-haberin-sehri.mp4 · müzik önerisi: gizem→marimba/-2/44 | — |
-| 2026-12-29 16:00 | STORY | Soru: "Okur şehrinden bir haber arıyor. Sizi buluyor mu?" (A–D) | gorseller/2026-12-29/hikaye-soru-haber-sehri.jpg | (16:00'da Windsor.ai ile) |
+| 2026-12-29 16:00 | STORY | Soru: "Okur şehrinden bir haber arıyor. Sizi buluyor mu?" (A–D) | gorseller/2026-12-29/hikaye-soru-haber-sehri.jpg | 18095814863292533 (Windsor.ai, 16:00) |
 
 ## 2026-12-29 (öğle görevi, Windsor.ai ile anında yayın)
 Konular: konu havuzunda yeni (yıl sonu zamanlı) — karusel **"'2026'da şehrimizde neler oldu?' Bu haberi herkes yazacak. Okunan yıl sonu derlemesi için 6 adım"** (Haberciye ipucu, 8 kare: arşivden başla/çok okunanlar, ay ay tek olay tek cümle, her maddeden kendi haberine link, "peki sonra ne oldu?" son durum satırı, şehrin sesi [esnaf/muhtar/öğrenci], bugün yaz/yayın saatini planla + başlık kontrol listesi + "şehrin diğer sitesi" karesi; rakam/firma yok; Teleks yalnızca son karede: Çok Okunanlar süre seçimi, planlı yayın, ilgili haber kutuları — ozellikler) ve hikâye ipucu **"1 Ocak sabahı 20 kutlama mesajı geldi. 20 haber mi?"** (tek derleme haber + şehir adı, her mesajdan tek cümle ve kimin söylediği, bülteni olduğu gibi basmayın, yeni mesajı aynı habere ekleyin; Teleks: "benzer haber" uyarısı güncellemeyi önerir — ozellikler).
