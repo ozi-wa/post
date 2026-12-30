@@ -543,6 +543,6 @@ NOT (yayın linkleri): push sonrası raw.githubusercontent.com/.../master/... ye
 |---|---|---|---|---|
 | 2026-12-30 12:45 | POST (karusel 8 kare) | Haberciye ipucu: Resmî ilanda kişisel veri var, 7 gün sonra ne yapacaksınız? 4 adım (AB2) | gorseller/2026-12-30/karusel-ilan-7-gun-1..8.jpg | 17936916867166513 |
 | 2026-12-30 12:45 | STORY | Haberciye ipucu: Yeni yılın ilk işi, künyenizi açın | gorseller/2026-12-30/hikaye-ipucu-kunye-2027.jpg | 18083081141733471 |
-| 2026-12-30 20:00 | STORY | Kampanya: 2027'ye 2 gün var (hikaye-kampanya-2-gun) | gorseller/2026-12-30/hikaye-kampanya-2-gun.jpg | (send_later ile 20:00'de) |
+| 2026-12-30 20:00 | STORY | Kampanya: 2027'ye 2 gün var (hikaye-kampanya-2-gun) | gorseller/2026-12-30/hikaye-kampanya-2-gun.jpg | 18116141702369000 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-30, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-30.md): @kadirlisondakika, @kadirligundem, @kadirlipostasi, @kirikhan.haber, @kirikhanolay, @cerkezkoytanik, @cerkezkoy.sondakika, @silivrihaber, @gazetesilivri, @sondakikasilivri, @silivriden_haber, @bizimsilivri, @silivritvtr, @erganidegundem, @erganihabertv, @erganisayfasi, @burhaniyesondakika, @gonentv, @gonenhaberajansi, @sungurluhabermerkezi, @sungurluhaberajansi, @sungurlugazetesi, @susurluk_haber, @sorgunlumhaber, @kemalpasahaberi, @izmir_kemalpasa_haberleri, @mkp.medya, @afyonhaber, @afyoneshaber, @haberlerafyon
