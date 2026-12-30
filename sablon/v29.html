@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+/* v29 — önce/sonra: haber yayında ama iş bitmedi → her habere 3 hesaba elle paylaşım → "Yayınla"ya bir kez bas, üç hesaba kendiliğinden (otomatik sosyal paylaşım) */
+#tems{position:absolute;right:60px;top:70px;font-weight:700;font-size:26px;letter-spacing:4px;opacity:.55}
+.badge{position:absolute;left:70px;top:150px;font-weight:900;font-size:46px;letter-spacing:10px;padding:14px 34px;border-radius:16px}
+.badge.r{background:#e11d2e}.badge.g{background:#22c55e;color:#0b1530}
+#clk{position:absolute;right:70px;top:150px;font-weight:900;font-size:64px;letter-spacing:2px;font-variant-numeric:tabular-nums}
+/* S1 */
+#pub{position:absolute;left:50%;top:430px;width:800px;margin-left:-400px;height:150px;border-radius:75px;background:#22c55e;display:flex;align-items:center;justify-content:center;gap:24px;font-weight:900;font-size:58px;color:#0b1530}
+#a1{position:absolute;left:70px;right:70px;top:720px;text-align:center;font-weight:900;font-size:120px;line-height:1.02;letter-spacing:-4px}
+#a2{position:absolute;left:70px;right:70px;top:1100px;text-align:center;font-weight:900;font-size:96px;line-height:1.05;letter-spacing:-3px}
+/* S2 telefon */
+#ph{position:absolute;left:50%;top:330px;width:760px;margin-left:-380px;height:1180px;border-radius:70px;background:#060d22;border:12px solid #26324f;box-shadow:0 40px 90px rgba(0,0,0,.55);overflow:hidden}
+#ph .nt{position:absolute;left:50%;top:22px;width:200px;height:40px;margin-left:-100px;border-radius:20px;background:#26324f}
+.ap{position:absolute;left:44px;right:44px;height:270px;border-radius:34px;background:#f4f6fb;color:#0b1530;padding:30px 34px}
+.ap .nm{font-weight:900;font-size:50px;letter-spacing:-1px;display:flex;align-items:center;gap:20px}
+.ap .dt{width:30px;height:30px;border-radius:50%;background:#8a94ab}
+.ap .ac{margin-top:26px;font-weight:800;font-size:40px;color:#e11d2e;display:flex;align-items:center;gap:16px}
+.ap .bar{margin-top:22px;height:22px;border-radius:11px;background:#c9d1e3;overflow:hidden}
+.ap .bar i{display:block;height:100%;background:#e11d2e;width:0}
+#p0{top:110px}#p1{top:420px}#p2{top:730px}
+#cap2{position:absolute;left:60px;right:60px;top:1580px;text-align:center;font-weight:900;font-size:78px;letter-spacing:-2px}
+/* S3 */
+#stk{position:absolute;left:50%;top:330px;width:820px;margin-left:-410px;height:700px}
+.sc{position:absolute;left:0;right:0;height:150px;border-radius:26px;background:#f4f6fb;color:#0b1530;display:flex;align-items:center;gap:22px;padding:0 34px;font-weight:900;font-size:44px;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.sc .x{margin-left:auto;font-size:38px;color:#e11d2e}
+#c1{position:absolute;left:70px;right:70px;top:1150px;text-align:center;font-weight:900;font-size:118px;line-height:1.02;letter-spacing:-4px}
+/* S4 hesap */
+#q0{position:absolute;left:70px;right:70px;top:300px;text-align:center;font-weight:900;font-size:84px;line-height:1.06;letter-spacing:-2px}
+#calc{position:absolute;left:90px;right:90px;top:620px;border-radius:36px;background:#f4f6fb;color:#0b1530;padding:44px 50px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.cl{display:flex;align-items:center;justify-content:space-between;font-weight:900;font-size:62px;padding:18px 0;border-bottom:5px solid #d5dbea}
+.cl:last-child{border-bottom:none}
+.bx{min-width:230px;height:100px;border:6px dashed #e11d2e;border-radius:20px;display:flex;align-items:center;justify-content:center;color:#e11d2e;font-size:70px}
+#cr0,#cr1,#cr2{opacity:0}
+#q1{position:absolute;left:70px;right:70px;top:1320px;text-align:center;font-weight:900;font-size:110px;letter-spacing:-3px}
+/* S5 rakip */
+#e0{position:absolute;left:70px;right:70px;top:300px;text-align:center;font-weight:900;font-size:96px;line-height:1.05;letter-spacing:-3px}
+#post{position:absolute;left:110px;right:110px;top:640px;border-radius:34px;background:#f4f6fb;color:#0b1530;padding:34px 40px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+#post .hd{display:flex;align-items:center;gap:22px;font-weight:900;font-size:42px}
+#post .av{width:80px;height:80px;border-radius:50%;background:#8a94ab}
+#post .im{margin-top:26px;height:300px;border-radius:22px;background:linear-gradient(135deg,#9aa6c2,#c9d1e3)}
+#post .tx{margin-top:24px;font-weight:900;font-size:44px;line-height:1.15}
+#post .tm{margin-top:14px;font-weight:700;font-size:34px;color:#e11d2e}
+#e1{position:absolute;left:70px;right:70px;top:1440px;text-align:center;font-weight:900;font-size:88px;line-height:1.05;letter-spacing:-2px}
+/* S6 sonra */
+#t0{position:absolute;left:70px;right:70px;top:290px;font-weight:900;font-size:80px;line-height:1.04;letter-spacing:-3px}
+#btn{position:absolute;left:50%;top:560px;width:640px;margin-left:-320px;height:160px;border-radius:80px;background:#22c55e;color:#0b1530;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:66px;letter-spacing:4px;box-shadow:0 20px 60px rgba(34,197,94,.45)}
+#cur{position:absolute;left:640px;top:660px;width:90px;height:90px}
+.dr{position:absolute;left:90px;right:90px;height:150px;border-radius:28px;background:#f4f6fb;color:#0b1530;display:flex;align-items:center;gap:26px;padding:0 34px;font-weight:900;font-size:50px;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.dr .st{margin-left:auto;font-size:36px;font-weight:800;color:#16a34a;display:flex;align-items:center;gap:14px}
+.dr .ck{width:58px;height:58px}
+#d0{top:820px}#d1{top:1000px}#d2{top:1180px}
+#rt{position:absolute;left:90px;right:90px;top:1390px;display:flex;align-items:center;justify-content:center;gap:22px;font-weight:800;font-size:42px}
+#rt span{background:#f59e0b;color:#0b1530;font-weight:900;padding:14px 30px;border-radius:16px}
+/* S7 */
+#f1{position:absolute;left:0;right:0;top:600px;text-align:center;font-weight:900;font-size:124px;letter-spacing:-4px;line-height:1}
+#f2{position:absolute;left:80px;right:80px;top:840px;text-align:center;font-weight:900;font-size:86px;letter-spacing:-2px;line-height:1.1}
+/* S8 */
+#sub{position:absolute;left:0;right:0;top:290px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+#g1{position:absolute;left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:88px;line-height:1.04;letter-spacing:-3px}
+#note{position:absolute;left:0;right:0;bottom:70px;text-align:center;font-weight:700;font-size:28px;letter-spacing:2px;opacity:.55}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div id="tems">TEMSİLİ</div>
+<div class="badge r" id="bgA">ÖNCE</div>
+<div id="clk">21:02</div>
+<div class="layer" id="sA">
+  <div id="pub"><span class="ck" style="width:76px;height:76px;background:#0b1530"></span>HABER YAYINDA</div>
+  <div id="a1">İş bitti mi?</div>
+  <div id="a2"><span class="red">Daha yeni<br>başlıyor.</span></div>
+</div>
+<div class="layer" id="sB">
+  <div id="ph"><div class="nt"></div>
+    <div class="ap" id="p0"><div class="nm"><span class="dt"></span>Facebook</div><div class="ac">Linki yapıştır…</div><div class="bar"><i id="b0"></i></div></div>
+    <div class="ap" id="p1"><div class="nm"><span class="dt"></span>Instagram</div><div class="ac">Görseli kırp, yazıyı yaz…</div><div class="bar"><i id="b1"></i></div></div>
+    <div class="ap" id="p2"><div class="nm"><span class="dt"></span>Threads</div><div class="ac">Bir daha yaz…</div><div class="bar"><i id="b2"></i></div></div>
+  </div>
+  <div id="cap2">Tek tek. <span class="red">Elle.</span></div>
+</div>
+<div class="layer" id="sC">
+  <div id="stk"></div>
+  <div id="c1">Her haber.<br><span class="red">Her gün.</span></div>
+</div>
+<div class="layer" id="sD">
+  <div id="q0">Günde kaç haber<br>giriyorsunuz?</div>
+  <div id="calc">
+    <div class="cl" id="cr0">Haber / gün <span class="bx">?</span></div>
+    <div class="cl" id="cr1">× hesap <span style="font-size:80px">3</span></div>
+    <div class="cl" id="cr2">= elle paylaşım <span class="bx">?</span></div>
+  </div>
+  <div id="q1">O süre <span class="red">kimin?</span></div>
+</div>
+<div class="layer" id="sE">
+  <div id="e0">Siz kopyalarken…</div>
+  <div id="post"><div class="hd"><span class="av"></span>şehrin diğer sayfası</div><div class="im"></div>
+    <div class="tx">Aynı haber. Çoktan paylaşıldı.</div><div class="tm">PAYLAŞILDI · ŞİMDİ</div></div>
+  <div id="e1">Okur onu <span class="red">gördü.</span></div>
+</div>
+<div class="layer" id="sF">
+  <div class="badge g" id="bgF" style="top:150px">SONRA</div>
+  <div id="t0">Bir kez<br><span class="green">basıyorsunuz.</span></div>
+  <div id="btn">YAYINLA</div>
+  <svg id="cur" viewBox="0 0 24 24"><path d="M4 2l16 9-7 2-3 7z" fill="#fff" stroke="#0b1530" stroke-width="1.5" stroke-linejoin="round"/></svg>
+  <div class="dr" id="d0">Facebook sayfası<div class="st"><span class="ck"></span>gitti</div></div>
+  <div class="dr" id="d1">Instagram<div class="st"><span class="ck"></span>gitti</div></div>
+  <div class="dr" id="d2">Threads<div class="st"><span class="ck"></span>gitti</div></div>
+  <div id="rt">Takılırsa panel söyler: <span>TEKRAR DENE</span></div>
+</div>
+<div class="layer" id="sG">
+  <div id="f1">1 ay <span class="green">kullanın.</span></div>
+  <div id="f2">Memnun kalmazsanız<br><span class="green">ödemeyin.</span></div>
+</div>
+<div class="layer" id="sH">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div id="g1">Haberi bir kez girin.<br><span class="green">Gerisi kendiliğinden.</span></div>
+  <div class="ctr" id="wal" style="top:1000px;font-weight:700;font-size:40px">Şimdi geç, 1 ay sonra öde</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="url" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+  <div id="note">Temsili canlandırma · Her hesap ayrı açılıp kapanır</div>
+</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+const CKB='<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><path d="M4 12l5 5L20 6"/></svg>';
+document.querySelectorAll('.ck').forEach(e=>e.innerHTML=CKB);
+// kart yığını
+const SN=['Kaza haberi','Belediye meclisi','Maç sonucu','Hava uyarısı','Okul tatili'];
+$('stk').innerHTML=SN.map((s,i)=>`<div class="sc" id="sc${i}">${s}<span class="x">3 hesap · elle</span></div>`).join('');
+// sahne zamanları (seslendirmeye oturtulacak — tahmini)
+let TB=3.6,TC=8.6,TD=11.2,TE=15.6,TF=18.8,TG=25.4,TH=28.4;
+const S=[['sA',0,TB],['sB',TB,TC],['sC',TC,TD],['sD',TD,TE],['sE',TE,TF],['sF',TF,TG],['sG',TG,TH],['sH',TH,999]];
+const pad=n=>String(n).padStart(2,'0');
+window.render=function(t){
+  bg(t);
+  for(const[id,a,b] of S) vis(id,t>=a&&t<b+.05);
+  vis('tems',t<TG);$('tems').style.opacity=.55*seg(t,0,.3);
+  vis('bgA',t<TF);vis('clk',t<TF);
+  const ba=eob(seg(t,0,.35)); set('bgA',seg(t,0,.05),0,0,.6+.4*ba); set('clk',seg(t,.1,.3));
+  const mins=2+Math.floor(Math.max(0,t-TB)*1.9); $('clk').textContent='21:'+pad(Math.min(59,mins));
+  $('clk').style.color=t>TB?'#ff2d3f':'#fff';
+  const out=(id,b)=>{$(id).style.opacity=1-eio(seg(t,b-.25,b))};
+  if(t<TB+.05){
+    const p=eob(seg(t,.1,.5)); set('pub',seg(t,.1,.2),0,0,.6+.4*p);
+    const a=eo5(seg(t,.9,1.3)); set('a1',a,0,(1-a)*60,1,0,(1-a)*10);
+    const b=eob(seg(t,2.0,2.4)); set('a2',seg(t,2.0,2.1),0,0,1.4-.4*b);
+    out('sA',TB);
+  }
+  if(t>=TB&&t<TC+.05){
+    const l=t-TB;
+    const ph=eo(seg(l,0,.4)); set('ph',ph,0,(1-ph)*200);
+    for(let i=0;i<3;i++){const s=.4+i*1.35;const p=eo5(seg(l,s,s+.35));set('p'+i,p,(1-p)*600,0);$('b'+i).style.width=(100*eio(seg(l,s+.3,s+1.6)))+'%'}
+    const c=eo(seg(l,4.2,4.5)); set('cap2',c,0,(1-c)*30);
+    out('sB',TC);
+  }
+  if(t>=TC&&t<TD+.05){
+    const l=t-TC;
+    for(let i=0;i<5;i++){const s=i*.22;const p=eob(seg(l,s,s+.3));const e=$('sc'+i);e.style.top=(i*130)+'px';set('sc'+i,seg(l,s,s+.08),0,(1-p)*-160,1,(i%2?1.5:-1.5)*p)}
+    const c=eo5(seg(l,1.0,1.4)); set('c1',c,0,(1-c)*50);
+    out('sC',TD);
+  }
+  if(t>=TD&&t<TE+.05){
+    const l=t-TD;
+    const q=eo(seg(l,0,.35)); set('q0',q,0,(1-q)*-30);
+    const k=eo(seg(l,.3,.7)); set('calc',k,0,(1-k)*100);
+    for(let i=0;i<3;i++){const p=eo(seg(l,.7+i*.45,1.0+i*.45));set('cr'+i,p,(1-p)*-60,0)}
+    const bl=l>2.2?.6+.4*Math.abs(Math.sin(l*4)):1; document.querySelectorAll('#sD .bx').forEach(e=>e.style.opacity=bl);
+    const q1=eob(seg(l,2.7,3.1)); set('q1',seg(l,2.7,2.8),0,0,1.4-.4*q1);
+    out('sD',TE);
+  }
+  if(t>=TE&&t<TF+.05){
+    const l=t-TE;
+    const a=eo(seg(l,0,.35)); set('e0',a,0,(1-a)*-30);
+    const p=eob(seg(l,.5,.9)); set('post',seg(l,.5,.6),0,0,.7+.3*p);
+    const e=eo5(seg(l,1.8,2.2)); set('e1',e,0,(1-e)*50);
+    out('sE',TF);
+  }
+  flash(t,TF,.3,.7);
+  if(t>=TF&&t<TG+.05){
+    const l=t-TF;
+    const bf=eob(seg(l,0,.35)); set('bgF',seg(l,0,.05),0,0,.6+.4*bf);
+    const t0=eo5(seg(l,.1,.5)); set('t0',t0,0,(1-t0)*40);
+    const bt=eob(seg(l,.4,.8)); const pr=l>1.5&&l<1.75?.92:1; set('btn',seg(l,.4,.5),0,0,(.6+.4*bt)*pr);
+    const cu=eo(seg(l,.8,1.5)); set('cur',seg(l,.8,.9)*(1-seg(l,2.2,2.5)),(1-cu)*260,(1-cu)*300);
+    for(let i=0;i<3;i++){const s=1.9+i*.55;const p=eo5(seg(l,s,s+.3));set('d'+i,p,(1-p)*-700,0)}
+    const r=eo(seg(l,4.0,4.4)); set('rt',r,0,(1-r)*30);
+    out('sF',TG);
+  }
+  if(t>=TG&&t<TH+.05){
+    const l=t-TG;
+    const f1=eob(seg(l,0,.35)); set('f1',seg(l,0,.08),0,0,1.3-.3*f1);
+    const f2=eo5(seg(l,1.0,1.4)); set('f2',f2,0,(1-f2)*50,1,0,(1-f2)*10);
+    out('sG',TH);
+  }
+  if(t>=TH){
+    const l=t-TH;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const gp=eo5(seg(l,.3,.7)); set('g1',gp,0,(1-gp)*60,1,0,(1-gp)*12);
+    const wl=eo(seg(l,.9,1.2)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.0,1.4)); const pulse=l>1.7?1+Math.max(0,Math.sin((l-1.7)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.0,1.1),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.2,1.5)); set('url',up,0,(1-up)*20);
+    const nt=eo(seg(l,1.5,1.8)); set('note',nt*.55);
+  }
+};
+window.render(0);
+</script></body></html>
