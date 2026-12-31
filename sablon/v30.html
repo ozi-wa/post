@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><script src="common.js"></script>
+<style>
+/* v30 — "3 soru": 1 Ocak 2027. Resmî ilanın santimi 325 TL. Siteniz o ilanı almaya hazır mı? (BİK 2027: ilan görseli mobilde, Resmî İlanlar adresi İLANBİS'te, reklam işareti) */
+#tems{position:absolute;right:60px;top:70px;font-weight:700;font-size:26px;letter-spacing:4px;opacity:.55}
+.badge{position:absolute;left:70px;top:150px;font-weight:900;font-size:46px;letter-spacing:8px;padding:14px 34px;border-radius:16px;background:#e11d2e}
+#qn{position:absolute;right:70px;top:150px;font-weight:900;font-size:58px;letter-spacing:4px}
+/* S1 */
+#a0{position:absolute;left:70px;right:70px;top:380px;text-align:center;font-weight:900;font-size:92px;line-height:1.05;letter-spacing:-3px}
+#old{position:absolute;left:0;right:0;top:760px;text-align:center;font-weight:900;font-size:120px;color:#8a94ab}
+#old s{text-decoration-thickness:14px;text-decoration-color:#ff2d3f}
+#new{position:absolute;left:0;right:0;top:930px;text-align:center;font-weight:900;font-size:300px;letter-spacing:-10px;line-height:1}
+#new small{font-size:130px;letter-spacing:0}
+#src1{position:absolute;left:70px;right:70px;top:1320px;text-align:center;font-weight:700;font-size:36px;opacity:.7}
+/* S2 */
+#b0{position:absolute;left:70px;right:70px;top:430px;text-align:center;font-weight:900;font-size:110px;line-height:1.04;letter-spacing:-4px}
+#b1{position:absolute;left:0;right:0;top:960px;text-align:center;font-weight:900;font-size:230px;letter-spacing:-6px}
+/* soru başlıkları */
+.qh{position:absolute;left:70px;right:70px;top:300px;font-weight:900;font-size:86px;line-height:1.06;letter-spacing:-2px}
+/* S3 telefon */
+#ph{position:absolute;left:50%;top:720px;width:620px;margin-left:-310px;height:960px;border-radius:64px;background:#f4f6fb;border:12px solid #26324f;box-shadow:0 40px 90px rgba(0,0,0,.55);overflow:hidden;color:#0b1530}
+#ph .nt{position:absolute;left:50%;top:18px;width:170px;height:36px;margin-left:-85px;border-radius:18px;background:#26324f}
+#ph .hd{position:absolute;left:36px;right:36px;top:90px;font-weight:900;font-size:40px;border-bottom:5px solid #d5dbea;padding-bottom:18px}
+#ph .ln{position:absolute;left:36px;height:26px;border-radius:13px;background:#c9d1e3}
+#ilan{position:absolute;left:36px;right:36px;top:330px;height:420px;border:8px dashed #e11d2e;border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#e11d2e;font-weight:900}
+#ilan b{font-size:150px;line-height:1}#ilan span{font-size:38px;letter-spacing:2px}
+/* S4 kayıt kartı */
+#frm{position:absolute;left:90px;right:90px;top:860px;border-radius:36px;background:#f4f6fb;color:#0b1530;padding:46px 50px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+#frm .lb{font-weight:800;font-size:40px;color:#5b6684;letter-spacing:2px}
+#frm .vl{margin-top:16px;height:120px;border:6px dashed #e11d2e;border-radius:22px;display:flex;align-items:center;padding:0 30px;font-weight:900;font-size:50px;color:#e11d2e}
+#frm .vl.ok{border-style:solid;border-color:#c9d1e3;color:#0b1530}
+#frm .sp{height:40px}
+/* S5 reklam */
+#ad{position:absolute;left:110px;right:110px;top:780px;height:420px;border-radius:30px;background:linear-gradient(135deg,#9aa6c2,#c9d1e3);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:64px;color:#0b1530;letter-spacing:6px}
+#tag{position:absolute;left:110px;top:1260px;font-family:monospace;font-weight:700;font-size:46px;padding:20px 30px;border-radius:18px;border:6px dashed #ff2d3f;color:#ff2d3f}
+#tagq{position:absolute;right:110px;top:1250px;font-weight:900;font-size:110px;color:#ff2d3f}
+/* S6 */
+#e0{position:absolute;left:70px;right:70px;top:330px;text-align:center;font-weight:900;font-size:86px;line-height:1.06;letter-spacing:-2px}
+.rw{position:absolute;left:90px;right:90px;height:200px;border-radius:30px;display:flex;align-items:center;justify-content:space-between;padding:0 50px;font-weight:900;font-size:56px}
+#r0{top:820px;background:#f4f6fb;color:#0b1530}
+#r1{top:1070px;background:#e11d2e}
+#r0 b{color:#e11d2e}
+#src2{position:absolute;left:70px;right:70px;top:1340px;text-align:center;font-weight:700;font-size:34px;opacity:.7}
+/* S7 Teleks */
+#t0{position:absolute;left:0;right:0;top:300px;text-align:center;font-weight:900;font-size:76px;letter-spacing:8px}
+#t1{position:absolute;left:70px;right:70px;top:430px;text-align:center;font-weight:900;font-size:84px;line-height:1.05;letter-spacing:-2px}
+.dr{position:absolute;left:110px;right:110px;height:160px;border-radius:28px;background:#f4f6fb;color:#0b1530;display:flex;align-items:center;gap:30px;padding:0 40px;font-weight:900;font-size:54px;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.dr .ck{width:72px;height:72px}
+#d0{top:720px}#d1{top:920px}#d2{top:1120px}
+#t2{position:absolute;left:70px;right:70px;top:1380px;text-align:center;font-weight:900;font-size:80px;letter-spacing:-2px}
+/* S8 */
+#f1{position:absolute;left:0;right:0;top:600px;text-align:center;font-weight:900;font-size:124px;letter-spacing:-4px;line-height:1}
+#f2{position:absolute;left:80px;right:80px;top:840px;text-align:center;font-weight:900;font-size:86px;letter-spacing:-2px;line-height:1.1}
+/* S9 */
+#sub{position:absolute;left:0;right:0;top:290px;text-align:center;font-weight:800;font-size:44px;letter-spacing:14px;opacity:.85}
+#g1{position:absolute;left:0;right:0;top:520px;text-align:center;font-weight:900;font-size:88px;line-height:1.04;letter-spacing:-3px}
+#note{position:absolute;left:40px;right:40px;bottom:70px;text-align:center;font-weight:700;font-size:26px;letter-spacing:1px;opacity:.55}
+</style></head><body><div id="stage">
+<script>document.write(BG_HTML)</script>
+<div id="tems">TEMSİLİ</div>
+<div class="badge" id="bdg">1 OCAK 2027</div>
+<div id="qn">1/3</div>
+<div class="layer" id="sA">
+  <div id="a0">Resmî ilanın santimi<br>bugünden itibaren</div>
+  <div id="old"><s>232 TL</s></div>
+  <div id="new">325<small> TL</small></div>
+  <div id="src1">1–5. kategori · BİK tarifesi, 1 Ocak 2027 (genel: 263 → 370 TL)</div>
+</div>
+<div class="layer" id="sB">
+  <div id="b0">Siteniz o ilanı<br><span class="red">almaya hazır mı?</span></div>
+  <div id="b1">3 SORU</div>
+</div>
+<div class="layer" id="sC">
+  <div class="qh" id="q1">İlan görseliniz<br><span class="red">telefonda da</span><br>görünüyor mu?</div>
+  <div id="ph"><div class="nt"></div><div class="hd">RESMÎ İLAN</div>
+    <div class="ln" style="top:190px;right:80px"></div><div class="ln" style="top:240px;right:200px"></div>
+    <div id="ilan"><b>?</b><span>İLAN GÖRSELİ</span></div>
+    <div class="ln" style="top:800px;right:60px"></div><div class="ln" style="top:850px;right:240px"></div>
+  </div>
+</div>
+<div class="layer" id="sD">
+  <div class="qh" id="q2" style="font-size:78px">"Resmî İlanlar"<br>sayfanızın adresi<br><span class="red">İLANBİS'te kayıtlı mı?</span></div>
+  <div id="frm">
+    <div class="lb">İLANBİS · SİTE BİLGİLERİ</div>
+    <div class="vl ok">siteniz.com</div>
+    <div class="sp"></div>
+    <div class="lb">RESMÎ İLANLAR SAYFASI</div>
+    <div class="vl" id="emp">? ? ?</div>
+  </div>
+</div>
+<div class="layer" id="sE">
+  <div class="qh" id="q3">Reklamlarınız<br><span class="red">işaretli mi?</span></div>
+  <div id="ad">REKLAM</div>
+  <div id="tag">data-bik-reklam</div>
+  <div id="tagq">?</div>
+</div>
+<div class="layer" id="sF">
+  <div id="e0">Birine bile<br><span class="red">"emin değilim"</span><br>dediyseniz…</div>
+  <div class="rw" id="r0">İlk ihlal <b>UYARI</b></div>
+  <div class="rw" id="r1">Tekrarı <span>HAK KAYBI</span></div>
+  <div id="src2">Tekrarı: 1 yıl içinde · Kaynak: BİK 2027 düzenlemesi haberleri</div>
+</div>
+<div class="layer" id="sG">
+  <div id="t0">TELEKS<span class="red">.</span></div>
+  <div id="t1">Panelde <span class="green">hazır:</span></div>
+  <div class="dr" id="d0"><span class="ck"></span>Reklam alanları</div>
+  <div class="dr" id="d1"><span class="ck"></span>Künye</div>
+  <div class="dr" id="d2"><span class="ck"></span>İLANBİS adresleri</div>
+  <div id="t2">Siz ilana bakın.</div>
+</div>
+<div class="layer" id="sH">
+  <div id="f1">1 ay <span class="green">kullanın.</span></div>
+  <div id="f2">Memnun kalmazsanız<br><span class="green">ödemeyin.</span></div>
+</div>
+<div class="layer" id="sI">
+  <div class="ctr brand" id="brand" style="top:170px">TELEKS<span class="red">.</span></div>
+  <div id="sub">HABER YAZILIMI</div>
+  <div id="g1">2027'ye ilanı<br><span class="green">kaybetmeden girin.</span></div>
+  <div class="ctr" id="wal" style="top:1000px;font-weight:700;font-size:40px">Şimdi geç, 1 ay sonra öde</div>
+  <div class="wa" id="wa" style="top:1080px"></div>
+  <div class="ctr" id="url" style="top:1300px;font-weight:800;font-size:56px">teleks.com.tr</div>
+  <div id="note">Temsili canlandırma · Ayrıntı BİK duyurularında · Denetim sonucu vaadi değildir</div>
+</div>
+<div class="flash" id="flash"></div>
+</div>
+<script>
+$('wa').innerHTML=WA_SVG+'0850 307 55 13';
+const CKB='<svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><path d="M4 12l5 5L20 6"/></svg>';
+document.querySelectorAll('.ck').forEach(e=>e.innerHTML=CKB);
+// sahne zamanları (seslendirmeye oturtulacak — tahmini)
+let TB=4.2,TC=7.0,TD=11.0,TE=15.4,TF=18.6,TG=23.0,TH=27.0,TI=29.6;
+const S=[['sA',0,TB],['sB',TB,TC],['sC',TC,TD],['sD',TD,TE],['sE',TE,TF],['sF',TF,TG],['sG',TG,TH],['sH',TH,TI],['sI',TI,999]];
+window.render=function(t){
+  bg(t);
+  for(const[id,a,b] of S) vis(id,t>=a&&t<b+.05);
+  vis('tems',t<TH);$('tems').style.opacity=.55*seg(t,0,.3);
+  vis('bdg',t<TC); set('bdg',seg(t,0,.05),0,0,.6+.4*eob(seg(t,0,.35)));
+  vis('qn',t>=TC&&t<TF); $('qn').textContent=t<TD?'1/3':t<TE?'2/3':'3/3';
+  set('qn',eo(seg(t,TC,TC+.3)));
+  const out=(id,b)=>{$(id).style.opacity=1-eio(seg(t,b-.25,b))};
+  if(t<TB+.05){
+    const a=eo5(seg(t,.1,.5)); set('a0',a,0,(1-a)*-40);
+    const o=eo(seg(t,.6,.9)); set('old',o);
+    const n=eob(seg(t,1.3,1.75)); set('new',seg(t,1.3,1.4),0,0,1.6-.6*n);
+    set('src1',eo(seg(t,2.0,2.4))*.7);
+    out('sA',TB);
+  }
+  if(t>=TB&&t<TC+.05){
+    const l=t-TB;
+    const b=eo5(seg(l,0,.4)); set('b0',b,0,(1-b)*50);
+    const c=eob(seg(l,1.0,1.4)); set('b1',seg(l,1.0,1.1),0,0,1.5-.5*c);
+    out('sB',TC);
+  }
+  flash(t,TC,.25,.5);
+  if(t>=TC&&t<TD+.05){
+    const l=t-TC;
+    const q=eo5(seg(l,0,.4)); set('q1',q,(1-q)*-80,0);
+    const p=eo(seg(l,.4,.8)); set('ph',p,0,(1-p)*220);
+    const bl=l>1.4?.55+.45*Math.abs(Math.sin(l*4)):seg(l,.8,1.1); $('ilan').style.opacity=bl;
+    out('sC',TD);
+  }
+  if(t>=TD&&t<TE+.05){
+    const l=t-TD;
+    const q=eo5(seg(l,0,.4)); set('q2',q,(1-q)*-80,0);
+    const f=eo(seg(l,.5,.9)); set('frm',f,0,(1-f)*120);
+    $('emp').style.opacity=l>1.5?.55+.45*Math.abs(Math.sin(l*4)):1;
+    out('sD',TE);
+  }
+  if(t>=TE&&t<TF+.05){
+    const l=t-TE;
+    const q=eo5(seg(l,0,.4)); set('q3',q,(1-q)*-80,0);
+    const a=eob(seg(l,.4,.8)); set('ad',seg(l,.4,.5),0,0,.7+.3*a);
+    const g=eo(seg(l,1.0,1.3)); set('tag',g,(1-g)*-60,0);
+    const qq=eob(seg(l,1.3,1.6)); set('tagq',seg(l,1.3,1.4),0,0,(.5+.5*qq)*(l>1.8?1+.06*Math.sin(l*6):1));
+    out('sE',TF);
+  }
+  if(t>=TF&&t<TG+.05){
+    const l=t-TF;
+    const a=eo5(seg(l,0,.4)); set('e0',a,0,(1-a)*40);
+    const r0=eo5(seg(l,1.4,1.75)); set('r0',r0,(1-r0)*-700,0);
+    const r1=eob(seg(l,2.3,2.7)); set('r1',seg(l,2.3,2.4),0,0,.6+.4*r1);
+    set('src2',eo(seg(l,2.8,3.1))*.7);
+    out('sF',TG);
+  }
+  flash(t,TG,.3,.7);
+  if(t>=TG&&t<TH+.05){
+    const l=t-TG;
+    const b=eo(seg(l,0,.3)); set('t0',b,0,(1-b)*-30);
+    const a=eo5(seg(l,.2,.5)); set('t1',a,0,(1-a)*30);
+    for(let i=0;i<3;i++){const s=.6+i*.45;const p=eo5(seg(l,s,s+.3));set('d'+i,p,(1-p)*700,0)}
+    const c=eo(seg(l,2.4,2.8)); set('t2',c,0,(1-c)*30);
+    out('sG',TH);
+  }
+  if(t>=TH&&t<TI+.05){
+    const l=t-TH;
+    const f1=eob(seg(l,0,.35)); set('f1',seg(l,0,.08),0,0,1.3-.3*f1);
+    const f2=eo5(seg(l,.9,1.3)); set('f2',f2,0,(1-f2)*50,1,0,(1-f2)*10);
+    out('sH',TI);
+  }
+  if(t>=TI){
+    const l=t-TI;
+    const bp=eo(seg(l,0,.35)); set('brand',bp,0,(1-bp)*-40);
+    const sp=eo(seg(l,.15,.45)); set('sub',sp*.85,0,(1-sp)*-20);
+    const gp=eo5(seg(l,.3,.7)); set('g1',gp,0,(1-gp)*60,1,0,(1-gp)*12);
+    const wl=eo(seg(l,.9,1.2)); set('wal',wl,0,(1-wl)*20);
+    const wp=eob(seg(l,1.0,1.4)); const pulse=l>1.7?1+Math.max(0,Math.sin((l-1.7)*Math.PI*1.6))*.045:1;
+    set('wa',seg(l,1.0,1.1),0,0,(.5+wp*.5)*pulse);
+    const up=eo(seg(l,1.2,1.5)); set('url',up,0,(1-up)*20);
+    const nt=eo(seg(l,1.5,1.8)); set('note',nt*.55);
+  }
+};
+window.render(0);
+</script></body></html>
