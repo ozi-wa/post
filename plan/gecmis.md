@@ -569,6 +569,6 @@ Karusel: Windsor yine "Application request limit reached" döndü ama get_data k
 |---|---|---|---|---|
 | 2026-12-31 12:44 | POST (karusel 7 kare) | Haberciye ipucu: 2027'de paneli değiştirecek misiniz? Taşıma gününden önce 6 kontrol | gorseller/2026-12-31/karusel-tasima-kontrol-1..7.jpg | 18096908459238456 |
 | 2026-12-31 12:44 | STORY | Haberciye ipucu: Yeni yıl, panelinize kimler hâlâ girebiliyor? (hesaplar, şifre, iki adımlı doğrulama) | gorseller/2026-12-31/hikaye-ipucu-panel-sifre.jpg | 18350894164273035 |
-| 2026-12-31 20:00 | STORY | Kampanya: Bu gece 2026 bitiyor (hikaye-kampanya-yilbasi) | gorseller/2026-12-31/hikaye-kampanya-yilbasi.jpg | (send_later, 20:00) |
+| 2026-12-31 20:00 | STORY | Kampanya: Bu gece 2026 bitiyor (hikaye-kampanya-yilbasi) | gorseller/2026-12-31/hikaye-kampanya-yilbasi.jpg | 18020789615991507 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2026-12-31, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-31.md): @golcukpostasi, @golcukvizyongazetesi, @golcukiho, @hendekhaber, @haberhendek, @hendek_sondakika, @akyazi.haber, @inegolhabercom, @inegolonline, @gundem.inegol, @inegolhaber__, @anlikbozuyuk, @bozuyukbulten, @manavgattv, @seydisehirhaber, @seydisehirinsesi, @orhangaziparantezhaber, @lidergazete, @orhangazidebugun, @iznikajansi, @espiye_haber, @espiyehaberofficial, @tireboluekspress, @tireboluhaber, @giresungoreletv, @gorelefotohaberofficial, @kartepehabercom, @viransehir_haber_gazetesi, @patnoshaber, @patnosmedyahaber
