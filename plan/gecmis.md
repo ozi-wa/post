@@ -558,3 +558,17 @@ Analitik (Metricool 23–30.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV
 |---|---|---|---|---|
 | 2026-12-31 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Önce/sonra: Haber yayında, iş bitti mi? 3 hesaba elle paylaşım → "Yayınla"ya bir kez (otomatik sosyal paylaşım) | sablon/v29.html → videos/teleks-tek-tek-elle.mp4 · müzik önerisi: piyano→house/-3/61 | — |
 | 2026-12-31 16:00 | STORY | Soru: "Haber yayında. Sosyal medyaya kim, ne zaman atıyor?" (A–D) | gorseller/2026-12-31/hikaye-soru-sosyal-paylasim.jpg | (send_later, 16:00) |
+
+## 2026-12-31 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: konu havuzu (eski madde 5 "site taşırken link kaybı", karusel olarak ilk kez) — karusel **"2027'de paneli değiştirecek misiniz? Arşiviniz yolda kaybolmasın. Taşıma gününden önce 6 kontrol"** (Haberciye ipucu, 7 kare: eski adres listesini bugün indirin [site haritası, Search Console sayfa listesi, çok okunanlar] + rastgele 20 eski linki taşıma günü yeni sitede açın → eski haberin tarihi bugüne dönmesin + görsel/yazar/kategori gelmiş mi → kodlar yerinde mi [BİK Analitik, ölçüm kodu, ads.txt, Search Console doğrulaması, Google Haberler site haritası] → taşıma gününü haber takvimine göre seçin + ilk hafta 404 izleme → "Trafik taşımada değil, kontrol edilmeyen linkte kaybolur" → Teleks son karede: ücretsiz taşıma, link kaybı asla yaşamıyorsunuz, 1 ay kullanın… ; "yönlendirme" kelimesi kullanılmadı, rakam/firma yok) ve hikâye ipucu **"Yeni yıl. Panelinize kimler hâlâ girebiliyor?"** (ayrılanların hesabını kapatın, ortak şifreyi değiştirin, yetkiler işe yetecek kadar, yönetici hesaplarında iki adımlı doğrulama; Teleks: panelde iki adımlı doğrulama var — ozellikler).
+Kampanya hikâyesi: "Bu gece 2026 bitiyor. Kararı bu gece vermeyin, 1 ay sonra verin." — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_0176zsBrTaeJxSSdVSag91uS (commit SHA'lı link).
+Karusel: Windsor yine "Application request limit reached" döndü ama get_data kontrolünde gönderi yayındaydı (tek kopya, https://www.instagram.com/p/Dhm7wgKkc9_/) → yeniden denenmedi. İlk yorum id: 18150253402507601.
+Üretim: sablon/gorsel_2026_12_31_ogle.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2026-12-31 12:44 | POST (karusel 7 kare) | Haberciye ipucu: 2027'de paneli değiştirecek misiniz? Taşıma gününden önce 6 kontrol | gorseller/2026-12-31/karusel-tasima-kontrol-1..7.jpg | 18096908459238456 |
+| 2026-12-31 12:44 | STORY | Haberciye ipucu: Yeni yıl, panelinize kimler hâlâ girebiliyor? (hesaplar, şifre, iki adımlı doğrulama) | gorseller/2026-12-31/hikaye-ipucu-panel-sifre.jpg | 18350894164273035 |
+| 2026-12-31 20:00 | STORY | Kampanya: Bu gece 2026 bitiyor (hikaye-kampanya-yilbasi) | gorseller/2026-12-31/hikaye-kampanya-yilbasi.jpg | (send_later, 20:00) |
+
+Etkileşim listesi (2026-12-31, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2026-12-31.md): @golcukpostasi, @golcukvizyongazetesi, @golcukiho, @hendekhaber, @haberhendek, @hendek_sondakika, @akyazi.haber, @inegolhabercom, @inegolonline, @gundem.inegol, @inegolhaber__, @anlikbozuyuk, @bozuyukbulten, @manavgattv, @seydisehirhaber, @seydisehirinsesi, @orhangaziparantezhaber, @lidergazete, @orhangazidebugun, @iznikajansi, @espiye_haber, @espiyehaberofficial, @tireboluekspress, @tireboluhaber, @giresungoreletv, @gorelefotohaberofficial, @kartepehabercom, @viransehir_haber_gazetesi, @patnoshaber, @patnosmedyahaber
