@@ -584,3 +584,17 @@ Analitik (Metricool 24–31.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV
 |---|---|---|---|---|
 | 2027-01-01 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | 3 soru: Resmî ilanın santimi 325 TL — siteniz o ilanı almaya hazır mı? (ilan görseli mobilde, Resmî İlanlar adresi İLANBİS'te, reklam işareti) | sablon/v30.html → videos/teleks-resmi-ilan-3-soru.mp4 · müzik önerisi: trap/2/17 | — |
 | 2027-01-01 16:00 | STORY | Soru: "Resmî ilan bugün yeni kurallarla başladı. Siteniz hangi durumda?" (A–D) | gorseller/2027-01-01/hikaye-soru-resmi-ilan-2027.jpg | — (send_later 16:00) |
+
+## 2027-01-01 (öğle görevi, Windsor.ai ile anında yayın)
+Konular: konu havuzu **AC3** — karusel **"BİK Analitik'i en son ne zaman açtınız? Bu hafta 4 rakama bakın"** (Haberciye ipucu, 7 kare: tekil + doğrudan tekil + sayfa görüntüleme haftalık tablo → okur kalma 20/40 sn + geç açılma/reklam kapatma/ilgili haber kontrolü → 10 günlük performans, boş gün çukuru, planlı yayın → yurt dışı trafiğin %20'si + gece ani trafik kaydı → haftalık 5 dk kontrol kartı → Teleks son karede: sayfa hızlı, reklam kodları ilk etkileşimde, ilgili haber kutuları — ozellikler; kaynak: politikam.com / habergazetesi.com.tr 19.12.2026; trafik/gelir vaadi yok) ve hikâye ipucu **AC4 "Kadronuzdaki stajyer artık sayılmıyor olabilir"** (aktif öğrenci kadroda sayılmaz; istisnalar YL, doktora, açıköğretim, uzaktan; 4 adım; satış yok, "ayrıntı BİK duyurusunda").
+Kampanya hikâyesi: "2027'nin ilk günü. Geçen yılın dertleri bu yıla taşınmak zorunda değil." — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_014sYj1GzdcxDaYv8TWs2JZj (commit SHA'lı link 5a398b3).
+Karusel: Windsor yine "Application request limit reached" döndü ama get_data kontrolünde gönderi yayındaydı (tek kopya, https://www.instagram.com/p/DhpgsONDHam/) → yeniden denenmedi. İlk yorum id: 18122101478026681.
+Üretim: sablon/gorsel_2027_01_01_ogle.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2027-01-01 12:45 | POST (karusel 7 kare) | Haberciye ipucu: BİK Analitik'e bu hafta bakın, 4 rakam (AC3) | gorseller/2027-01-01/karusel-bik-analitik-4-rakam-1..7.jpg | 18024072662745190 |
+| 2027-01-01 12:46 | STORY | Haberciye ipucu: Kadronuzdaki stajyer artık sayılmıyor olabilir (AC4) | gorseller/2027-01-01/hikaye-ipucu-stajyer-kadro.jpg | 18019050368761073 |
+| 2027-01-01 20:00 | STORY | Kampanya: 2027'nin ilk günü | gorseller/2027-01-01/hikaye-kampanya-yeni-yil.jpg | — (send_later 20:00) |
+
+Etkileşim listesi (2027-01-01, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2027-01-01.md): @odemishaberleri, @odemis.haber, @odemisondakika, @nazillianlikhaber, @nazillidenalhaberi, @nazmedya09, @bandirmaekspres, @bandirmaninsesihaber, @kentmedyahaber, @bandirma.yasam, @kesan_anlik, @kesanhaberleri, @kesanhaber.com.tr, @kesanpostasi, @osmancikhaber19, @osmancik_gundem, @taskopruhaberportali, @taskopru.anlik, @taskoprumansetgazetesi, @geredehaber, @gerede_online, @geredemedyatakip, @turgutluhabercom, @turgutlu.anlik.haber, @turgutludenge, @edremithaberajansi, @sondakikaedremit, @dortyol.haber.sayfasi, @dortyoldogusmedya, @dortyolmanset
