@@ -598,3 +598,15 @@ Karusel: Windsor yine "Application request limit reached" döndü ama get_data k
 | 2027-01-01 20:00 | STORY | Kampanya: 2027'nin ilk günü | gorseller/2027-01-01/hikaye-kampanya-yeni-yil.jpg | 18115007138322409 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2027-01-01, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2027-01-01.md): @odemishaberleri, @odemis.haber, @odemisondakika, @nazillianlikhaber, @nazillidenalhaberi, @nazmedya09, @bandirmaekspres, @bandirmaninsesihaber, @kentmedyahaber, @bandirma.yasam, @kesan_anlik, @kesanhaberleri, @kesanhaber.com.tr, @kesanpostasi, @osmancikhaber19, @osmancik_gundem, @taskopruhaberportali, @taskopru.anlik, @taskoprumansetgazetesi, @geredehaber, @gerede_online, @geredemedyatakip, @turgutluhabercom, @turgutlu.anlik.haber, @turgutludenge, @edremithaberajansi, @sondakikaedremit, @dortyol.haber.sayfasi, @dortyoldogusmedya, @dortyolmanset
+
+## 2027-01-01 akşam görevi → 2 Ocak içerikleri
+Format: **bölünmüş ekran yarışı** (son formatlar: 3 soru, önce/sonra, arama motorunun gözünden, rakibiniz izlemesin, bülten parodisi; bölünmüş ekran en son 27.12). Konu: **canlı haberde maç kartı** (seslendirmeli olarak ilk kez; 13.12 v9 müziksiz/sessizdi) — "Aynı maç, iki site": 67. dakika gol → solda editör başlıktaki skoru elle düzeltiyor, kaydediyor, okur yeniliyor "hâlâ 1-0" → sağda şehrin diğer sitesinde maç kartı skoru sayfa yenilenmeden 2-0 yapıyor → "Okur hangisini açık tutar? Sizin sekmeniz… kapandı. Maç daha bitmedi." → Teleks: canlı haberin üstünde maç kartı, maçı listeden seçin, skor kendiliğinden güncellenir (dakikada bir), siz maçı anlatın (ozellikler v1.0.25–26; "Süper Lig maçları") → 1 ay kullanın, memnun kalmazsanız ödemeyin. Takım adları hayalî (Kentspor/Misafirspor), "Temsili canlandırma"; rakam/rakip adı yok.
+Seslendirme metni Oğuzhan'a gönderildi; MP3 gelince sahneler sese oturtulacak (sablon/v31.html: A0..TH tahmini). Fon önerisi: **house (maç temposu, son 4: trap, piyano→house, gerilim→lofi, … house en son 31.12 geçişte — alternatif trap değil) → key -4, seed 44**; gol anında boom, Teleks'te sıcak çözülme.
+Hikâye 2.1 16:00 için send_later: trig_0198MnybGJK4CGeK3P7iswXQ (commit SHA'lı link 10caa2b). Üretim: sablon/gorsel_2027_01_01_aksam.py.
+v14–v30 için MP3 hâlâ gelmedi → 18 Reels sırada (v31 dahil). Reels'siz 19. gün.
+Analitik (Metricool 25.12–1.1): IGEV37 toplam içerik günde 1; IGEV43/23/25 1.1 için 0, diğer günler boş; takipçi (IGEV01) 1. Windsor (9.12–1.1): en iyi giden hâlâ **13.12 POV Reels 18123816701098980 — 116 izlenme / 98 erişim**, 09.12 Reels 18173438065465240 (115/99). 1.1 karusel 0/0, 31.12 5/1, 30.12 2/1. Kayıt/paylaşım hep 0.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2027-01-02 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Bölünmüş ekran: Aynı maç, iki site — skoru elle düzeltirken okur diğer sitede (canlı haberde maç kartı) | sablon/v31.html → videos/teleks-ayni-mac-iki-site.mp4 · müzik önerisi: house/-4/44 | — |
+| 2027-01-02 16:00 | STORY | Soru: "Maçı canlı anlatırken skoru kim güncelliyor?" (A–D) | gorseller/2027-01-02/hikaye-soru-canli-mac.jpg | — (send_later 16:00) |
