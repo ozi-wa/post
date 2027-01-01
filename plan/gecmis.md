@@ -595,6 +595,6 @@ Karusel: Windsor yine "Application request limit reached" döndü ama get_data k
 |---|---|---|---|---|
 | 2027-01-01 12:45 | POST (karusel 7 kare) | Haberciye ipucu: BİK Analitik'e bu hafta bakın, 4 rakam (AC3) | gorseller/2027-01-01/karusel-bik-analitik-4-rakam-1..7.jpg | 18024072662745190 |
 | 2027-01-01 12:46 | STORY | Haberciye ipucu: Kadronuzdaki stajyer artık sayılmıyor olabilir (AC4) | gorseller/2027-01-01/hikaye-ipucu-stajyer-kadro.jpg | 18019050368761073 |
-| 2027-01-01 20:00 | STORY | Kampanya: 2027'nin ilk günü | gorseller/2027-01-01/hikaye-kampanya-yeni-yil.jpg | — (send_later 20:00) |
+| 2027-01-01 20:00 | STORY | Kampanya: 2027'nin ilk günü | gorseller/2027-01-01/hikaye-kampanya-yeni-yil.jpg | 18115007138322409 (Windsor.ai, 20:00) |
 
 Etkileşim listesi (2027-01-01, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2027-01-01.md): @odemishaberleri, @odemis.haber, @odemisondakika, @nazillianlikhaber, @nazillidenalhaberi, @nazmedya09, @bandirmaekspres, @bandirmaninsesihaber, @kentmedyahaber, @bandirma.yasam, @kesan_anlik, @kesanhaberleri, @kesanhaber.com.tr, @kesanpostasi, @osmancikhaber19, @osmancik_gundem, @taskopruhaberportali, @taskopru.anlik, @taskoprumansetgazetesi, @geredehaber, @gerede_online, @geredemedyatakip, @turgutluhabercom, @turgutlu.anlik.haber, @turgutludenge, @edremithaberajansi, @sondakikaedremit, @dortyol.haber.sayfasi, @dortyoldogusmedya, @dortyolmanset
