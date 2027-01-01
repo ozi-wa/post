@@ -583,7 +583,7 @@ Analitik (Metricool 24–31.12): IGEV37 toplam içerik günde 1 (24.12: 2); IGEV
 | Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
 |---|---|---|---|---|
 | 2027-01-01 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | 3 soru: Resmî ilanın santimi 325 TL — siteniz o ilanı almaya hazır mı? (ilan görseli mobilde, Resmî İlanlar adresi İLANBİS'te, reklam işareti) | sablon/v30.html → videos/teleks-resmi-ilan-3-soru.mp4 · müzik önerisi: trap/2/17 | — |
-| 2027-01-01 16:00 | STORY | Soru: "Resmî ilan bugün yeni kurallarla başladı. Siteniz hangi durumda?" (A–D) | gorseller/2027-01-01/hikaye-soru-resmi-ilan-2027.jpg | — (send_later 16:00) |
+| 2027-01-01 16:00 | STORY | Soru: "Resmî ilan bugün yeni kurallarla başladı. Siteniz hangi durumda?" (A–D) | gorseller/2027-01-01/hikaye-soru-resmi-ilan-2027.jpg | 18661181656025170 (Windsor.ai, 16:00) |
 
 ## 2027-01-01 (öğle görevi, Windsor.ai ile anında yayın)
 Konular: konu havuzu **AC3** — karusel **"BİK Analitik'i en son ne zaman açtınız? Bu hafta 4 rakama bakın"** (Haberciye ipucu, 7 kare: tekil + doğrudan tekil + sayfa görüntüleme haftalık tablo → okur kalma 20/40 sn + geç açılma/reklam kapatma/ilgili haber kontrolü → 10 günlük performans, boş gün çukuru, planlı yayın → yurt dışı trafiğin %20'si + gece ani trafik kaydı → haftalık 5 dk kontrol kartı → Teleks son karede: sayfa hızlı, reklam kodları ilk etkileşimde, ilgili haber kutuları — ozellikler; kaynak: politikam.com / habergazetesi.com.tr 19.12.2026; trafik/gelir vaadi yok) ve hikâye ipucu **AC4 "Kadronuzdaki stajyer artık sayılmıyor olabilir"** (aktif öğrenci kadroda sayılmaz; istisnalar YL, doktora, açıköğretim, uzaktan; 4 adım; satış yok, "ayrıntı BİK duyurusunda").
