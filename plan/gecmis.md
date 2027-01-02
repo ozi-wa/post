@@ -610,3 +610,18 @@ Analitik (Metricool 25.12–1.1): IGEV37 toplam içerik günde 1; IGEV43/23/25 1
 |---|---|---|---|---|
 | 2027-01-02 (Oğuzhan'ın MP3'ü bekleniyor) | REEL (seslendirmeli, ~30 sn) | Bölünmüş ekran: Aynı maç, iki site — skoru elle düzeltirken okur diğer sitede (canlı haberde maç kartı) | sablon/v31.html → videos/teleks-ayni-mac-iki-site.mp4 · müzik önerisi: house/-4/44 | — |
 | 2027-01-02 16:00 | STORY | Soru: "Maçı canlı anlatırken skoru kim güncelliyor?" (A–D) | gorseller/2027-01-02/hikaye-soru-canli-mac.jpg | — (send_later 16:00) |
+
+## 2027-01-02 (öğle görevi, cumartesi, Windsor.ai ile anında yayın)
+Konular: konu havuzu **AB4** — karusel **"Ocak'ın ilk uyarısı sizin sitenize gelmesin: 6 madde"** (Haberciye ipucu, 8 kare: ilk ihlalde uyarı/1 yıl içinde tekrarında hak kaybı [istiklal 27–28.11] → data-bik-reklam + data-bik-reklam-id [yeniankara 30.10] + "mahreç" değil "kaynak" [yenibakishaber 9.11] → %10/%30 aktarım + kendiniz sayın [haber7/euronews] → emeksiz otomatik içerik özgün sayılmaz [RG 19.12] → künye adresi = İLANBİS + künye kontrolü → resmî ilan coğrafi sınırsız, masaüstü + mobil + uygulama, telefondan mobil veriyle kontrol [politikam/habergazetesi 19.12] → pazartesi 10 dk kontrol kartı → Teleks son karede: reklam alanları, künye, İLANBİS adresleri panelde hazır — ozellikler v1.0.10; rakam/vaat/firma yok) ve hikâye ipucu **"Kar yağdı. Okurun tek sorusu var: 'Okul var mı?'"** (başlıkta ilçe + tarih, ilk cümlede cevap, kaynak valilik/kaymakamlık açıklaması, yeni haber açmadan aynı haberi güncelle + saat; satış yok).
+Kampanya hikâyesi: "Yeni yıl, aynı panel mi? Demo değil, 1 ay gerçek kullanım" — taşınır/ayarlar, link kaybı asla yaşamıyorsunuz, 1 ay kullanın, memnun kalmazsanız ödemeyin + WhatsApp. 20:00 için send_later: trig_01UPLwQbTWArai2FFo8Mo5E6 (commit SHA'lı link f2fc706).
+Karusel: Windsor yine "Application request limit reached" döndü ama get_data kontrolünde gönderi yayındaydı (tek kopya, https://www.instagram.com/p/DhsFbBMiFuv/) → yeniden denenmedi. İlk yorum id: 17964231921321193 ("6 maddeden hangisine hâlâ tik atamadınız?").
+Not: klon detached HEAD'deydi; commit master'a alındı (git checkout -B master + upstream).
+Üretim: sablon/gorsel_2027_01_02_ogle.py.
+
+| Tarih | Tür | İçerik / konu | Dosya | Instagram media id |
+|---|---|---|---|---|
+| 2027-01-02 12:44 | POST (karusel 8 kare) | Haberciye ipucu: Ocak'ın ilk uyarısı sizin sitenize gelmesin, 6 madde (AB4) | gorseller/2027-01-02/karusel-ocak-ilk-uyari-1..8.jpg | 18492523555113142 |
+| 2027-01-02 12:45 | STORY | Haberciye ipucu: Kar yağdı, okurun tek sorusu "Okul var mı?" | gorseller/2027-01-02/hikaye-ipucu-kar-tatili.jpg | 18670422523018425 |
+| 2027-01-02 20:00 | STORY | Kampanya: Yeni yıl, aynı panel mi? 1 ay gerçek kullanım | gorseller/2027-01-02/hikaye-kampanya-1-ay.jpg | — (send_later 20:00) |
+
+Etkileşim listesi (2027-01-02, tekrar etme; ayrıntı ve yorum önerileri: plan/etkilesim/2027-01-02.md): @elbistanpusula, @bafrahaberarsiv55, @cakirmedya.a52tv, @silifkesondakikahaberler, @silifkehaberler, @silifkesondakikahaberleri, @tavsanliekspres, @tavsanli_haber, @tavsanlihabermerkezi, @karacabeyhabercom, @karacabeyinsesi, @karacabey_gundem, @ayvalikolayhaber, @dhaayvalik, @medyaayvalik, @kumlucahaber, @kumlucahaberleri07, @erdemlibulten, @habererdemli, @erdemlimuhabir, @erdemliajans, @erdemlimanset, @uzunkoprugundemgazetesi, @uzunkopruhbr, @uzunkoprugazetesi, @uzunkopruhurgazete, @anamurgazetesi, @anamurekspres, @anamurolay, @anamurbulten
